@@ -1,0 +1,11 @@
+.env
+.env.*
+*.env.local
+*.local.env
+node_modules/
+dist/
+out/
+*.log
+*.db
+personal-ai.json
+workspace-byok-keys.json
