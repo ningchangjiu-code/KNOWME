@@ -16,10 +16,12 @@ KNOWME is a personal knowledge and memory workspace based on AFFiNE. This reposi
 - Personal AI credentials stored with Electron `safeStorage`.
 - Automatic API protocol detection and model discovery for OpenAI-compatible, Anthropic Messages, and Google Gemini endpoints.
 - Streaming chat using the selected provider protocol.
-- A local folder catalog with change watching, text indexing, AI-generated categories and summaries, keyword relationships, and source-aware chat retrieval.
+- A local folder catalog with change watching, text indexing, Office Open XML extraction, duplicate detection, batch AI metadata, keyword relationships, source-aware chat retrieval, and optional OpenAI-compatible Embedding search.
+- A traceable personal memory store with source quotes, confirmed, inferred, unverified, and conflict states, optimistic edits, and history.
+- A separate Android collector prototype with offline inbox storage, content hashing, Android share intents, multi-file selection, text, links, images, documents, and voice capture.
 - KNOWME app and assistant identity assets.
 
-The folder catalog currently extracts Markdown, plain text, HTML, CSV, JSON, YAML, XML, SVG, and common source-code text files up to 2 MB. Other files are listed as unsupported. Search uses local keyword matching over AI-generated metadata and extracted text. It does not provide vector or embedding search.
+The folder catalog currently extracts Markdown, plain text, HTML, CSV, JSON, YAML, XML, SVG, Office Open XML, and common source-code text files. Other files are listed as unsupported. Search uses local keyword matching over AI-generated metadata and extracted text. Optional vector search becomes available after a separate OpenAI-compatible Embedding model is configured. PDF/OCR and audio transcription remain explicitly marked as pending capabilities.
 
 When folder analysis is enabled, extracted text is sent to the endpoint configured by the user for category, summary, and keyword generation. Retrieved passages are sent to that same endpoint when they are relevant to a chat question. Source files stay in their original folders.
 
@@ -53,3 +55,7 @@ Providers that expose an OpenAI-compatible `/models` endpoint are supported thro
 This is a source patch repository, not a forked copy of all AFFiNE source files. Apply it to the matching AFFiNE source version. AFFiNE contains components under different licenses. The upstream repository's notices and license terms continue to apply to every upstream file, including any source tree used to build KNOWME. This patch does not grant rights to redistribute AFFiNE Enterprise Edition files.
 
 Upstream source: [toeverything/AFFiNE](https://github.com/toeverything/AFFiNE)
+
+## Android Collector
+
+The Android collector prototype lives in `packages/frontend/apps/knowme-collector`. Build it with `build.ps1` after installing the Android SDK and JDK. It keeps captured items in an offline inbox and accepts Android share intents. Windows pairing and authenticated LAN transfer remain a separate phase.
