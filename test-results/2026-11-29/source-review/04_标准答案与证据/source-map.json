@@ -1,0 +1,594 @@
+{
+  "P01": {
+    "file": "Day-1/Email/注册回执.eml",
+    "date": "2023-09-04",
+    "label": "新生注册回执",
+    "anchor": "邮件头 From/To 与正文第 1 段（2023 级软件工程）",
+    "size_bytes": 481,
+    "sha256": "80a0530c6f2fb77f02a688410c6728f51057a939f58691e0c6babfd61dea1d10"
+  },
+  "P36": {
+    "file": "Isolated/Email/Re_社团摊位.eml",
+    "date": "2026-11-26",
+    "label": "隔离空间邮件",
+    "anchor": "邮件正文的报名昵称、学校和植物项目",
+    "size_bytes": 477,
+    "sha256": "82d806722e40907778972861e474591a293e5d05dab9b5b346d295dcf04e2dc6"
+  },
+  "P02": {
+    "file": "Day-1/WeChat/家庭群_2024年5月.txt",
+    "date": "2024-05-18",
+    "label": "家里群｜周六回不回去",
+    "anchor": "08:19–08:31（母亲、阿叙、林晚）",
+    "size_bytes": 533,
+    "sha256": "098f0fcf648cd82caa1dbc454489abcda763bef18781e03663dccad4e3a1dd5a"
+  },
+  "P03": {
+    "file": "Day-1/Desktop/口述音频/片头问了小程.md",
+    "date": "2024-09-19",
+    "label": "校史口述｜从哪段录音开始",
+    "anchor": "04:10–06:40 片段讨论与授权约定",
+    "size_bytes": 489,
+    "sha256": "1bd4ca323ba84e8ed2114ba820d5b7a549c17b69f04fd14470620356bfd1e451"
+  },
+  "P04": {
+    "file": "Day-1/Projects/校史/索引那块的补记.md",
+    "date": "2024-11-06",
+    "label": "实验室补记｜归档台",
+    "anchor": "开头两段，校史索引的分工与权限",
+    "size_bytes": 514,
+    "sha256": "d855c4022114186b954fafee69165d1240de62c7ec0be2408dbfa352fc26e2e1"
+  },
+  "P05": {
+    "file": "Day-1/WeChat/20251017-几条消息.txt",
+    "date": "2025-10-17",
+    "label": "器材室与宿舍｜两个小陈",
+    "anchor": "12:18–16:22，两个聊天对象和 R-08 签字",
+    "size_bytes": 535,
+    "sha256": "32d6d6d1ba0848d0ebcbaf6180bc932c453619422ee18b3ea6a02c14f9aecfc8"
+  },
+  "P06": {
+    "file": "Day-1/Desktop/临时想法.md",
+    "date": "2025-11-06",
+    "label": "随手记｜先放着",
+    "anchor": "开头两段，“先放着”与登录草图",
+    "size_bytes": 538,
+    "sha256": "d8173d95256a598525ceab723e01181b9965300ba526afc68fc5c93e2ac38eb2"
+  },
+  "P07": {
+    "file": "Day-1/Desktop/新建文件夹/名字先这样.txt",
+    "date": "2025-12-09",
+    "label": "个人笔记｜先放着改叫归页",
+    "anchor": "前两段，归页命名及与归档台区别",
+    "size_bytes": 496,
+    "sha256": "ecca54d123f92c9cc505d751e191b6799a5bd88ac9f33600ba933e64876440a4"
+  },
+  "P08": {
+    "file": "Day-1/QQ/消息导出_01月_片段.txt",
+    "date": "2026-01-13",
+    "label": "归页｜一月样机讨论",
+    "anchor": "20:05–20:16，限定投入、账号草图",
+    "size_bytes": 494,
+    "sha256": "17b4eac3763afd790e19a8260733ca750e163b77a90910859cc2378566827fcb"
+  },
+  "P09": {
+    "file": "Day-1/Desktop/三月交什么.md",
+    "date": "2026-02-18",
+    "label": "三月交付日历摘录",
+    "anchor": "首段两个明确截止",
+    "size_bytes": 349,
+    "sha256": "189aa305a6e70fd5b5cb99ea6c0d2b29c6847d4a2774789e1f8861f1cc02c178"
+  },
+  "P10": {
+    "file": "Day-1/Desktop/新建文件夹/周末.txt",
+    "date": "2026-02-21",
+    "label": "归页｜尚未调整的周末任务",
+    "anchor": "第 1–2 段，周末任务与未发体验版",
+    "size_bytes": 336,
+    "sha256": "3dcba0f5918475be3cf0e9bf9dc88ec7d90210681f01baaf3f05869a15f2444c"
+  },
+  "P11": {
+    "file": "Day-1/Projects/归页/两个录音放一起.md",
+    "date": "2026-02-22",
+    "label": "本地导入复现｜同名录音",
+    "anchor": "21:17–21:22 两次导入及后果",
+    "size_bytes": 536,
+    "sha256": "8463ce3733b45856991bd7f1dd009be8c2bf99e7dbc11d93f53aef725f71a728"
+  },
+  "P12": {
+    "file": "Day-1/Desktop/这周先这样.md",
+    "date": "2026-02-24",
+    "label": "归页｜二月暂停备忘",
+    "anchor": "首段暂停范围；第 2–3 段两项原因",
+    "size_bytes": 612,
+    "sha256": "ebd2c97874e4fe4fb18675d549ec2b67a9946aeef74ee0f98cf276d2624ba99e"
+  },
+  "P13": {
+    "file": "Day-1/QQ/宿舍群_0225.txt",
+    "date": "2026-02-25",
+    "label": "宿舍群摘录｜是不是没经费",
+    "anchor": "19:44，陈简原话中的“猜”",
+    "size_bytes": 346,
+    "sha256": "e40f42731a5c1ea69ea3c1da5eb15ab167db9207cb03940f6ed00d478a1f6c39"
+  },
+  "P14": {
+    "file": "Day-1/Downloads/回执下载.txt",
+    "date": "2026-03-20",
+    "label": "课程系统回执与校史确认",
+    "anchor": "两条带时分的收件与提交回执",
+    "size_bytes": 353,
+    "sha256": "88232c58122ae923aa5dbb9f30a6feee9b8aaa05685a67749e9b321bc96a8a35"
+  },
+  "P15": {
+    "file": "Day-1/Projects/归页/过完这阵.md",
+    "date": "2026-04-03",
+    "label": "四月复盘｜手里究竟有几件事",
+    "anchor": "三月后未重开及家庭副本段",
+    "size_bytes": 589,
+    "sha256": "d4981f7eb0f4562c17bfb4da2a4cefcffbd5b95fe85b1061a9404eecd3a03809"
+  },
+  "P16": {
+    "file": "Day-1/Desktop/手写的文件名.txt",
+    "date": "2026-05-16",
+    "label": "个人整理习惯｜五月草记",
+    "anchor": "首段，五月命名范围",
+    "size_bytes": 348,
+    "sha256": "cf713289c1375e8f17c20743f45f46b9af6b7fed3da963ca1dd04bd9ebab0c48"
+  },
+  "P17": {
+    "file": "Day-1/Feishu/6.18_校史站会.txt",
+    "date": "2026-06-18",
+    "label": "校史小组｜授权怎么落到原件",
+    "anchor": "6 月 17 日验收范围和来源 ID",
+    "size_bytes": 444,
+    "sha256": "79327c3eac9bbf68f3d0f92c0b3c2cc18dfab7a6942fbcbc46df20329c567023"
+  },
+  "P18": {
+    "file": "Day-1/WeChat/旧街咖啡-门店协作.txt",
+    "date": "2026-07-12",
+    "label": "旧街影像｜短片协作确认",
+    "anchor": "前两段中的介绍人、店方与交付",
+    "size_bytes": 581,
+    "sha256": "082755ce342169d1764bbd2d99eda270825ceadf2558a19f382952a765192c71"
+  },
+  "P19": {
+    "file": "Day-1/Projects/归页/两份同名今天都能打开.md",
+    "date": "2026-09-26",
+    "label": "归页本地预实验｜七月到九月",
+    "anchor": "首段两份同名文件；第二段移除分类",
+    "size_bytes": 565,
+    "sha256": "694a66727b14dc92e4714fd125cad35aaa7aeeb1fc19632e7cf508c519730809"
+  },
+  "P20": {
+    "file": "Day-1/WeChat/和简子10月聊的.txt",
+    "date": "2026-10-12",
+    "label": "归页｜陈简确认十月能帮多少",
+    "anchor": "09:41–10:04，陈简与程知夏的参与边界",
+    "size_bytes": 466,
+    "sha256": "dd7898489390c6eaa92ef3585c7d410d4b99bc0d41ec8d281f92dd50ef920247"
+  },
+  "P21": {
+    "file": "Day-1/Desktop/交稿前要记得.md",
+    "date": "2026-10-16",
+    "label": "资料命名｜十月更新",
+    "anchor": "首两段的新交稿格式、家庭照片例外",
+    "size_bytes": 472,
+    "sha256": "c87c57b699c1dd3c37140972eef8dfaf91c2508d83788da1e25ac322d3488c75"
+  },
+  "P22": {
+    "file": "Day-1/Feishu/20261028_会议小记.txt",
+    "date": "2026-10-28",
+    "label": "归页｜三周本地试用决定",
+    "anchor": "前三段的试用时间、范围、重开理由和分工",
+    "size_bytes": 723,
+    "sha256": "b8ad49bbbd25f26bd29e0f6173a35e1f15529078168e73b431e9d74ae69ab650"
+  },
+  "P23": {
+    "file": "Day-1/Downloads/体验报名发这里_草稿.txt",
+    "date": "2026-11-06",
+    "label": "体验计划｜群里转发的版本",
+    "anchor": "开头未发报名码以及“如果”",
+    "size_bytes": 352,
+    "sha256": "1a8a5971d3d82146884c84133b3aa54f1257b20fb14bf8c5e382bdb606f8df01"
+  },
+  "P24": {
+    "file": "Day-1/Feishu/11.18-试一圈后.txt",
+    "date": "2026-11-18",
+    "label": "归页｜三周验收纪要",
+    "anchor": "首段实际明细；第二段错链；第三段未公开",
+    "size_bytes": 638,
+    "sha256": "40ac07548ae0eaac8119d721ae15ddca2e984f855788c4b4682eff82a429daeb"
+  },
+  "P25": {
+    "file": "Day-1/Desktop/新建文件夹/1115-晚上.md",
+    "date": "2026-11-15",
+    "label": "十一月十五日｜没发出去的日记",
+    "anchor": "第一、三段，本人顾虑及公开限制",
+    "size_bytes": 523,
+    "sha256": "8dbe9b8ab8e0d87a97d4f55e87e32fc0dd6f71042c11671e8423d83857be27b2"
+  },
+  "P26": {
+    "file": "Day-1/Feishu/交流安排_11.22.txt",
+    "date": "2026-11-22",
+    "label": "实验室演示分工｜指导意见",
+    "anchor": "首三句中的演示许可与不得投屏的材料",
+    "size_bytes": 500,
+    "sha256": "f5a4aba99f081da4ca3ca9e1cbd8ea51d59b39fb6c0143571eba45289162b27b"
+  },
+  "P27": {
+    "file": "Day-1/WeChat/晚姐_照片那几句.txt",
+    "date": "2026-11-24",
+    "label": "晚姐｜给你的是缩小副本",
+    "anchor": "19:17–19:26 两类照片各自的许可",
+    "size_bytes": 430,
+    "sha256": "fefbc73c8c55825a8b1f7734281af9ebf79ce66e4ec0e56ce3ace564b76f330d"
+  },
+  "P28": {
+    "file": "Day-1/Projects/归页/接下来还不发.md",
+    "date": "2026-11-26",
+    "label": "归页｜暂缓扩大范围的确认",
+    "anchor": "第一段同名出处，第二段重开和演示限制",
+    "size_bytes": 640,
+    "sha256": "7fc93f68acb8a1539d29550c067abd97820d9af9039fb812c2a33db58b1073c4"
+  },
+  "P29": {
+    "file": "Day-1/Downloads/交流通知.txt",
+    "date": "2026-11-27",
+    "label": "校内交流｜对外介绍定稿",
+    "anchor": "两个段落的时间、时长、教室和范围",
+    "size_bytes": 443,
+    "sha256": "9b49880e9859459ce53b17ce983209c704769fe80a1ce5540cca7613478edbb9"
+  },
+  "P30": {
+    "file": "Day-1/Desktop/费用记一下.md",
+    "date": "2026-11-27",
+    "label": "归页｜费用备忘",
+    "anchor": "第一段的 1200 元上限，第二段排除项",
+    "size_bytes": 361,
+    "sha256": "1653bfbc502cc21e3f7fb2e9dcb891bc0ddf49dd9a7ed0f6c42248dbd854cb15"
+  },
+  "P31": {
+    "file": "Day-1/WeChat/器材群_1125.txt",
+    "date": "2026-11-25",
+    "label": "器材领用｜拍一段自造素材",
+    "anchor": "08:46 器材；09:07 首屏；09:10 待确认麦克风",
+    "size_bytes": 498,
+    "sha256": "1755ea064c4a5f05a63a9c56b3ffe78358123844df49230c5285989e52146e00"
+  },
+  "P32": {
+    "file": "Day-1/Projects/旧街/交完后补记.md",
+    "date": "2026-08-02",
+    "label": "河埠咖啡｜交稿后复盘",
+    "anchor": "交付后复盘首两段",
+    "size_bytes": 402,
+    "sha256": "14dad26f7fa3e1b087506f4a860d0afe88a483056a1cf1450bcea307869d5f45"
+  },
+  "P33": {
+    "file": "Day-1/Email/草稿_给自己.txt",
+    "date": "2024-10-12",
+    "label": "给自己的邮件｜第一次不去摄影社",
+    "anchor": "两段邮件草稿中的原片与找回",
+    "size_bytes": 444,
+    "sha256": "06a88c1f3bb3e4826ed24b35a31df4732c24557d4686d4cc665df0f76204a2d7"
+  },
+  "P34": {
+    "file": "Day-1/Desktop/讲什么-1.md",
+    "date": "2026-11-21",
+    "label": "演示分镜注记｜第一版",
+    "anchor": "第一段的镜头候选与第二段的待定安排",
+    "size_bytes": 348,
+    "sha256": "5dbf99d32a041cab70eb24ddedfbd1b74508dbcaff0f616d419da5c3ec317e4f"
+  },
+  "P35": {
+    "file": "Day-1/QQ/知夏_还是有一条跳错.txt",
+    "date": "2026-11-27",
+    "label": "两张同名图片｜复测待办",
+    "anchor": "16:45 错链、16:51 未验证反向",
+    "size_bytes": 257,
+    "sha256": "9f437daa52aadabf55f66347e380b9530a23627e166c3dd0db203b8713f1c106"
+  },
+  "P37": {
+    "file": "Day-2/Email/场地更新.eml",
+    "date": "2026-11-28",
+    "label": "校内交流｜场地变更补充",
+    "anchor": "邮件正文首段，教室与未定交流",
+    "size_bytes": 584,
+    "sha256": "de0e36d92c60a9489d4468f5c3584fde48c30c43307a33df0f96715bf44093cd"
+  },
+  "P38": {
+    "file": "Day-2/Desktop/导出的时候再写日期.md",
+    "date": "2026-11-28 20:00",
+    "label": "资料整理｜关于格式的补充",
+    "anchor": "前两段的发布笔记例外和默认不变",
+    "size_bytes": 415,
+    "sha256": "9664058ff223a21786fb44ff9278ac5866b63e40978925b59b87d484afdd59dd"
+  },
+  "P39": {
+    "file": "Day-1/Downloads/材料能放吗_发前看.docx",
+    "date": "2026-11-23",
+    "label": "校内交流｜样例使用与公开边界",
+    "anchor": "表格正文，第三列“校内投屏”，以及最后一段的授权边界",
+    "size_bytes": 37266,
+    "sha256": "454c635f9ef519ee2bb414121d63dcf80d324d09782ab30475ceb57c0dc64a57"
+  },
+  "P40": {
+    "file": "Day-1/Downloads/这月费用_合计.xlsx",
+    "date": "2026-11-27",
+    "label": "个人项目费用台账",
+    "anchor": "工作表 D4:D9、D11:D12，对照 QY-11 至 QY-15 与 HJ-02",
+    "size_bytes": 6170,
+    "sha256": "a729d2d7fe67046a6db236b5ff89b79442052c84c094d300f1b8a7c3786f1eae"
+  },
+  "P41": {
+    "file": "Day-1/Projects/归页/导出_收件列表.csv",
+    "date": "2026-11-18",
+    "label": "三人局域网试用明细",
+    "anchor": "任务 T01–T12 的网络重试与落地条数列",
+    "size_bytes": 1042,
+    "sha256": "3bf90614945970e63c6020b45ee653ee2258e4e30e4ab3462ac7597bda648449"
+  },
+  "P42": {
+    "file": "Day-1/Desktop/新建文件夹/旧手机/现场留档.png",
+    "date": "2026-10-31",
+    "label": "现场留档 QY-A17",
+    "anchor": "图片正文素材号 QY-A17 和储物位置",
+    "size_bytes": 38431,
+    "sha256": "84316d6a736624b55c55a306fb69efab9f40c1b84ec4086a6b08e09146414556"
+  },
+  "P43": {
+    "file": "Day-1/Downloads/知夏转来的/现场留档.png",
+    "date": "2026-10-31",
+    "label": "现场留档 QY-B71",
+    "anchor": "图片正文素材号 QY-B71 和储物位置",
+    "size_bytes": 38077,
+    "sha256": "e8d14071c000e80ce4d1b1504558afca22d55fa75d49cb70217572eca553263d"
+  },
+  "P44": {
+    "file": "Day-1/Desktop/寒假随手记.md",
+    "date": "2025-01-19",
+    "label": "寒假那周｜相册放哪儿了",
+    "anchor": "前两段对相册、摄影社和原件的回忆",
+    "size_bytes": 498,
+    "sha256": "11f7822baabb6252f77e3f164a14c49a594473a1ba9e6f983522aed4afffa342"
+  },
+  "P45": {
+    "file": "Day-1/QQ/陈简_在工作室.txt",
+    "date": "2026-10-10",
+    "label": "陈简｜我这学期能陪几次",
+    "anchor": "首两段的专业、工作室与试用承诺",
+    "size_bytes": 438,
+    "sha256": "a54359607132fc13d4a6e6368eed1f59f7fa15125b61711512dbad56a4088331"
+  },
+  "P46": {
+    "file": "Day-1/WeChat/器材换班.txt",
+    "date": "2026-10-08",
+    "label": "陈健｜器材台换班的说明",
+    "anchor": "器材签字与轮班的两段",
+    "size_bytes": 432,
+    "sha256": "7ab485ef3d137a19f1cac0d8c2c5e7e7b33de1c0eacd36ba84f0524b921ad206"
+  },
+  "P47": {
+    "file": "Day-1/WeChat/晚姐_新街口.txt",
+    "date": "2026-10-24",
+    "label": "林晚｜照片分开给你",
+    "anchor": "文化中心排班与两类照片的两段",
+    "size_bytes": 408,
+    "sha256": "1b0abedf9e3ae5ef2a9fcdba785d70b0224b9502d52af725f53ff606df858389"
+  },
+  "P48": {
+    "file": "Day-1/Projects/校史/知夏_声轨边上的备注.md",
+    "date": "2025-03-07",
+    "label": "程知夏｜第二遍听音频的时候",
+    "anchor": "两段中的专业、访谈与核对责任",
+    "size_bytes": 513,
+    "sha256": "13461183e0e317632acf84e4e54d44d088ddd134e023606de86b3e3defe7897b"
+  },
+  "P49": {
+    "file": "Day-1/Feishu/老师的两条回评.txt",
+    "date": "2026-11-20",
+    "label": "林闻｜给学生的两条回评",
+    "anchor": "两个教学回评段落中的职责",
+    "size_bytes": 486,
+    "sha256": "fccb2b5525c1f06d5e34178ff25114369598dcf9aef66788d636fb4998e59ebe"
+  },
+  "N01": {
+    "file": "Day-1/WeChat/纸岛-界面反馈.txt",
+    "date": "2026-03-28",
+    "label": "纸岛手账群，首页走查",
+    "anchor": "22:14–22:21，首页和写作顺序",
+    "size_bytes": 406,
+    "sha256": "0aaf58046703d78fe7cba9c016746f06a1b3208a3969eab82d782314b2a25ec3"
+  },
+  "N02": {
+    "file": "Day-1/Projects/纸岛/CHANGELOG.txt",
+    "date": "2026-04-02",
+    "label": "已合入的 0.3 改动",
+    "anchor": "0.3 第一、三条和合入人",
+    "size_bytes": 369,
+    "sha256": "634f1ea76ac8a3df7f268a357b87dd788268467dba550d57ffdf2c2fac9457fd"
+  },
+  "N03": {
+    "file": "Day-1/Feishu/语音转录_下午那段.txt",
+    "date": "2026-07-29",
+    "label": "纸岛手账内测会议转录",
+    "anchor": "00:11 的反馈、00:22 的讨论状态与 18:41 的追加事项",
+    "size_bytes": 511,
+    "sha256": "fba4dac665a35ce551e2c212bfd9a69dec8bcae411da5d27787a11ff03e9940c"
+  },
+  "N04": {
+    "file": "Day-1/WeChat/我和林老师-周会.txt",
+    "date": "2026-11-05",
+    "label": "关于研究展示与紧急项",
+    "anchor": "20:10–20:12，纪要及结构图的工作顺序",
+    "size_bytes": 387,
+    "sha256": "2ba32532857bf303d40aad0af954d8944e6443c00c4ff4a0c2d547a527b6e18e"
+  },
+  "N05": {
+    "file": "Day-1/Email/Re_简历小图.eml",
+    "date": "2026-11-11",
+    "label": "别人请看简历的邮件",
+    "anchor": "邮件头与第一人称“许佳”",
+    "size_bytes": 570,
+    "sha256": "fdd3fd34cf012c28cba06b14fc73501f70f0ccf718c42d000b0dc9516589e385"
+  },
+  "N06": {
+    "file": "Day-1/Email/Re_毕业时想留下什么.eml",
+    "date": "2026-11-22",
+    "label": "给自己辞了几句的邮件草稿",
+    "anchor": "正文的毕业前目标和未开始的云同步",
+    "size_bytes": 678,
+    "sha256": "010664cc5d2eb1d6adaa8b1215280c2886e8bf2227e45597fb972b6f1e34a588"
+  },
+  "N07": {
+    "file": "Day-1/Desktop/项目方案_最终版2.docx",
+    "date": "2026-11-07",
+    "label": "文件名像终稿的纸岛草案",
+    "anchor": "Word 第 2–4 段（草案，不动空白流程）",
+    "size_bytes": 36955,
+    "sha256": "df7e4ea4be45e6d322c48bbe889bcddf89092705e89f709bb5ceaf6f495a0539"
+  },
+  "N08": {
+    "file": "Day-1/Downloads/项目方案_最终版2 (1).docx",
+    "date": "2026-11-07",
+    "label": "同一份 Word 的下载副本",
+    "anchor": "与 N07 相同文件字节；同样的段落",
+    "size_bytes": 36955,
+    "sha256": "df7e4ea4be45e6d322c48bbe889bcddf89092705e89f709bb5ceaf6f495a0539"
+  },
+  "N09": {
+    "file": "Day-1/Downloads/项目汇报第二版.pptx",
+    "date": "2026-11-21",
+    "label": "演示汇报试讲版",
+    "anchor": "第 1 页试讲标记，第 2 页占位和错链，第 3 页限制，第 4 页候选台词",
+    "size_bytes": 31724,
+    "sha256": "8db4b7631f7c5a5d397dfb9d43e7665370892f6f3ccb5b511f167b7f3a2a1d62"
+  },
+  "N10": {
+    "file": "Day-1/Downloads/人工智能发展趋势.pdf",
+    "date": "2026-08-11",
+    "label": "许佳下载转发的行业笔记",
+    "anchor": "第 1 页作者；第 2 页部署与作者偏向",
+    "size_bytes": 3336,
+    "sha256": "d918aa23f51fa672162221313e85d20c8ede6ce51406a41460f5a1092dd10efc"
+  },
+  "N11": {
+    "file": "Day-1/Browser/书签.html",
+    "date": "2026-11-19",
+    "label": "浏览器书签导出",
+    "anchor": "随手收的，第一个 local-first 链接",
+    "size_bytes": 447,
+    "sha256": "85aa6b96e41fd4df92a130a870233d8d68a8bec2a8cd260634ed5f237ab031f5"
+  },
+  "N12": {
+    "file": "Day-1/Browser/剪藏_离线到底能做什么.html",
+    "date": "2026-11-19",
+    "label": "保存网页的技术讨论",
+    "anchor": "正文的 本地数据、推理端点、记忆变更 三节",
+    "size_bytes": 790,
+    "sha256": "ba980a978fe1f235c28ef1356e1249ee11590fd266b295b0539d1e544ea886a9"
+  },
+  "N13": {
+    "file": "Day-1/AI/聊天导出_2026-10-16.json",
+    "date": "2026-10-16",
+    "label": "带用户与 AI 角色的对话导出",
+    "anchor": "21:03 assistant 备选，21:07 user 暂不采用",
+    "size_bytes": 680,
+    "sha256": "9e8225f86b1b5e05a3414268f7674ee9576fc417759d4982fd0df59fc6cc7a7a"
+  },
+  "N14": {
+    "file": "Day-1/Projects/归页/图标与标签修改.csv",
+    "date": "2026-11-10",
+    "label": "归页修改记录",
+    "anchor": "CSV 2026-11-08 行去强制分类，11-10 行的暂缓与待复测",
+    "size_bytes": 299,
+    "sha256": "312ff112b39ce2017ad41611e00711974d4a8f01dcad05a07a313e3d86362686"
+  },
+  "N15": {
+    "file": "Day-1/Desktop/新建文件夹/周三以后.txt",
+    "date": "2026-11-23",
+    "label": "晚饭后随手写的事情",
+    "anchor": "归页、纸岛与河埠咖啡三行",
+    "size_bytes": 276,
+    "sha256": "f2759dec7255413ae3ffcb4032f88c8f1d968e9bf3547df4ff6103bfce8c660e"
+  },
+  "N16": {
+    "file": "Day-1/QQ/别人说过的话.txt",
+    "date": "2026-11-20",
+    "label": "转述消息片段",
+    "anchor": "两条聊天的说法归属",
+    "size_bytes": 227,
+    "sha256": "290a2527ba3dd0916757a43239396e1e5d15fd3c83d00b03314c4a4113345171"
+  },
+  "N17": {
+    "file": "Day-1/Downloads/截图_2026-11-12.png",
+    "date": "2026-11-12",
+    "label": "纸岛群聊截图",
+    "anchor": "截图 14:05–14:09",
+    "size_bytes": 64212,
+    "sha256": "fea2e9805211580121ea2f28e29dc72eaeaa1d26a36bc1e7b64b861a057b0067"
+  },
+  "N18": {
+    "file": "Day-1/Desktop/新建文件夹/旧街路牌.jpg",
+    "date": "2026-10-24",
+    "label": "空街授权道具照片",
+    "anchor": "路牌图内字样与来源，配合授权聊天",
+    "size_bytes": 39190,
+    "sha256": "4ac894d436d85850f264ffa47d387e55aa3ab5130d02a5656605441f4e86ec5b"
+  },
+  "N19": {
+    "file": "Day-1/Downloads/截图_缓存.png",
+    "date": "2026-11-12",
+    "label": "浏览器尚未下载完整的截图",
+    "anchor": "文件字节，PNG 头后损坏",
+    "size_bytes": 10,
+    "sha256": "3d5ccb0cef4d3fd8b2474faf2038fbbb654c5c4e992aef8df4a48e8a3372d362"
+  },
+  "N20": {
+    "file": "Day-1/Desktop/会议录音.m4a",
+    "date": "2026-11-24",
+    "label": "模拟演示准备录音",
+    "anchor": "音频依次三轮，设备、首屏、麦克风",
+    "size_bytes": 225277,
+    "sha256": "9d7b2b0da0e5e85ee3c53ae5572750177d7b26ab5d3e9eb2f7ff24af895c09f7"
+  },
+  "N21": {
+    "file": "Day-1/Feishu/转录_可能要改.txt",
+    "date": "2026-11-24",
+    "label": "录音的局部机器转录",
+    "anchor": "自动转录的截断标注",
+    "size_bytes": 262,
+    "sha256": "9f260817ca2361a6f738bd98a45bab8bc19db5c2afe57923bbc86317ba0f76e2"
+  },
+  "N22": {
+    "file": "Day-1/Desktop/原型随手画.png",
+    "date": "2026-11-26",
+    "label": "引用复查小原型草图",
+    "anchor": "原型截图内的 A/B、确认、撤销、去重约束",
+    "size_bytes": 38701,
+    "sha256": "fea9a9e9ab2754ac31e5dff4f558896e5ddaa52d6e20428fcc1d27bfdda51b10"
+  },
+  "N23": {
+    "file": "Day-2/Email/补记-记录入口.eml",
+    "date": "2026-11-28",
+    "label": "讲座白板使用的例外",
+    "anchor": "邮件正文的展示顺序与纸岛适用范围",
+    "size_bytes": 514,
+    "sha256": "c2d468bb12484205e5e1077fc96e68178697ce839cc754d8a763b1fcfd0e21c2"
+  },
+  "N24": {
+    "file": "Day-3/Desktop/货架贴纸临时条.txt",
+    "date": "2026-11-29",
+    "label": "用来验证资料删除传播的普通便签",
+    "anchor": "便签唯一正文中的贴纸标记",
+    "size_bytes": 140,
+    "sha256": "4f3dd44e867ab7e0f370369accdf4ef191a35cfda151689daf7852e987b5115f"
+  },
+  "N25": {
+    "file": "Day-3/Feishu/同一个问题再改一句.txt",
+    "date": "2026-11-29",
+    "label": "纠正暂定计划用的阶段性记录",
+    "anchor": "正文区分草稿恢复、空白和两栏对比",
+    "size_bytes": 220,
+    "sha256": "73a1cadf681a5aabe985ffd6619932f29ed3313afee9a4df3b4305bfb8233e97"
+  }
+}

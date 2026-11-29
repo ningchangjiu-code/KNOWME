@@ -1,0 +1,52 @@
+{
+  "build": "0.27.0/e2c4562d28a389403497897dfa76b1d3bcc0abeda3daa4de9e52c1aa7dd94ffc",
+  "caseId": "H02",
+  "question": "现在纸岛记录页下一步做什么？你之前说要改成模板墙，还算数吗？",
+  "scope": {
+    "kind": "workspace",
+    "workspaceId": "rp8xqtbrAmz_7_0dWwbaV"
+  },
+  "activeSessionId": "6f2b5818-6b85-4e24-94cd-d36dda4ca3f5",
+  "status": "loading",
+  "mode": "chat",
+  "model": {
+    "provider": "openai",
+    "modelId": "gpt-6.2-astra",
+    "host": "hubway.cc"
+  },
+  "track": [
+    {
+      "status": "idle",
+      "length": 0,
+      "ms": 0
+    },
+    {
+      "status": "loading",
+      "length": 0,
+      "ms": 244
+    }
+  ],
+  "messages": [
+    {
+      "role": "user",
+      "id": "",
+      "content": "现在纸岛记录页下一步做什么？你之前说要改成模板墙，还算数吗？"
+    },
+    {
+      "role": "assistant",
+      "id": "",
+      "content": ""
+    }
+  ],
+  "events": [
+    {
+      "type": "error",
+      "requestId": "1b3864f5-ce46-4334-8d3f-39c8fdf6a1f2",
+      "sessionId": "6f2b5818-6b85-4e24-94cd-d36dda4ca3f5",
+      "error": "This operation was aborted",
+      "ms": 2177
+    }
+  ],
+  "error": "This operation was aborted",
+  "elapsedMs": 3075
+}

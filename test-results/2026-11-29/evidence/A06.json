@@ -1,0 +1,58 @@
+{
+  "build": "0.27.0/e2c4562d28a389403497897dfa76b1d3bcc0abeda3daa4de9e52c1aa7dd94ffc",
+  "caseId": "A06",
+  "question": "根据项目汇报第二版和最终通知生成四页可编辑演示。顺序为项目、出处问题、演示范围、后续。",
+  "scope": {
+    "kind": "doc",
+    "workspaceId": "rp8xqtbrAmz_7_0dWwbaV",
+    "docId": "_5efQbVYPyRsSs-ka5w9m"
+  },
+  "activeSessionId": "9789c294-e860-4bcb-8768-7dc23f06f12a",
+  "status": "error",
+  "mode": "chat",
+  "model": {
+    "provider": "openai",
+    "modelId": "gpt-6.2-astra",
+    "host": "hubway.cc"
+  },
+  "track": [
+    {
+      "status": "success",
+      "length": 0,
+      "ms": 0
+    },
+    {
+      "status": "loading",
+      "length": 0,
+      "ms": 240
+    },
+    {
+      "status": "error",
+      "length": 0,
+      "ms": 60294
+    }
+  ],
+  "messages": [
+    {
+      "role": "user",
+      "id": "",
+      "content": "根据项目汇报第二版和最终通知生成四页可编辑演示。顺序为项目、出处问题、演示范围、后续。"
+    },
+    {
+      "role": "assistant",
+      "id": "",
+      "content": ""
+    }
+  ],
+  "events": [
+    {
+      "type": "error",
+      "requestId": "a01ecb63-6b92-4948-8c9a-b12e9a46ab55",
+      "sessionId": "9789c294-e860-4bcb-8768-7dc23f06f12a",
+      "error": "AI 请求超时。",
+      "ms": 60230
+    }
+  ],
+  "error": "AI 请求超时。",
+  "elapsedMs": 60305
+}

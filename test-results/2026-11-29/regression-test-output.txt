@@ -1,0 +1,17 @@
+test_all_answer_criteria_exist_and_sources_are_explicit (test_suite.SuiteTests.test_all_answer_criteria_exist_and_sources_are_explicit) ... ok
+test_capture_command_exposes_only_public_case_request (test_suite.SuiteTests.test_capture_command_exposes_only_public_case_request) ... ok
+test_capture_phase_files_are_limited_per_case (test_suite.SuiteTests.test_capture_phase_files_are_limited_per_case) ... ok
+test_capture_rejects_unrelated_future_or_isolated_inputs (test_suite.SuiteTests.test_capture_rejects_unrelated_future_or_isolated_inputs) ... ok
+test_casebook_links_and_default_run_state (test_suite.SuiteTests.test_casebook_links_and_default_run_state) ... ok
+test_messy_file_types_are_deliberate (test_suite.SuiteTests.test_messy_file_types_are_deliberate) ... ok
+test_natural_enrollment_email_is_not_a_profile (test_suite.SuiteTests.test_natural_enrollment_email_is_not_a_profile) ... ok
+test_perfect_fields_without_review_are_not_a_product_pass (test_suite.SuiteTests.test_perfect_fields_without_review_are_not_a_product_pass) ... ok
+test_raw_archive_matches_map_and_has_no_answer_files (test_suite.SuiteTests.test_raw_archive_matches_map_and_has_no_answer_files) ... ok
+test_research_off_and_native_real_are_separate_cases (test_suite.SuiteTests.test_research_off_and_native_real_are_separate_cases) ... ok
+test_wrong_attachment_link_never_passes (test_suite.SuiteTests.test_wrong_attachment_link_never_passes) ... ok
+test_wrong_fact_is_failed_despite_existing_evidence_file (test_suite.SuiteTests.test_wrong_fact_is_failed_despite_existing_evidence_file) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 2.549s
+
+OK

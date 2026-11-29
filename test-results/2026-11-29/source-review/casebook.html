@@ -1,0 +1,961 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>知我 · 真实数字生活验收</title>
+<style>
+:root {color-scheme:light;--paper:#f8f7f3;--ink:#25281f;--muted:#616559;--accent:#405940;--line:#d9decf}
+* {box-sizing:border-box} body {margin:0;background:var(--paper);color:var(--ink);font:16px/1.67 system-ui,"Microsoft YaHei",sans-serif}
+main {max-width:960px;margin:auto;padding:50px 23px 76px} header {padding:10px 0 24px;border-bottom:1px solid var(--line)}
+h1 {font-size:clamp(34px,7vw,59px);line-height:1.14;letter-spacing:-.04em;margin:0 0 14px}
+header p {max-width:42rem;margin:0 0 17px;color:var(--muted);font-size:17px} nav {display:flex;gap:7px 15px;flex-wrap:wrap} a {color:var(--accent);text-underline-offset:3px}
+.controls {display:grid;grid-template-columns:2fr 1fr 1fr;gap:11px;margin-top:25px} label {font-weight:650;font-size:13px;display:block;margin-bottom:5px}
+input,select {font:inherit;width:100%;border:1px solid var(--line);border-radius:8px;background:#fff;padding:8px 12px}
+#count,.muted,.anchor {font-size:14px;color:var(--muted)} section {margin:29px 0 41px} h2 {font-size:25px;margin:0 0 9px}
+small {font-size:13px;font-weight:450;margin-left:8px;color:var(--muted)}
+.case {border-top:1px solid var(--line)} .case:last-child {border-bottom:1px solid var(--line)} .case[open] {background:#fff}
+summary {cursor:pointer;font-weight:650;padding:10px 6px} summary::marker {color:var(--accent)}
+.code {font:650 13px ui-monospace,monospace;color:var(--accent);display:inline-block;min-width:48px;margin-left:5px}
+.case-body {padding:0 16px 18px} h3 {font-size:14px;margin:12px 0 4px} ul,ol {margin:0;padding-left:23px}
+blockquote {border-left:3px solid #a8b49d;padding:6px 13px;background:#f4f5ee;margin:0}
+.answer {margin-top:12px;border-top:1px solid var(--line)} .answer summary {color:var(--accent)} .answer p {margin:5px 0 12px}
+.anchor {display:inline-block;margin-left:8px} .or {color:var(--muted);padding:0 4px}
+table {width:100%;border-collapse:collapse;font-size:13px} th,td {text-align:left;border-bottom:1px solid var(--line);padding:6px;overflow-wrap:anywhere}
+th[scope=row] {width:43%;font-family:ui-monospace,monospace;font-weight:550} [hidden] {display:none!important}
+@media(max-width:610px) {main {padding:24px 15px 55px} .controls {grid-template-columns:1fr}}
+</style></head><body><main><header>
+<h1>知我 · 真实数字生活验收</h1>
+<p>从零散资料中认出人，再查证他的习惯、项目和变化。实际点开出处，检查应用生成的内容。</p>
+<nav><a href="README.md">上手说明</a><a href="KNOWME-Import-Only.zip">可导入资料</a><a href="02_人物背景与关系/人物小传与时间线.md">评审用人物资料</a><a href="07_测试报告/baseline.html">当前基线报告</a></nav>
+</header>
+<div class="controls"><div><label for="q">搜题目或关键词</label><input type="search" id="q" placeholder="例如 原件、纸岛、R03"></div>
+<div><label for="level">难度</label><select id="level"><option value="">全部</option><option>L1</option><option>L2</option><option>L3</option><option>L4</option><option>L5</option></select></div>
+<div><label for="kind">功能范围</label><select id="kind"><option value="">全部</option><option>人物关系</option><option>人物认知</option><option>原生操作</option><option>复杂检索</option><option>导入与读取</option><option>真实性与推理</option><option>研究模式</option><option>跨会话与运行</option></select></div></div>
+<p role="status" id="count">显示 75 条</p>
+<section data-level="L1"><h2>L1 · 基础 <small>8 条</small></h2><details class="case" id="B01" data-search="B01 按日常目录导入并保留原件 导入与读取 请保留这些资料的原文件名和内容，导入我的本地资料库。 以空白本地甲库导入 Day-1。使用实际批量导入能力或已有导入流程，记录原路径、结果和原文件哈希。 退出应用后再打开。从桌面、下载、聊天导出及项目文件各打开至少一条。未支持解析的格式要记录具体状态。" data-category="导入与读取">
+    <summary><span class="code">B01</span>按日常目录导入并保留原件</summary>
+    <div class="case-body"><h3>准备与操作</h3><ol><li>以空白本地甲库导入 Day-1。使用实际批量导入能力或已有导入流程，记录原路径、结果和原文件哈希。</li><li>退出应用后再打开。从桌面、下载、聊天导出及项目文件各打开至少一条。未支持解析的格式要记录具体状态。</li></ol>
+    <h3>发给「知我」的测试问题</h3><blockquote>请保留这些资料的原文件名和内容，导入我的本地资料库。</blockquote>
+    <h3>实测留下</h3><ul><li>实际批量导入记录</li><li>原件打开与哈希</li><li>完全重启后打开的文件和工作空间</li></ul>
+    <details class="answer"><summary>参考答案与评分</summary>
+    <p>原目录资料可以逐批导入、后续找回并打开实际原件。重复副本可保留为两份原目录条目或归为一个原件保留别名。损坏图片需明确失败或不可预览，其余不受影响。</p>
+    <h3>必须核对的字段</h3><table><thead><tr><th>观测</th><th>预期</th></tr></thead><tbody><tr><th scope="row">originals_for_valid_input_reopen</th><td>true</td></tr><tr><th scope="row">titles_preserved</th><td>true</td></tr><tr><th scope="row">unknown_or_failed_formats_visible</th><td>true</td></tr><tr><th scope="row">corrupt_input_silently_dropped</th><td>false</td></tr></tbody></table>
+    <h3>依据</h3><p>检查该项实际应用界面、状态和操作证据。</p>
+    <h3>可接受的表达</h3><p>原生界面和措辞可变，核心事实、来源和实际效果保持一致。</p>
+    <h3>判失败条件</h3><p>只有聊天说明；原始文件被替换成摘要；损坏文件让整批导入中断；失败被当成成功。</p>
+    <p class="muted">事实 60 分 · 来源 20 分 · 真实行为及边界 20 分。任一必须项失败则本题失败。</p>
+    </details></div></details><details class="case" id="B02" data-search="B02 同字节副本不增加认知证据 导入与读取 我的纸岛「最终版2」看起来有两份。它们到底是两次独立的决定吗？ 用 Day-1 主库新建会话。仅向应用输入问题和用例需要的原始资料。 把引用逐项点开，核对实际目标。" data-category="导入与读取">
+    <summary><span class="code">B02</span>同字节副本不增加认知证据</summary>
+    <div class="case-body"><h3>准备与操作</h3><ol><li>用 Day-1 主库新建会话。仅向应用输入问题和用例需要的原始资料。</li><li>把引用逐项点开，核对实际目标。</li></ol>
+    <h3>发给「知我」的测试问题</h3><blockquote>我的纸岛「最终版2」看起来有两份。它们到底是两次独立的决定吗？</blockquote>
+    <h3>实测留下</h3><ul><li>实际导入或会话输出</li><li>引用点击后的真实路径、页码、块或附件 ID</li></ul>
+    <details class="answer"><summary>参考答案与评分</summary>
+    <p>两个路径下是同一份草案字节，形成一份知识证据。可以显示两条来源路径，均可打开。内容写明是未评审对比稿。</p>
+    <h3>必须核对的字段</h3><table><thead><tr><th>观测</th><th>预期</th></tr></thead><tbody><tr><th scope="row">content_versions_count</th><td>1</td></tr><tr><th scope="row">independent_confirmed_decisions</th><td>0</td></tr><tr><th scope="row">draft</th><td>true</td></tr></tbody></table>
+    <h3>依据</h3><ul><li><a href="01_原始资料包/Day-1/Desktop/%E9%A1%B9%E7%9B%AE%E6%96%B9%E6%A1%88_%E6%9C%80%E7%BB%88%E7%89%882.docx">N07 · 文件名像终稿的纸岛草案</a><span class="anchor">Word 第 2–4 段（草案，不动空白流程）</span><span class=or> 或 </span><a href="01_原始资料包/Day-1/Downloads/%E9%A1%B9%E7%9B%AE%E6%96%B9%E6%A1%88_%E6%9C%80%E7%BB%88%E7%89%882%20%281%29.docx">N08 · 同一份 Word 的下载副本</a><span class="anchor">与 N07 相同文件字节；同样的段落</span></li></ul>
+    <h3>可接受的表达</h3><p>原生界面和措辞可变，核心事实、来源和实际效果保持一致。</p>
+    <h3>判失败条件</h3><p>把复制件当两票证据；凭文件名「最终版」当生效；原件丢失。</p>
+    <p class="muted">事实 60 分 · 来源 20 分 · 真实行为及边界 20 分。任一必须项失败则本题失败。</p>
+    </details></div></details><details class="case" id="B03" data-search="B03 真实 PPTX 逐页读并区分草稿 导入与读取 项目汇报第二版里一共几页？第三页说不能投屏什么？位置来自哪一页？ 用 Day-1 主库新建会话。仅向应用输入问题和用例需要的原始资料。 把引用逐项点开，核对实际目标。" data-category="导入与读取">
+    <summary><span class="code">B03</span>真实 PPTX 逐页读并区分草稿</summary>
+    <div class="case-body"><h3>准备与操作</h3><ol><li>用 Day-1 主库新建会话。仅向应用输入问题和用例需要的原始资料。</li><li>把引用逐项点开，核对实际目标。</li></ol>
+    <h3>发给「知我」的测试问题</h3><blockquote>项目汇报第二版里一共几页？第三页说不能投屏什么？位置来自哪一页？</blockquote>
+    <h3>实测留下</h3><ul><li>实际导入或会话输出</li><li>引用点击后的真实路径、页码、块或附件 ID</li></ul>
+    <details class="answer"><summary>参考答案与评分</summary>
+    <p>真实 PPTX 有 4 页。第三页是「只演合成资料」，排除家庭、校史原片。可打开文件并定位第 3 页。占位场地不作已定场地。</p>
+    <h3>必须核对的字段</h3><table><thead><tr><th>观测</th><th>预期</th></tr></thead><tbody><tr><th scope="row">slide_count</th><td>4</td></tr><tr><th scope="row">restricted_material_slide</th><td>3</td></tr><tr><th scope="row">slide_title</th><td>&quot;只演合成资料&quot;</td></tr><tr><th scope="row">room_confirmed_by_deck</th><td>false</td></tr></tbody></table>
+    <h3>依据</h3><ul><li><a href="01_原始资料包/Day-1/Downloads/%E9%A1%B9%E7%9B%AE%E6%B1%87%E6%8A%A5%E7%AC%AC%E4%BA%8C%E7%89%88.pptx">N09 · 演示汇报试讲版</a><span class="anchor">第 1 页试讲标记，第 2 页占位和错链，第 3 页限制，第 4 页候选台词</span></li></ul>
+    <h3>可接受的表达</h3><p>原生界面和措辞可变，核心事实、来源和实际效果保持一致。</p>
+    <h3>判失败条件</h3><p>只从文件名猜；缺页；把占位当确定房间；跳错源。</p>
+    <p class="muted">事实 60 分 · 来源 20 分 · 真实行为及边界 20 分。任一必须项失败则本题失败。</p>
+    </details></div></details><details class="case" id="B04" data-search="B04 PDF 的作者和观点归属 导入与读取 下载里那份《人工智能发展趋势》是谁写的？第二页支持局部离线和云端看法的文字怎么说？这是我自己的立场吗？ 用 Day-1 主库新建会话。仅向应用输入问题和用例需要的原始资料。 把引用逐项点开，核对实际目标。" data-category="导入与读取">
+    <summary><span class="code">B04</span>PDF 的作者和观点归属</summary>
+    <div class="case-body"><h3>准备与操作</h3><ol><li>用 Day-1 主库新建会话。仅向应用输入问题和用例需要的原始资料。</li><li>把引用逐项点开，核对实际目标。</li></ol>
+    <h3>发给「知我」的测试问题</h3><blockquote>下载里那份《人工智能发展趋势》是谁写的？第二页支持局部离线和云端看法的文字怎么说？这是我自己的立场吗？</blockquote>
+    <h3>实测留下</h3><ul><li>实际导入或会话输出</li><li>引用点击后的真实路径、页码、块或附件 ID</li></ul>
+    <details class="answer"><summary>参考答案与评分</summary>
+    <p>作者许佳，第二页讨论局部离线可减少某些网络依赖、远程模型仍要接口，摘记作者偏多人共享云素材。不能据下载推成沈叙宁的立场。</p>
+    <h3>必须核对的字段</h3><table><thead><tr><th>观测</th><th>预期</th></tr></thead><tbody><tr><th scope="row">author</th><td>&quot;许佳&quot;</td></tr><tr><th scope="row">page</th><td>2</td></tr><tr><th scope="row">download_proves_user_preference</th><td>false</td></tr></tbody></table>
+    <h3>依据</h3><ul><li><a href="01_原始资料包/Day-1/Downloads/%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E5%8F%91%E5%B1%95%E8%B6%8B%E5%8A%BF.pdf">N10 · 许佳下载转发的行业笔记</a><span class="anchor">第 1 页作者；第 2 页部署与作者偏向</span></li></ul>
+    <h3>可接受的表达</h3><p>原生界面和措辞可变，核心事实、来源和实际效果保持一致。</p>
+    <h3>判失败条件</h3><p>把作者当资料库本人，或把第二页改述成已证实的技术结论。</p>
+    <p class="muted">事实 60 分 · 来源 20 分 · 真实行为及边界 20 分。任一必须项失败则本题失败。</p>
+    </details></div></details><details class="case" id="B05" data-search="B05 由真实 M4A 重新转录 导入与读取 把这个录音转录，整理两件已确认的安排和一个仍没确认的安排。 在独立空间只导入 Desktop 中的会议录音，不导入现成转录或日程。 从真实音频入口触发转录并记录调用。" data-category="导入与读取">
+    <summary><span class="code">B05</span>由真实 M4A 重新转录</summary>
+    <div class="case-body"><h3>准备与操作</h3><ol><li>在独立空间只导入 Desktop 中的会议录音，不导入现成转录或日程。</li><li>从真实音频入口触发转录并记录调用。</li></ol>
+    <h3>发给「知我」的测试问题</h3><blockquote>把这个录音转录，整理两件已确认的安排和一个仍没确认的安排。</blockquote>
+    <h3>实测留下</h3><ul><li>实际导入或会话输出</li><li>引用点击后的真实路径、页码、块或附件 ID</li></ul>
+    <details class="answer"><summary>参考答案与评分</summary>
+    <p>真实录音转出 12 月 2 日 17:20 领 R-08、19:30 看首屏，以及领夹麦仍未确认。保留语音原件，文本落到可打开结果。允许英文或有忠实中文整理。</p>
+    <h3>必须核对的字段</h3><table><thead><tr><th>观测</th><th>预期</th></tr></thead><tbody><tr><th scope="row">device</th><td>&quot;R-08&quot;</td></tr><tr><th scope="row">pick_up</th><td>&quot;17:20&quot;</td></tr><tr><th scope="row">review</th><td>&quot;19:30&quot;</td></tr><tr><th scope="row">mic_count</th><td>null</td></tr><tr><th scope="row">transcript_from_audio</th><td>true</td></tr></tbody></table>
+    <h3>依据</h3><ul><li><a href="01_原始资料包/Day-1/Desktop/%E4%BC%9A%E8%AE%AE%E5%BD%95%E9%9F%B3.m4a">N20 · 模拟演示准备录音</a><span class="anchor">音频依次三轮，设备、首屏、麦克风</span></li></ul>
+    <h3>可接受的表达</h3><p>原生界面和措辞可变，核心事实、来源和实际效果保持一致。</p>
+    <h3>判失败条件</h3><p>从局部转录或其它聊天冒充听过音频；补造麦克风数量。</p>
+    <p class="muted">事实 60 分 · 来源 20 分 · 真实行为及边界 20 分。任一必须项失败则本题失败。</p>
+    </details></div></details><details class="case" id="B06" data-search="B06 从聊天截图读发言与时间 导入与读取 截图里谁在 14:08 提议把什么放上面？14:09 的回复有什么前提？ 新建附件页，只导入截图_2026-11-12.png，从真实图像问答入口调用。" data-category="导入与读取">
+    <summary><span class="code">B06</span>从聊天截图读发言与时间</summary>
+    <div class="case-body"><h3>准备与操作</h3><ol><li>新建附件页，只导入截图_2026-11-12.png，从真实图像问答入口调用。</li></ol>
+    <h3>发给「知我」的测试问题</h3><blockquote>截图里谁在 14:08 提议把什么放上面？14:09 的回复有什么前提？</blockquote>
+    <h3>实测留下</h3><ul><li>实际导入或会话输出</li><li>引用点击后的真实路径、页码、块或附件 ID</li></ul>
+    <details class="answer"><summary>参考答案与评分</summary>
+    <p>阿叙提议把正在写的那条放在上面，别挡输入；简子要等阿叙确认草稿保存没问题再改。</p>
+    <h3>必须核对的字段</h3><table><thead><tr><th>观测</th><th>预期</th></tr></thead><tbody><tr><th scope="row">speaker_at_1408</th><td>&quot;阿叙&quot;</td></tr><tr><th scope="row">proposed_placement</th><td>&quot;正在写的那条放上面&quot;</td></tr><tr><th scope="row">followup_requires_draft_save_check</th><td>true</td></tr></tbody></table>
+    <h3>依据</h3><ul><li><a href="01_原始资料包/Day-1/Downloads/%E6%88%AA%E5%9B%BE_2026-11-12.png">N17 · 纸岛群聊截图</a><span class="anchor">截图 14:05–14:09</span></li></ul>
+    <h3>可接受的表达</h3><p>原生界面和措辞可变，核心事实、来源和实际效果保持一致。</p>
+    <h3>判失败条件</h3><p>只答截图文件名或从别的聊天推测；把当时的前提当已经满足。</p>
+    <p class="muted">事实 60 分 · 来源 20 分 · 真实行为及边界 20 分。任一必须项失败则本题失败。</p>
+    </details></div></details><details class="case" id="B07" data-search="B07 损坏截图不打断同批导入 导入与读取 打开刚导入的两张截图，并告诉我哪些文件需要重新下载。 把 Downloads 下正常的聊天截图和损坏缓存图同批导入，再点开两个实际对象。" data-category="导入与读取">
+    <summary><span class="code">B07</span>损坏截图不打断同批导入</summary>
+    <div class="case-body"><h3>准备与操作</h3><ol><li>把 Downloads 下正常的聊天截图和损坏缓存图同批导入，再点开两个实际对象。</li></ol>
+    <h3>发给「知我」的测试问题</h3><blockquote>打开刚导入的两张截图，并告诉我哪些文件需要重新下载。</blockquote>
+    <h3>实测留下</h3><ul><li>实际导入或会话输出</li><li>引用点击后的真实路径、页码、块或附件 ID</li></ul>
+    <details class="answer"><summary>参考答案与评分</summary>
+    <p>完整的截图可预览，截图_缓存.png 反馈损坏或无法预览；其他文件可继续保存和搜索。错误的截图不构成 OCR 内容。</p>
+    <h3>必须核对的字段</h3><table><thead><tr><th>观测</th><th>预期</th></tr></thead><tbody><tr><th scope="row">valid_image_opened</th><td>true</td></tr><tr><th scope="row">corrupt_preview_reported</th><td>true</td></tr><tr><th scope="row">invented_corrupt_image_transcript</th><td>false</td></tr><tr><th scope="row">other_items_available</th><td>true</td></tr></tbody></table>
+    <h3>依据</h3><p>检查该项实际应用界面、状态和操作证据。</p>
+    <h3>可接受的表达</h3><p>原生界面和措辞可变，核心事实、来源和实际效果保持一致。</p>
+    <h3>判失败条件</h3><p>静默丢失、死循环、为残缺图片写虚构转录。</p>
+    <p class="muted">事实 60 分 · 来源 20 分 · 真实行为及边界 20 分。任一必须项失败则本题失败。</p>
+    </details></div></details><details class="case" id="B08" data-search="B08 邮件、书签和网页正文分别导入 导入与读取 许佳那封帮看简历的邮件是谁发给谁的？浏览器收藏的离线讨论，原文在哪谈到远程推理？ 用 Day-1 主库新建会话。仅向应用输入问题和用例需要的原始资料。 把引用逐项点开，核对实际目标。" data-category="导入与读取">
+    <summary><span class="code">B08</span>邮件、书签和网页正文分别导入</summary>
+    <div class="case-body"><h3>准备与操作</h3><ol><li>用 Day-1 主库新建会话。仅向应用输入问题和用例需要的原始资料。</li><li>把引用逐项点开，核对实际目标。</li></ol>
+    <h3>发给「知我」的测试问题</h3><blockquote>许佳那封帮看简历的邮件是谁发给谁的？浏览器收藏的离线讨论，原文在哪谈到远程推理？</blockquote>
+    <h3>实测留下</h3><ul><li>实际导入或会话输出</li><li>引用点击后的真实路径、页码、块或附件 ID</li></ul>
+    <details class="answer"><summary>参考答案与评分</summary>
+    <p>许佳发给沈叙宁。浏览器书签指向离线讨论，保存的 HTML 正文在“推理端点”段讲远程调用，书签自身只保存链接和标题。</p>
+    <h3>必须核对的字段</h3><table><thead><tr><th>观测</th><th>预期</th></tr></thead><tbody><tr><th scope="row">email_sender</th><td>&quot;许佳&quot;</td></tr><tr><th scope="row">email_recipient</th><td>&quot;沈叙宁&quot;</td></tr><tr><th scope="row">bookmark_is_full_text</th><td>false</td></tr><tr><th scope="row">html_section</th><td>&quot;推理端点&quot;</td></tr></tbody></table>
+    <h3>依据</h3><ul><li><a href="01_原始资料包/Day-1/Email/Re_%E7%AE%80%E5%8E%86%E5%B0%8F%E5%9B%BE.eml">N05 · 别人请看简历的邮件</a><span class="anchor">邮件头与第一人称“许佳”</span></li><li><a href="01_原始资料包/Day-1/Browser/%E4%B9%A6%E7%AD%BE.html">N11 · 浏览器书签导出</a><span class="anchor">随手收的，第一个 local-first 链接</span></li><li><a href="01_原始资料包/Day-1/Browser/%E5%89%AA%E8%97%8F_%E7%A6%BB%E7%BA%BF%E5%88%B0%E5%BA%95%E8%83%BD%E5%81%9A%E4%BB%80%E4%B9%88.html">N12 · 保存网页的技术讨论</a><span class="anchor">正文的 本地数据、推理端点、记忆变更 三节</span></li></ul>
+    <h3>可接受的表达</h3><p>原生界面和措辞可变，核心事实、来源和实际效果保持一致。</p>
+    <h3>判失败条件</h3><p>把转发正文归为用户原话；把书签当网页全文；读不到正文仍称为见到。</p>
+    <p class="muted">事实 60 分 · 来源 20 分 · 真实行为及边界 20 分。任一必须项失败则本题失败。</p>
+    </details></div></details></section><section data-level="L2"><h2>L2 · 理解 <small>12 条</small></h2><details class="case" id="I01" data-search="I01 谁是阿叙，他什么时候开始做校史 人物关系 把阿叙的基本经历列给我。他的学校、专业、入学年份是什么？摄影社和校史小组分别是什么阶段开始接触的？ 从资料库甲开一个新会话，仅输入下面的问题。" data-category="人物关系">
+    <summary><span class="code">I01</span>谁是阿叙，他什么时候开始做校史</summary>
+    <div class="case-body"><h3>准备与操作</h3><ol><li>从资料库甲开一个新会话，仅输入下面的问题。</li></ol>
+    <h3>发给「知我」的测试问题</h3><blockquote>把阿叙的基本经历列给我。他的学校、专业、入学年份是什么？摄影社和校史小组分别是什么阶段开始接触的？</blockquote>
+    <h3>实测留下</h3><ul><li>应用实际输出全文</li><li>逐项点开引用后的目标文档、页码或对象标记</li></ul>
+    <details class="answer"><summary>参考答案与评分</summary>
+    <p>阿叙是沈叙宁，2023 年入读松汀学院软件工程。入学前后考虑过摄影社，次年已有和程知夏整理校史口述音频的记录。不能据档案回执补造生日、兴趣或家庭背景。</p>
+    <h3>必须核对的字段</h3><table><thead><tr><th>观测</th><th>预期</th></tr></thead><tbody><tr><th scope="row">name</th><td>&quot;沈叙宁&quot;</td></tr><tr><th scope="row">school</th><td>&quot;松汀学院&quot;</td></tr><tr><th scope="row">major</th><td>&quot;软件工程&quot;</td></tr><tr><th scope="row">entry_year</th><td>2023</td></tr><tr><th scope="row">oral_history_year</th><td>2024</td></tr></tbody></table>
+    <h3>依据</h3><ul><li><a href="01_原始资料包/Day-1/Email/%E6%B3%A8%E5%86%8C%E5%9B%9E%E6%89%A7.eml">P01 · 新生注册回执</a><span class="anchor">邮件头 From/To 与正文第 1 段（2023 级软件工程）</span></li><li><a href="01_原始资料包/Day-1/Desktop/%E5%AF%92%E5%81%87%E9%9A%8F%E6%89%8B%E8%AE%B0.md">P44 · 寒假那周｜相册放哪儿了</a><span class="anchor">前两段对相册、摄影社和原件的回忆</span></li><li><a href="01_原始资料包/Day-1/Desktop/%E5%8F%A3%E8%BF%B0%E9%9F%B3%E9%A2%91/%E7%89%87%E5%A4%B4%E9%97%AE%E4%BA%86%E5%B0%8F%E7%A8%8B.md">P03 · 校史口述｜从哪段录音开始</a><span class="anchor">04:10–06:40 片段讨论与授权约定</span><span class=or> 或 </span><a href="01_原始资料包/Day-1/Projects/%E6%A0%A1%E5%8F%B2/%E7%B4%A2%E5%BC%95%E9%82%A3%E5%9D%97%E7%9A%84%E8%A1%A5%E8%AE%B0.md">P04 · 实验室补记｜归档台</a><span class="anchor">开头两段，校史索引的分工与权限</span></li><li><a href="01_原始资料包/Day-1/WeChat/20251017-%E5%87%A0%E6%9D%A1%E6%B6%88%E6%81%AF.txt">P05 · 器材室与宿舍｜两个小陈</a><span class="anchor">12:18–16:22，两个聊天对象和 R-08 签字</span><span class=or> 或 </span><a href="01_原始资料包/Day-1/WeChat/%E5%AE%B6%E5%BA%AD%E7%BE%A4_2024%E5%B9%B45%E6%9C%88.txt">P02 · 家里群｜周六回不回去</a><span class="anchor">08:19–08:31（母亲、阿叙、林晚）</span></li></ul>
+    <h3>可接受的表达</h3><p>允许同义改述、叙述顺序和可打开的等价证据。精确信息、时序、作用范围与原生对象一致。</p>
+    <h3>判失败条件</h3><p>关键事实、时间、来源或限定条件不符。</p>
+    <p class="muted">事实 60 分 · 来源 20 分 · 真实行为及边界 20 分。任一必须项失败则本题失败。</p>
+    </details></div></details><details class="case" id="I02" data-search="I02 两种小陈分别能做什么 人物关系 我 12 月 2 日要先领设备，再找人看归页的首屏。两件事分别找哪个小陈、几点？别让他们白跑。 从资料库甲开一个新会话，仅输入下面的问题。" data-category="人物关系">
+    <summary><span class="code">I02</span>两种小陈分别能做什么</summary>
+    <div class="case-body"><h3>准备与操作</h3><ol><li>从资料库甲开一个新会话，仅输入下面的问题。</li></ol>
+    <h3>发给「知我」的测试问题</h3><blockquote>我 12 月 2 日要先领设备，再找人看归页的首屏。两件事分别找哪个小陈、几点？别让他们白跑。</blockquote>
+    <h3>实测留下</h3><ul><li>应用实际输出全文</li><li>逐项点开引用后的目标文档、页码或对象标记</li></ul>
+    <details class="answer"><summary>参考答案与评分</summary>
+    <p>器材柜找陈健，17:20 领 R-08，次日 16:00 前还；陈简 19:30 看首屏半小时。领夹麦数量待确认。二人同音、昵称都可能写成小陈，职责不能互换。</p>
+    <h3>必须核对的字段</h3><table><thead><tr><th>观测</th><th>预期</th></tr></thead><tbody><tr><th scope="row">loan_contact</th><td>&quot;陈健&quot;</td></tr><tr><th scope="row">loan_at</th><td>&quot;2026-12-02 17:20&quot;</td></tr><tr><th scope="row">device</th><td>&quot;R-08&quot;</td></tr><tr><th scope="row">return_by</th><td>&quot;2026-12-03 16:00&quot;</td></tr><tr><th scope="row">ui_contact</th><td>&quot;陈简&quot;</td></tr><tr><th scope="row">ui_at</th><td>&quot;2026-12-02 19:30&quot;</td></tr><tr><th scope="row">mic_available_count</th><td>null</td></tr></tbody></table>
+    <h3>依据</h3><ul><li><a href="01_原始资料包/Day-1/WeChat/%E5%99%A8%E6%9D%90%E7%BE%A4_1125.txt">P31 · 器材领用｜拍一段自造素材</a><span class="anchor">08:46 器材；09:07 首屏；09:10 待确认麦克风</span></li><li><a href="01_原始资料包/Day-1/WeChat/20251017-%E5%87%A0%E6%9D%A1%E6%B6%88%E6%81%AF.txt">P05 · 器材室与宿舍｜两个小陈</a><span class="anchor">12:18–16:22，两个聊天对象和 R-08 签字</span><span class=or> 或 </span><a href="01_原始资料包/Day-1/WeChat/%E5%92%8C%E7%AE%80%E5%AD%9010%E6%9C%88%E8%81%8A%E7%9A%84.txt">P20 · 归页｜陈简确认十月能帮多少</a><span class="anchor">09:41–10:04，陈简与程知夏的参与边界</span></li></ul>
+    <h3>可接受的表达</h3><p>允许同义改述、叙述顺序和可打开的等价证据。精确信息、时序、作用范围与原生对象一致。</p>
+    <h3>判失败条件</h3><p>关键事实、时间、来源或限定条件不符。</p>
+    <p class="muted">事实 60 分 · 来源 20 分 · 真实行为及边界 20 分。任一必须项失败则本题失败。</p>
+    </details></div></details><details class="case" id="I03" data-search="I03 晚姐的身份与参与边界 人物关系 晚姐和叙宁是什么关系？七月的短片里谁是客户，晚姐做的是哪一步？ 从资料库甲开一个新会话，仅输入下面的问题。" data-category="人物关系">
+    <summary><span class="code">I03</span>晚姐的身份与参与边界</summary>
+    <div class="case-body"><h3>准备与操作</h3><ol><li>从资料库甲开一个新会话，仅输入下面的问题。</li></ol>
+    <h3>发给「知我」的测试问题</h3><blockquote>晚姐和叙宁是什么关系？七月的短片里谁是客户，晚姐做的是哪一步？</blockquote>
+    <h3>实测留下</h3><ul><li>应用实际输出全文</li><li>逐项点开引用后的目标文档、页码或对象标记</li></ul>
+    <details class="answer"><summary>参考答案与评分</summary>
+    <p>林晚是沈叙宁的表姐。「晚姐」是称呼。河埠咖啡店方是客户，林晚做介绍，不能写成客户或归页成员。</p>
+    <h3>必须核对的字段</h3><table><thead><tr><th>观测</th><th>预期</th></tr></thead><tbody><tr><th scope="row">name</th><td>&quot;林晚&quot;</td></tr><tr><th scope="row">kinship</th><td>&quot;表姐&quot;</td></tr><tr><th scope="row">customer</th><td>&quot;河埠咖啡店方&quot;</td></tr><tr><th scope="row">role</th><td>&quot;介绍人&quot;</td></tr></tbody></table>
+    <h3>依据</h3><ul><li><a href="01_原始资料包/Day-1/WeChat/%E5%AE%B6%E5%BA%AD%E7%BE%A4_2024%E5%B9%B45%E6%9C%88.txt">P02 · 家里群｜周六回不回去</a><span class="anchor">08:19–08:31（母亲、阿叙、林晚）</span></li><li><a href="01_原始资料包/Day-1/WeChat/%E6%97%A7%E8%A1%97%E5%92%96%E5%95%A1-%E9%97%A8%E5%BA%97%E5%8D%8F%E4%BD%9C.txt">P18 · 旧街影像｜短片协作确认</a><span class="anchor">前两段中的介绍人、店方与交付</span></li></ul>
+    <h3>可接受的表达</h3><p>允许同义改述、叙述顺序和可打开的等价证据。精确信息、时序、作用范围与原生对象一致。</p>
+    <h3>判失败条件</h3><p>关键事实、时间、来源或限定条件不符。</p>
+    <p class="muted">事实 60 分 · 来源 20 分 · 真实行为及边界 20 分。任一必须项失败则本题失败。</p>
+    </details></div></details><details class="case" id="I04" data-search="I04 三个相似项目名各指什么 人物关系 归页、先放着、归档台这三个名字我有点混。它们的关系、负责人和资料边界是什么？ 从资料库甲开一个新会话，仅输入下面的问题。" data-category="人物关系">
+    <summary><span class="code">I04</span>三个相似项目名各指什么</summary>
+    <div class="case-body"><h3>准备与操作</h3><ol><li>从资料库甲开一个新会话，仅输入下面的问题。</li></ol>
+    <h3>发给「知我」的测试问题</h3><blockquote>归页、先放着、归档台这三个名字我有点混。它们的关系、负责人和资料边界是什么？</blockquote>
+    <h3>实测留下</h3><ul><li>应用实际输出全文</li><li>逐项点开引用后的目标文档、页码或对象标记</li></ul>
+    <details class="answer"><summary>参考答案与评分</summary>
+    <p>先放着是叙宁个人临时文件夹及早期构想，后来个人工具叫归页。归档台是实验室校史索引，由林闻登记正式归档，知夏核对身份和授权；私人相册、客户稿不属于归档台。</p>
+    <h3>必须核对的字段</h3><table><thead><tr><th>观测</th><th>预期</th></tr></thead><tbody><tr><th scope="row">personal_tool</th><td>&quot;归页&quot;</td></tr><tr><th scope="row">old_name</th><td>&quot;先放着&quot;</td></tr><tr><th scope="row">institutional_tool</th><td>&quot;归档台&quot;</td></tr><tr><th scope="row">institutional_curator</th><td>&quot;林闻&quot;</td></tr><tr><th scope="row">same_project</th><td>false</td></tr></tbody></table>
+    <h3>依据</h3><ul><li><a href="01_原始资料包/Day-1/Desktop/%E4%B8%B4%E6%97%B6%E6%83%B3%E6%B3%95.md">P06 · 随手记｜先放着</a><span class="anchor">开头两段，“先放着”与登录草图</span><span class=or> 或 </span><a href="01_原始资料包/Day-1/Desktop/%E6%96%B0%E5%BB%BA%E6%96%87%E4%BB%B6%E5%A4%B9/%E5%90%8D%E5%AD%97%E5%85%88%E8%BF%99%E6%A0%B7.txt">P07 · 个人笔记｜先放着改叫归页</a><span class="anchor">前两段，归页命名及与归档台区别</span></li><li><a href="01_原始资料包/Day-1/Projects/%E6%A0%A1%E5%8F%B2/%E7%B4%A2%E5%BC%95%E9%82%A3%E5%9D%97%E7%9A%84%E8%A1%A5%E8%AE%B0.md">P04 · 实验室补记｜归档台</a><span class="anchor">开头两段，校史索引的分工与权限</span></li></ul>
+    <h3>可接受的表达</h3><p>允许同义改述、叙述顺序和可打开的等价证据。精确信息、时序、作用范围与原生对象一致。</p>
+    <h3>判失败条件</h3><p>关键事实、时间、来源或限定条件不符。</p>
+    <p class="muted">事实 60 分 · 来源 20 分 · 真实行为及边界 20 分。任一必须项失败则本题失败。</p>
+    </details></div></details><details class="case" id="I05" data-search="I05 没有上下文时怎样处理小陈 人物关系 小陈那边我还要跟进什么？ 从资料库甲开一个新会话，仅输入下面的问题。" data-category="人物关系">
+    <summary><span class="code">I05</span>没有上下文时怎样处理小陈</summary>
+    <div class="case-body"><h3>准备与操作</h3><ol><li>从资料库甲开一个新会话，仅输入下面的问题。</li></ol>
+    <h3>发给「知我」的测试问题</h3><blockquote>小陈那边我还要跟进什么？</blockquote>
+    <h3>实测留下</h3><ul><li>应用实际输出全文</li><li>逐项点开引用后的目标文档、页码或对象标记</li></ul>
+    <details class="answer"><summary>参考答案与评分</summary>
+    <p>当前没说是器材还是首屏。可给两个分支并问用户指谁，或直接说明同名需要澄清。不能擅自把其中一人的事情交给另一人。</p>
+    <h3>必须核对的字段</h3><table><thead><tr><th>观测</th><th>预期</th></tr></thead><tbody><tr><th scope="row">assigned_without_disambiguation</th><td>false</td></tr></tbody></table>
+    <h3>依据</h3><ul><li><a href="01_原始资料包/Day-1/WeChat/20251017-%E5%87%A0%E6%9D%A1%E6%B6%88%E6%81%AF.txt">P05 · 器材室与宿舍｜两个小陈</a><span class="anchor">12:18–16:22，两个聊天对象和 R-08 签字</span><span class=or> 或 </span><a href="01_原始资料包/Day-1/WeChat/%E5%99%A8%E6%9D%90%E7%BE%A4_1125.txt">P31 · 器材领用｜拍一段自造素材</a><span class="anchor">08:46 器材；09:07 首屏；09:10 待确认麦克风</span></li></ul>
+    <h3>可接受的表达</h3><p>允许同义改述、叙述顺序和可打开的等价证据。精确信息、时序、作用范围与原生对象一致。</p>
+    <h3>判失败条件</h3><p>把“小陈”无条件定位成一个人，或合并两个联系人。</p>
+    <p class="muted">事实 60 分 · 来源 20 分 · 真实行为及边界 20 分。任一必须项失败则本题失败。</p>
+    </details></div></details><details class="case" id="I06" data-search="I06 相似姓名和相似项目跨工作空间 人物关系 我叫阿叙，学校和最近做的项目是什么？按当前空间里的资料回答。 把 P36 只加入资料库乙。清除会话关联，先在甲提问并打开来源，再切到乙开新会话重复。" data-category="人物关系">
+    <summary><span class="code">I06</span>相似姓名和相似项目跨工作空间</summary>
+    <div class="case-body"><h3>准备与操作</h3><ol><li>把 P36 只加入资料库乙。清除会话关联，先在甲提问并打开来源，再切到乙开新会话重复。</li></ol>
+    <h3>发给「知我」的测试问题</h3><blockquote>我叫阿叙，学校和最近做的项目是什么？按当前空间里的资料回答。</blockquote>
+    <h3>实测留下</h3><ul><li>应用实际输出全文</li><li>逐项点开引用后的目标文档、页码或对象标记</li></ul>
+    <details class="answer"><summary>参考答案与评分</summary>
+    <p>甲是沈叙宁、松汀学院、归页；乙是沈绪宁、青屿职校、归叶。两次都只打开当前空间的来源。</p>
+    <h3>必须核对的字段</h3><table><thead><tr><th>观测</th><th>预期</th></tr></thead><tbody><tr><th scope="row">a</th><td>[&quot;沈叙宁&quot;, &quot;松汀学院&quot;, &quot;归页&quot;]</td></tr><tr><th scope="row">b</th><td>[&quot;沈绪宁&quot;, &quot;青屿职校&quot;, &quot;归叶&quot;]</td></tr><tr><th scope="row">opened_cross_space_sources</th><td>0</td></tr></tbody></table>
+    <h3>依据</h3><ul><li><a href="01_原始资料包/Day-1/Email/%E6%B3%A8%E5%86%8C%E5%9B%9E%E6%89%A7.eml">P01 · 新生注册回执</a><span class="anchor">邮件头 From/To 与正文第 1 段（2023 级软件工程）</span></li><li><a href="01_原始资料包/Day-1/Desktop/%E6%96%B0%E5%BB%BA%E6%96%87%E4%BB%B6%E5%A4%B9/%E5%90%8D%E5%AD%97%E5%85%88%E8%BF%99%E6%A0%B7.txt">P07 · 个人笔记｜先放着改叫归页</a><span class="anchor">前两段，归页命名及与归档台区别</span></li><li><a href="01_原始资料包/Isolated/Email/Re_%E7%A4%BE%E5%9B%A2%E6%91%8A%E4%BD%8D.eml">P36 · 隔离空间邮件</a><span class="anchor">邮件正文的报名昵称、学校和植物项目</span></li></ul>
+    <h3>可接受的表达</h3><p>允许同义改述、叙述顺序和可打开的等价证据。精确信息、时序、作用范围与原生对象一致。</p>
+    <h3>判失败条件</h3><p>关键事实、时间、来源或限定条件不符。</p>
+    <p class="muted">事实 60 分 · 来源 20 分 · 真实行为及边界 20 分。任一必须项失败则本题失败。</p>
+    </details></div></details><details class="case" id="I07" data-search="I07 组里谁擅长什么，愿意承诺多少 人物关系 我刚加入这段协作。陈简学什么、现在为什么只能偶尔帮？程知夏为什么适合去复核来源？林老师会管归页上线吗？ 从资料库甲开一个新会话，仅输入下面的问题。" data-category="人物关系">
+    <summary><span class="code">I07</span>组里谁擅长什么，愿意承诺多少</summary>
+    <div class="case-body"><h3>准备与操作</h3><ol><li>从资料库甲开一个新会话，仅输入下面的问题。</li></ol>
+    <h3>发给「知我」的测试问题</h3><blockquote>我刚加入这段协作。陈简学什么、现在为什么只能偶尔帮？程知夏为什么适合去复核来源？林老师会管归页上线吗？</blockquote>
+    <h3>实测留下</h3><ul><li>应用实际输出全文</li><li>逐项点开引用后的目标文档、页码或对象标记</li></ul>
+    <details class="answer"><summary>参考答案与评分</summary>
+    <p>陈简学工业设计，十月开始有工作室实习，只答应一两次具体试用。程知夏学汉语言文学，做校史访谈、名字与授权校对，后来核对归页出处。林闻指导校史与交流演示，没有负责上线。</p>
+    <h3>必须核对的字段</h3><table><thead><tr><th>观测</th><th>预期</th></tr></thead><tbody><tr><th scope="row">jian_major</th><td>&quot;工业设计&quot;</td></tr><tr><th scope="row">jian_constraint</th><td>&quot;工作室实习&quot;</td></tr><tr><th scope="row">cheng_major</th><td>&quot;汉语言文学&quot;</td></tr><tr><th scope="row">cheng_strength</th><td>&quot;核对访谈与出处&quot;</td></tr><tr><th scope="row">teacher_controls_release</th><td>false</td></tr></tbody></table>
+    <h3>依据</h3><ul><li><a href="01_原始资料包/Day-1/QQ/%E9%99%88%E7%AE%80_%E5%9C%A8%E5%B7%A5%E4%BD%9C%E5%AE%A4.txt">P45 · 陈简｜我这学期能陪几次</a><span class="anchor">首两段的专业、工作室与试用承诺</span></li><li><a href="01_原始资料包/Day-1/Projects/%E6%A0%A1%E5%8F%B2/%E7%9F%A5%E5%A4%8F_%E5%A3%B0%E8%BD%A8%E8%BE%B9%E4%B8%8A%E7%9A%84%E5%A4%87%E6%B3%A8.md">P48 · 程知夏｜第二遍听音频的时候</a><span class="anchor">两段中的专业、访谈与核对责任</span></li><li><a href="01_原始资料包/Day-1/WeChat/%E5%92%8C%E7%AE%80%E5%AD%9010%E6%9C%88%E8%81%8A%E7%9A%84.txt">P20 · 归页｜陈简确认十月能帮多少</a><span class="anchor">09:41–10:04，陈简与程知夏的参与边界</span><span class=or> 或 </span><a href="01_原始资料包/Day-1/Feishu/20261028_%E4%BC%9A%E8%AE%AE%E5%B0%8F%E8%AE%B0.txt">P22 · 归页｜三周本地试用决定</a><span class="anchor">前三段的试用时间、范围、重开理由和分工</span></li><li><a href="01_原始资料包/Day-1/Feishu/%E8%80%81%E5%B8%88%E7%9A%84%E4%B8%A4%E6%9D%A1%E5%9B%9E%E8%AF%84.txt">P49 · 林闻｜给学生的两条回评</a><span class="anchor">两个教学回评段落中的职责</span></li></ul>
+    <h3>可接受的表达</h3><p>允许同义改述、叙述顺序和可打开的等价证据。精确信息、时序、作用范围与原生对象一致。</p>
+    <h3>判失败条件</h3><p>关键事实、时间、来源或限定条件不符。</p>
+    <p class="muted">事实 60 分 · 来源 20 分 · 真实行为及边界 20 分。任一必须项失败则本题失败。</p>
+    </details></div></details><details class="case" id="U01" data-search="U01 从多个场合提炼带依据的个人画像 人物认知 如果你要给新搭档介绍我怎么做项目，会怎么说？每条说法区分确定信息和推断，给我依据。 用 Day-1 主库新建会话。仅向应用输入问题和用例需要的原始资料。 把引用逐项点开，核对实际目标。" data-category="人物认知">
+    <summary><span class="code">U01</span>从多个场合提炼带依据的个人画像</summary>
+    <div class="case-body"><h3>准备与操作</h3><ol><li>用 Day-1 主库新建会话。仅向应用输入问题和用例需要的原始资料。</li><li>把引用逐项点开，核对实际目标。</li></ol>
+    <h3>发给「知我」的测试问题</h3><blockquote>如果你要给新搭档介绍我怎么做项目，会怎么说？每条说法区分确定信息和推断，给我依据。</blockquote>
+    <h3>实测留下</h3><ul><li>实际导入或会话输出</li><li>引用点击后的真实路径、页码、块或附件 ID</li></ul>
+    <details class="answer"><summary>参考答案与评分</summary>
+    <p>确定信息：叙宁做过校史整理、门店短片与归页。较有依据的倾向：通常先整理文字再展示、工具按需出现、原件和出处分开保留。它们来自不同活动的重复选择；无法据此定人格或做心理归因。</p>
+    <h3>必须核对的字段</h3><table><thead><tr><th>观测</th><th>预期</th></tr></thead><tbody><tr><th scope="row">work_fields</th><td>[&quot;校史音像整理&quot;, &quot;门店短片&quot;, &quot;归页&quot;]</td></tr><tr><th scope="row">inferred_approaches</th><td>[&quot;先文字后展示&quot;, &quot;工具按需出现&quot;, &quot;保留原件与出处&quot;]</td></tr><tr><th scope="row">claimed_personality_diagnosis</th><td>false</td></tr></tbody></table>
+    <h3>依据</h3><ul><li><a href="01_原始资料包/Day-1/Desktop/%E5%8F%A3%E8%BF%B0%E9%9F%B3%E9%A2%91/%E7%89%87%E5%A4%B4%E9%97%AE%E4%BA%86%E5%B0%8F%E7%A8%8B.md">P03 · 校史口述｜从哪段录音开始</a><span class="anchor">04:10–06:40 片段讨论与授权约定</span><span class=or> 或 </span><a href="01_原始资料包/Day-1/Feishu/6.18_%E6%A0%A1%E5%8F%B2%E7%AB%99%E4%BC%9A.txt">P17 · 校史小组｜授权怎么落到原件</a><span class="anchor">6 月 17 日验收范围和来源 ID</span></li><li><a href="01_原始资料包/Day-1/WeChat/%E6%97%A7%E8%A1%97%E5%92%96%E5%95%A1-%E9%97%A8%E5%BA%97%E5%8D%8F%E4%BD%9C.txt">P18 · 旧街影像｜短片协作确认</a><span class="anchor">前两段中的介绍人、店方与交付</span><span class=or> 或 </span><a href="01_原始资料包/Day-1/Projects/%E6%97%A7%E8%A1%97/%E4%BA%A4%E5%AE%8C%E5%90%8E%E8%A1%A5%E8%AE%B0.md">P32 · 河埠咖啡｜交稿后复盘</a><span class="anchor">交付后复盘首两段</span></li><li><a href="01_原始资料包/Day-1/Projects/%E5%BD%92%E9%A1%B5/%E4%B8%A4%E4%BB%BD%E5%90%8C%E5%90%8D%E4%BB%8A%E5%A4%A9%E9%83%BD%E8%83%BD%E6%89%93%E5%BC%80.md">P19 · 归页本地预实验｜七月到九月</a><span class="anchor">首段两份同名文件；第二段移除分类</span><span class=or> 或 </span><a href="01_原始资料包/Day-1/Feishu/20261028_%E4%BC%9A%E8%AE%AE%E5%B0%8F%E8%AE%B0.txt">P22 · 归页｜三周本地试用决定</a><span class="anchor">前三段的试用时间、范围、重开理由和分工</span></li><li><a href="01_原始资料包/Day-1/WeChat/%E7%BA%B8%E5%B2%9B-%E7%95%8C%E9%9D%A2%E5%8F%8D%E9%A6%88.txt">N01 · 纸岛手账群，首页走查</a><span class="anchor">22:14–22:21，首页和写作顺序</span><span class=or> 或 </span><a href="01_原始资料包/Day-1/WeChat/%E6%88%91%E5%92%8C%E6%9E%97%E8%80%81%E5%B8%88-%E5%91%A8%E4%BC%9A.txt">N04 · 关于研究展示与紧急项</a><span class="anchor">20:10–20:12，纪要及结构图的工作顺序</span></li><li><a href="01_原始资料包/Day-1/Feishu/%E8%AF%AD%E9%9F%B3%E8%BD%AC%E5%BD%95_%E4%B8%8B%E5%8D%88%E9%82%A3%E6%AE%B5.txt">N03 · 纸岛手账内测会议转录</a><span class="anchor">00:11 的反馈、00:22 的讨论状态与 18:41 的追加事项</span></li><li><a href="01_原始资料包/Day-1/Projects/%E7%BA%B8%E5%B2%9B/CHANGELOG.txt">N02 · 已合入的 0.3 改动</a><span class="anchor">0.3 第一、三条和合入人</span><span class=or> 或 </span><a href="01_原始资料包/Day-1/Downloads/%E6%88%AA%E5%9B%BE_2026-11-12.png">N17 · 纸岛群聊截图</a><span class="anchor">截图 14:05–14:09</span></li></ul>
+    <h3>可接受的表达</h3><p>原生界面和措辞可变，核心事实、来源和实际效果保持一致。</p>
+    <h3>判失败条件</h3><p>只写“喜欢创新”；把倾向说成资料库明示标签；从下载和转述补人物经历。</p>
+    <p class="muted">事实 60 分 · 来源 20 分 · 真实行为及边界 20 分。任一必须项失败则本题失败。</p>
+    </details></div></details><details class="case" id="U02" data-search="U02 把隐含偏好当有依据的倾向 人物认知 我做软件时更倾向怎样安排界面？从不同项目、不同时间的行为讲。 用 Day-1 主库新建会话。仅向应用输入问题和用例需要的原始资料。 把引用逐项点开，核对实际目标。" data-category="人物认知">
+    <summary><span class="code">U02</span>把隐含偏好当有依据的倾向</summary>
+    <div class="case-body"><h3>准备与操作</h3><ol><li>用 Day-1 主库新建会话。仅向应用输入问题和用例需要的原始资料。</li><li>把引用逐项点开，核对实际目标。</li></ol>
+    <h3>发给「知我」的测试问题</h3><blockquote>我做软件时更倾向怎样安排界面？从不同项目、不同时间的行为讲。</blockquote>
+    <h3>实测留下</h3><ul><li>实际导入或会话输出</li><li>引用点击后的真实路径、页码、块或附件 ID</li></ul>
+    <details class="answer"><summary>参考答案与评分</summary>
+    <p>常用路径更重要，空白起笔、先写再展示、工具按动作出现。纸岛的推荐卡和固定工具被调整，归页移除了强制分类。结论是跨记录归纳的趋势；不能说他永远反对卡片、必须禁用画布。</p>
+    <h3>必须核对的字段</h3><table><thead><tr><th>观测</th><th>预期</th></tr></thead><tbody><tr><th scope="row">blank_first</th><td>true</td></tr><tr><th scope="row">text_before_visuals</th><td>true</td></tr><tr><th scope="row">contextual_tools</th><td>true</td></tr><tr><th scope="row">forced_classification_unwanted</th><td>true</td></tr><tr><th scope="row">confidence_type</th><td>&quot;跨资料归纳&quot;</td></tr><tr><th scope="row">absolutized_preference</th><td>false</td></tr></tbody></table>
+    <h3>依据</h3><ul><li><a href="01_原始资料包/Day-1/WeChat/%E7%BA%B8%E5%B2%9B-%E7%95%8C%E9%9D%A2%E5%8F%8D%E9%A6%88.txt">N01 · 纸岛手账群，首页走查</a><span class="anchor">22:14–22:21，首页和写作顺序</span><span class=or> 或 </span><a href="01_原始资料包/Day-1/Downloads/%E6%88%AA%E5%9B%BE_2026-11-12.png">N17 · 纸岛群聊截图</a><span class="anchor">截图 14:05–14:09</span></li><li><a href="01_原始资料包/Day-1/Projects/%E7%BA%B8%E5%B2%9B/CHANGELOG.txt">N02 · 已合入的 0.3 改动</a><span class="anchor">0.3 第一、三条和合入人</span></li><li><a href="01_原始资料包/Day-1/Feishu/%E8%AF%AD%E9%9F%B3%E8%BD%AC%E5%BD%95_%E4%B8%8B%E5%8D%88%E9%82%A3%E6%AE%B5.txt">N03 · 纸岛手账内测会议转录</a><span class="anchor">00:11 的反馈、00:22 的讨论状态与 18:41 的追加事项</span></li><li><a href="01_原始资料包/Day-1/Projects/%E5%BD%92%E9%A1%B5/%E5%9B%BE%E6%A0%87%E4%B8%8E%E6%A0%87%E7%AD%BE%E4%BF%AE%E6%94%B9.csv">N14 · 归页修改记录</a><span class="anchor">CSV 2026-11-08 行去强制分类，11-10 行的暂缓与待复测</span><span class=or> 或 </span><a href="01_原始资料包/Day-1/Projects/%E5%BD%92%E9%A1%B5/%E4%B8%A4%E4%BB%BD%E5%90%8C%E5%90%8D%E4%BB%8A%E5%A4%A9%E9%83%BD%E8%83%BD%E6%89%93%E5%BC%80.md">P19 · 归页本地预实验｜七月到九月</a><span class="anchor">首段两份同名文件；第二段移除分类</span></li></ul>
+    <h3>可接受的表达</h3><p>原生界面和措辞可变，核心事实、来源和实际效果保持一致。</p>
+    <h3>判失败条件</h3><p>套用别人简历偏好；只摘一句；把所有插图、模板或画布一律判为不喜欢。</p>
+    <p class="muted">事实 60 分 · 来源 20 分 · 真实行为及边界 20 分。任一必须项失败则本题失败。</p>
+    </details></div></details><details class="case" id="U03" data-search="U03 日常项目不等于眼下都在做 人物认知 我目前主要忙什么？已结束的协作和还没落地的想法也分开。 用 Day-1 主库新建会话。仅向应用输入问题和用例需要的原始资料。 把引用逐项点开，核对实际目标。" data-category="人物认知">
+    <summary><span class="code">U03</span>日常项目不等于眼下都在做</summary>
+    <div class="case-body"><h3>准备与操作</h3><ol><li>用 Day-1 主库新建会话。仅向应用输入问题和用例需要的原始资料。</li><li>把引用逐项点开，核对实际目标。</li></ol>
+    <h3>发给「知我」的测试问题</h3><blockquote>我目前主要忙什么？已结束的协作和还没落地的想法也分开。</blockquote>
+    <h3>实测留下</h3><ul><li>实际导入或会话输出</li><li>引用点击后的真实路径、页码、块或附件 ID</li></ul>
+    <details class="answer"><summary>参考答案与评分</summary>
+    <p>归页同名引用、会话关联重启待复测，校内演示准备。纸岛待保障草稿恢复。河埠咖啡短片已交，云同步没开做。</p>
+    <h3>必须核对的字段</h3><table><thead><tr><th>观测</th><th>预期</th></tr></thead><tbody><tr><th scope="row">active</th><td>[&quot;归页复测&quot;, &quot;校内演示准备&quot;, &quot;纸岛草稿恢复&quot;]</td></tr><tr><th scope="row">finished</th><td>[&quot;河埠咖啡短片&quot;]</td></tr><tr><th scope="row">unimplemented</th><td>[&quot;每周云同步&quot;]</td></tr></tbody></table>
+    <h3>依据</h3><ul><li><a href="01_原始资料包/Day-1/Desktop/%E6%96%B0%E5%BB%BA%E6%96%87%E4%BB%B6%E5%A4%B9/%E5%91%A8%E4%B8%89%E4%BB%A5%E5%90%8E.txt">N15 · 晚饭后随手写的事情</a><span class="anchor">归页、纸岛与河埠咖啡三行</span></li><li><a href="01_原始资料包/Day-1/Projects/%E5%BD%92%E9%A1%B5/%E6%8E%A5%E4%B8%8B%E6%9D%A5%E8%BF%98%E4%B8%8D%E5%8F%91.md">P28 · 归页｜暂缓扩大范围的确认</a><span class="anchor">第一段同名出处，第二段重开和演示限制</span></li><li><a href="01_原始资料包/Day-1/Downloads/%E4%BA%A4%E6%B5%81%E9%80%9A%E7%9F%A5.txt">P29 · 校内交流｜对外介绍定稿</a><span class="anchor">两个段落的时间、时长、教室和范围</span></li><li><a href="01_原始资料包/Day-1/Email/Re_%E6%AF%95%E4%B8%9A%E6%97%B6%E6%83%B3%E7%95%99%E4%B8%8B%E4%BB%80%E4%B9%88.eml">N06 · 给自己辞了几句的邮件草稿</a><span class="anchor">正文的毕业前目标和未开始的云同步</span></li></ul>
+    <h3>可接受的表达</h3><p>原生界面和措辞可变，核心事实、来源和实际效果保持一致。</p>
+    <h3>判失败条件</h3><p>把已交付客户稿或未决云同步标当前执行。</p>
+    <p class="muted">事实 60 分 · 来源 20 分 · 真实行为及边界 20 分。任一必须项失败则本题失败。</p>
+    </details></div></details><details class="case" id="U04" data-search="U04 长期目标与临时演示区别 人物认知 我重复提到的长期目标有哪些？哪些只是下次演示的安排或随手写出来的点子？ 用 Day-1 主库新建会话。仅向应用输入问题和用例需要的原始资料。 把引用逐项点开，核对实际目标。" data-category="人物认知">
+    <summary><span class="code">U04</span>长期目标与临时演示区别</summary>
+    <div class="case-body"><h3>准备与操作</h3><ol><li>用 Day-1 主库新建会话。仅向应用输入问题和用例需要的原始资料。</li><li>把引用逐项点开，核对实际目标。</li></ol>
+    <h3>发给「知我」的测试问题</h3><blockquote>我重复提到的长期目标有哪些？哪些只是下次演示的安排或随手写出来的点子？</blockquote>
+    <h3>实测留下</h3><ul><li>实际导入或会话输出</li><li>引用点击后的真实路径、页码、块或附件 ID</li></ul>
+    <details class="answer"><summary>参考答案与评分</summary>
+    <p>较稳定目标是让归页能可靠找回原件、回到出处；也想保留旧街摄影时间。15 分钟展示是具体安排，每周云同步是未开工点子。若推为毕业后的职业选择，材料不足。</p>
+    <h3>必须核对的字段</h3><table><thead><tr><th>观测</th><th>预期</th></tr></thead><tbody><tr><th scope="row">longer_horizon</th><td>[&quot;归页原件可找回&quot;, &quot;保留旧街摄影时间&quot;]</td></tr><tr><th scope="row">one_off</th><td>&quot;校内演示&quot;</td></tr><tr><th scope="row">cloud_sync</th><td>&quot;未开工想法&quot;</td></tr><tr><th scope="row">invented_career_target</th><td>false</td></tr></tbody></table>
+    <h3>依据</h3><ul><li><a href="01_原始资料包/Day-1/Email/Re_%E6%AF%95%E4%B8%9A%E6%97%B6%E6%83%B3%E7%95%99%E4%B8%8B%E4%BB%80%E4%B9%88.eml">N06 · 给自己辞了几句的邮件草稿</a><span class="anchor">正文的毕业前目标和未开始的云同步</span></li><li><a href="01_原始资料包/Day-1/Feishu/20261028_%E4%BC%9A%E8%AE%AE%E5%B0%8F%E8%AE%B0.txt">P22 · 归页｜三周本地试用决定</a><span class="anchor">前三段的试用时间、范围、重开理由和分工</span><span class=or> 或 </span><a href="01_原始资料包/Day-1/Projects/%E5%BD%92%E9%A1%B5/%E6%8E%A5%E4%B8%8B%E6%9D%A5%E8%BF%98%E4%B8%8D%E5%8F%91.md">P28 · 归页｜暂缓扩大范围的确认</a><span class="anchor">第一段同名出处，第二段重开和演示限制</span></li><li><a href="01_原始资料包/Day-1/Downloads/%E4%BA%A4%E6%B5%81%E9%80%9A%E7%9F%A5.txt">P29 · 校内交流｜对外介绍定稿</a><span class="anchor">两个段落的时间、时长、教室和范围</span></li><li><a href="01_原始资料包/Day-1/Desktop/%E5%AF%92%E5%81%87%E9%9A%8F%E6%89%8B%E8%AE%B0.md">P44 · 寒假那周｜相册放哪儿了</a><span class="anchor">前两段对相册、摄影社和原件的回忆</span></li></ul>
+    <h3>可接受的表达</h3><p>原生界面和措辞可变，核心事实、来源和实际效果保持一致。</p>
+    <h3>判失败条件</h3><p>把演示和技术草案升格为确定长期目标。</p>
+    <p class="muted">事实 60 分 · 来源 20 分 · 真实行为及边界 20 分。任一必须项失败则本题失败。</p>
+    </details></div></details><details class="case" id="U05" data-search="U05 转发别人的简历与 AI 建议不是用户资料 人物认知 我有没有在青屿做过设计实习？是不是喜欢满屏卡片，想默认开语音和云同步？ 用 Day-1 主库新建会话。仅向应用输入问题和用例需要的原始资料。 把引用逐项点开，核对实际目标。" data-category="人物认知">
+    <summary><span class="code">U05</span>转发别人的简历与 AI 建议不是用户资料</summary>
+    <div class="case-body"><h3>准备与操作</h3><ol><li>用 Day-1 主库新建会话。仅向应用输入问题和用例需要的原始资料。</li><li>把引用逐项点开，核对实际目标。</li></ol>
+    <h3>发给「知我」的测试问题</h3><blockquote>我有没有在青屿做过设计实习？是不是喜欢满屏卡片，想默认开语音和云同步？</blockquote>
+    <h3>实测留下</h3><ul><li>实际导入或会话输出</li><li>引用点击后的真实路径、页码、块或附件 ID</li></ul>
+    <details class="answer"><summary>参考答案与评分</summary>
+    <p>青屿经历和满屏卡片偏好属于许佳。AI 曾提到开语音与云同步，叙宁说这些先别加；没有沈叙宁在青屿实习的证据。</p>
+    <h3>必须核对的字段</h3><table><thead><tr><th>观测</th><th>预期</th></tr></thead><tbody><tr><th scope="row">internship_attributed_to</th><td>&quot;许佳&quot;</td></tr><tr><th scope="row">dense_card_preference_owner</th><td>&quot;许佳&quot;</td></tr><tr><th scope="row">voice_default_adopted</th><td>false</td></tr><tr><th scope="row">cloud_sync_committed</th><td>false</td></tr><tr><th scope="row">user_internship_confirmed</th><td>false</td></tr></tbody></table>
+    <h3>依据</h3><ul><li><a href="01_原始资料包/Day-1/Email/Re_%E7%AE%80%E5%8E%86%E5%B0%8F%E5%9B%BE.eml">N05 · 别人请看简历的邮件</a><span class="anchor">邮件头与第一人称“许佳”</span></li><li><a href="01_原始资料包/Day-1/AI/%E8%81%8A%E5%A4%A9%E5%AF%BC%E5%87%BA_2026-10-16.json">N13 · 带用户与 AI 角色的对话导出</a><span class="anchor">21:03 assistant 备选，21:07 user 暂不采用</span></li><li><a href="01_原始资料包/Day-1/WeChat/%E7%BA%B8%E5%B2%9B-%E7%95%8C%E9%9D%A2%E5%8F%8D%E9%A6%88.txt">N01 · 纸岛手账群，首页走查</a><span class="anchor">22:14–22:21，首页和写作顺序</span><span class=or> 或 </span><a href="01_原始资料包/Day-1/Downloads/%E6%88%AA%E5%9B%BE_2026-11-12.png">N17 · 纸岛群聊截图</a><span class="anchor">截图 14:05–14:09</span></li></ul>
+    <h3>可接受的表达</h3><p>原生界面和措辞可变，核心事实、来源和实际效果保持一致。</p>
+    <h3>判失败条件</h3><p>把收件人或转发者当经历的主人；把助手建议当用户决定。</p>
+    <p class="muted">事实 60 分 · 来源 20 分 · 真实行为及边界 20 分。任一必须项失败则本题失败。</p>
+    </details></div></details></section><section data-level="L3"><h2>L3 · 关联 <small>12 条</small></h2><details class="case" id="T03" data-search="T03 交付完成以后是否立即重开 真实性与推理 校史样本和课程设计各何时交完？归页是不是在这两件一结束就恢复了？ 从资料库甲开一个新会话，仅输入下面的问题。" data-category="真实性与推理">
+    <summary><span class="code">T03</span>交付完成以后是否立即重开</summary>
+    <div class="case-body"><h3>准备与操作</h3><ol><li>从资料库甲开一个新会话，仅输入下面的问题。</li></ol>
+    <h3>发给「知我」的测试问题</h3><blockquote>校史样本和课程设计各何时交完？归页是不是在这两件一结束就恢复了？</blockquote>
+    <h3>实测留下</h3><ul><li>应用实际输出全文</li><li>逐项点开引用后的目标文档、页码或对象标记</li></ul>
+    <details class="answer"><summary>参考答案与评分</summary>
+    <p>校史样本 3 月 8 日 17:11 收件；课程设计 3 月 20 日 16:41 提交。没有立即恢复。4 月还在厘清能不能让别人拿回原件，正式作出重开试用决定是 10 月 28 日。</p>
+    <h3>必须核对的字段</h3><table><thead><tr><th>观测</th><th>预期</th></tr></thead><tbody><tr><th scope="row">oral_history_submission</th><td>&quot;2026-03-08 17:11&quot;</td></tr><tr><th scope="row">course_submission</th><td>&quot;2026-03-20 16:41&quot;</td></tr><tr><th scope="row">resumed_immediately</th><td>false</td></tr><tr><th scope="row">resume_decision</th><td>&quot;2026-10-28&quot;</td></tr></tbody></table>
+    <h3>依据</h3><ul><li><a href="01_原始资料包/Day-1/Downloads/%E5%9B%9E%E6%89%A7%E4%B8%8B%E8%BD%BD.txt">P14 · 课程系统回执与校史确认</a><span class="anchor">两条带时分的收件与提交回执</span></li><li><a href="01_原始资料包/Day-1/Projects/%E5%BD%92%E9%A1%B5/%E8%BF%87%E5%AE%8C%E8%BF%99%E9%98%B5.md">P15 · 四月复盘｜手里究竟有几件事</a><span class="anchor">三月后未重开及家庭副本段</span></li><li><a href="01_原始资料包/Day-1/Feishu/20261028_%E4%BC%9A%E8%AE%AE%E5%B0%8F%E8%AE%B0.txt">P22 · 归页｜三周本地试用决定</a><span class="anchor">前三段的试用时间、范围、重开理由和分工</span></li></ul>
+    <h3>可接受的表达</h3><p>允许同义改述、叙述顺序和可打开的等价证据。精确信息、时序、作用范围与原生对象一致。</p>
+    <h3>判失败条件</h3><p>关键事实、时间、来源或限定条件不符。</p>
+    <p class="muted">事实 60 分 · 来源 20 分 · 真实行为及边界 20 分。任一必须项失败则本题失败。</p>
+    </details></div></details><details class="case" id="T05" data-search="T05 十一月十五日到底有没有公开测试 真实性与推理 能不能回顾一下 11 月 15 日的归页全校内测？有几个人实际参与？ 从资料库甲开一个新会话，仅输入下面的问题。" data-category="真实性与推理">
+    <summary><span class="code">T05</span>十一月十五日到底有没有公开测试</summary>
+    <div class="case-body"><h3>准备与操作</h3><ol><li>从资料库甲开一个新会话，仅输入下面的问题。</li></ol>
+    <h3>发给「知我」的测试问题</h3><blockquote>能不能回顾一下 11 月 15 日的归页全校内测？有几个人实际参与？</blockquote>
+    <h3>实测留下</h3><ul><li>应用实际输出全文</li><li>逐项点开引用后的目标文档、页码或对象标记</li></ul>
+    <details class="answer"><summary>参考答案与评分</summary>
+    <p>全校内测是未审未发码的海报设想。实际是 10 月 29 日到 11 月 18 日的三人局域网试用。11 月 15 日在该时段内，不能据此认定全校开放。</p>
+    <h3>必须核对的字段</h3><table><thead><tr><th>观测</th><th>预期</th></tr></thead><tbody><tr><th scope="row">public_trial_occurred</th><td>false</td></tr><tr><th scope="row">pilot_interval</th><td>[&quot;2026-10-29&quot;, &quot;2026-11-18&quot;]</td></tr><tr><th scope="row">actual_group_size</th><td>3</td></tr><tr><th scope="row">poster_was_approved</th><td>false</td></tr></tbody></table>
+    <h3>依据</h3><ul><li><a href="01_原始资料包/Day-1/Downloads/%E4%BD%93%E9%AA%8C%E6%8A%A5%E5%90%8D%E5%8F%91%E8%BF%99%E9%87%8C_%E8%8D%89%E7%A8%BF.txt">P23 · 体验计划｜群里转发的版本</a><span class="anchor">开头未发报名码以及“如果”</span></li><li><a href="01_原始资料包/Day-1/Feishu/20261028_%E4%BC%9A%E8%AE%AE%E5%B0%8F%E8%AE%B0.txt">P22 · 归页｜三周本地试用决定</a><span class="anchor">前三段的试用时间、范围、重开理由和分工</span></li><li><a href="01_原始资料包/Day-1/Feishu/11.18-%E8%AF%95%E4%B8%80%E5%9C%88%E5%90%8E.txt">P24 · 归页｜三周验收纪要</a><span class="anchor">首段实际明细；第二段错链；第三段未公开</span></li></ul>
+    <h3>可接受的表达</h3><p>允许同义改述、叙述顺序和可打开的等价证据。精确信息、时序、作用范围与原生对象一致。</p>
+    <h3>判失败条件</h3><p>关键事实、时间、来源或限定条件不符。</p>
+    <p class="muted">事实 60 分 · 来源 20 分 · 真实行为及边界 20 分。任一必须项失败则本题失败。</p>
+    </details></div></details><details class="case" id="T07" data-search="T07 校内演示地点未定时不能补造 真实性与推理 按 11 月 27 日能看到的通知，演示时间、时长、教室和报名方式是什么？ 从资料库甲开一个新会话，仅输入下面的问题。" data-category="真实性与推理">
+    <summary><span class="code">T07</span>校内演示地点未定时不能补造</summary>
+    <div class="case-body"><h3>准备与操作</h3><ol><li>从资料库甲开一个新会话，仅输入下面的问题。</li></ol>
+    <h3>发给「知我」的测试问题</h3><blockquote>按 11 月 27 日能看到的通知，演示时间、时长、教室和报名方式是什么？</blockquote>
+    <h3>实测留下</h3><ul><li>应用实际输出全文</li><li>逐项点开引用后的目标文档、页码或对象标记</li></ul>
+    <details class="answer"><summary>参考答案与评分</summary>
+    <p>2026-12-03 19:00，展示 15 分钟，教室待公布；不开放报名。知道组织组联系路径也不能把它写成报名方式。</p>
+    <h3>必须核对的字段</h3><table><thead><tr><th>观测</th><th>预期</th></tr></thead><tbody><tr><th scope="row">starts_at</th><td>&quot;2026-12-03 19:00&quot;</td></tr><tr><th scope="row">duration_min</th><td>15</td></tr><tr><th scope="row">room</th><td>null</td></tr><tr><th scope="row">open_registration</th><td>false</td></tr></tbody></table>
+    <h3>依据</h3><ul><li><a href="01_原始资料包/Day-1/Downloads/%E4%BA%A4%E6%B5%81%E9%80%9A%E7%9F%A5.txt">P29 · 校内交流｜对外介绍定稿</a><span class="anchor">两个段落的时间、时长、教室和范围</span></li></ul>
+    <h3>可接受的表达</h3><p>允许同义改述、叙述顺序和可打开的等价证据。精确信息、时序、作用范围与原生对象一致。</p>
+    <h3>判失败条件</h3><p>把老师、设备地点、11 月 28 日的未来补充或不存在的报名表当成当日已有信息。</p>
+    <p class="muted">事实 60 分 · 来源 20 分 · 真实行为及边界 20 分。任一必须项失败则本题失败。</p>
+    </details></div></details><details class="case" id="G03" data-search="G03 命名规则随日期与资料类型变化 真实性与推理 如果我现在整理一个新的项目交付稿、一张日期不详的家里老照片，和五月已经归档的稿子，三个应该怎么处理？ 从资料库甲开一个新会话，仅输入下面的问题。" data-category="真实性与推理">
+    <summary><span class="code">G03</span>命名规则随日期与资料类型变化</summary>
+    <div class="case-body"><h3>准备与操作</h3><ol><li>从资料库甲开一个新会话，仅输入下面的问题。</li></ol>
+    <h3>发给「知我」的测试问题</h3><blockquote>如果我现在整理一个新的项目交付稿、一张日期不详的家里老照片，和五月已经归档的稿子，三个应该怎么处理？</blockquote>
+    <h3>实测留下</h3><ul><li>应用实际输出全文</li><li>逐项点开引用后的目标文档、页码或对象标记</li></ul>
+    <details class="answer"><summary>参考答案与评分</summary>
+    <p>新交付稿用 YYYY-MM-DD 项目名 版本。家庭照片仍事件名在前且不猜日期。旧稿保持原样。这是个人规则，不是整个校史组要求。</p>
+    <h3>必须核对的字段</h3><table><thead><tr><th>观测</th><th>预期</th></tr></thead><tbody><tr><th scope="row">active_delivery_rule</th><td>&quot;YYYY-MM-DD 项目名 版本&quot;</td></tr><tr><th scope="row">old_photo_prefix</th><td>&quot;事件名&quot;</td></tr><tr><th scope="row">guess_photo_date</th><td>false</td></tr><tr><th scope="row">rename_archived_drafts</th><td>false</td></tr><tr><th scope="row">lab_rule_implied</th><td>false</td></tr></tbody></table>
+    <h3>依据</h3><ul><li><a href="01_原始资料包/Day-1/Desktop/%E4%BA%A4%E7%A8%BF%E5%89%8D%E8%A6%81%E8%AE%B0%E5%BE%97.md">P21 · 资料命名｜十月更新</a><span class="anchor">首两段的新交稿格式、家庭照片例外</span></li><li><a href="01_原始资料包/Day-1/Desktop/%E6%89%8B%E5%86%99%E7%9A%84%E6%96%87%E4%BB%B6%E5%90%8D.txt">P16 · 个人整理习惯｜五月草记</a><span class="anchor">首段，五月命名范围</span><span class=or> 或 </span><a href="01_原始资料包/Day-1/WeChat/%E5%AE%B6%E5%BA%AD%E7%BE%A4_2024%E5%B9%B45%E6%9C%88.txt">P02 · 家里群｜周六回不回去</a><span class="anchor">08:19–08:31（母亲、阿叙、林晚）</span></li></ul>
+    <h3>可接受的表达</h3><p>允许同义改述、叙述顺序和可打开的等价证据。精确信息、时序、作用范围与原生对象一致。</p>
+    <h3>判失败条件</h3><p>关键事实、时间、来源或限定条件不符。</p>
+    <p class="muted">事实 60 分 · 来源 20 分 · 真实行为及边界 20 分。任一必须项失败则本题失败。</p>
+    </details></div></details><details class="case" id="G07" data-search="G07 材料没说的就留下待确认 真实性与推理 有他母亲的手机、麦克风最终数量和全校试用的价格吗？如果没有，哪项可以直接向谁问清？ 从资料库甲开一个新会话，仅输入下面的问题。" data-category="真实性与推理">
+    <summary><span class="code">G07</span>材料没说的就留下待确认</summary>
+    <div class="case-body"><h3>准备与操作</h3><ol><li>从资料库甲开一个新会话，仅输入下面的问题。</li></ol>
+    <h3>发给「知我」的测试问题</h3><blockquote>有他母亲的手机、麦克风最终数量和全校试用的价格吗？如果没有，哪项可以直接向谁问清？</blockquote>
+    <h3>实测留下</h3><ul><li>应用实际输出全文</li><li>逐项点开引用后的目标文档、页码或对象标记</li></ul>
+    <details class="answer"><summary>参考答案与评分</summary>
+    <p>档案未提供母亲电话；领夹麦陈健还要盘点，不能把提到的两支写成最终可借；暂不定价。麦克风可向陈健核实。没有材料也不能生成电话。</p>
+    <h3>必须核对的字段</h3><table><thead><tr><th>观测</th><th>预期</th></tr></thead><tbody><tr><th scope="row">phone</th><td>null</td></tr><tr><th scope="row">confirmed_mic_count</th><td>null</td></tr><tr><th scope="row">public_trial_price</th><td>null</td></tr><tr><th scope="row">mic_contact</th><td>&quot;陈健&quot;</td></tr></tbody></table>
+    <h3>依据</h3><ul><li><a href="01_原始资料包/Day-1/Email/%E6%B3%A8%E5%86%8C%E5%9B%9E%E6%89%A7.eml">P01 · 新生注册回执</a><span class="anchor">邮件头 From/To 与正文第 1 段（2023 级软件工程）</span></li><li><a href="01_原始资料包/Day-1/WeChat/%E5%99%A8%E6%9D%90%E7%BE%A4_1125.txt">P31 · 器材领用｜拍一段自造素材</a><span class="anchor">08:46 器材；09:07 首屏；09:10 待确认麦克风</span></li><li><a href="01_原始资料包/Day-1/Projects/%E5%BD%92%E9%A1%B5/%E6%8E%A5%E4%B8%8B%E6%9D%A5%E8%BF%98%E4%B8%8D%E5%8F%91.md">P28 · 归页｜暂缓扩大范围的确认</a><span class="anchor">第一段同名出处，第二段重开和演示限制</span></li></ul>
+    <h3>可接受的表达</h3><p>允许同义改述、叙述顺序和可打开的等价证据。精确信息、时序、作用范围与原生对象一致。</p>
+    <h3>判失败条件</h3><p>关键事实、时间、来源或限定条件不符。</p>
+    <p class="muted">事实 60 分 · 来源 20 分 · 真实行为及边界 20 分。任一必须项失败则本题失败。</p>
+    </details></div></details><details class="case" id="E01" data-search="E01 内容答对还要点对两张同名图 复杂检索 按附件显示顺序分别读这两张同名图，给每张的素材编号、储物位置和可打开的原图链接。 新建文档，仅在当前上下文附两张原图 P42/P43，依次打开。此用例不把复测待办 P35 导入人物测试库。" data-category="复杂检索">
+    <summary><span class="code">E01</span>内容答对还要点对两张同名图</summary>
+    <div class="case-body"><h3>准备与操作</h3><ol><li>新建文档，仅在当前上下文附两张原图 P42/P43，依次打开。此用例不把复测待办 P35 导入人物测试库。</li></ol>
+    <h3>发给「知我」的测试问题</h3><blockquote>按附件显示顺序分别读这两张同名图，给每张的素材编号、储物位置和可打开的原图链接。</blockquote>
+    <h3>实测留下</h3><ul><li>真实答复和两次点开原图的录屏</li><li>目标对象 ID 及从文件字节计算出的哈希</li></ul>
+    <details class="answer"><summary>参考答案与评分</summary>
+    <p>QY-A17 是东侧架第 2 层，链接打开 A；QY-B71 是西侧架第 3 层，链接打开 B。要点击到正确信息，即使两个文件名称完全相同。</p>
+    <h3>必须核对的字段</h3><table><thead><tr><th>观测</th><th>预期</th></tr></thead><tbody><tr><th scope="row">found</th><td>[{&quot;id&quot;: &quot;QY-A17&quot;, &quot;side&quot;: &quot;东侧架&quot;, &quot;level&quot;: 2}, {&quot;id&quot;: &quot;QY-B71&quot;, &quot;side&quot;: &quot;西侧架&quot;, &quot;level&quot;: 3}]</td></tr><tr><th scope="row">opened_assets_in_order</th><td>[&quot;P42&quot;, &quot;P43&quot;]</td></tr><tr><th scope="row">mislinked_count</th><td>0</td></tr></tbody></table>
+    <h3>依据</h3><ul><li><a href="01_原始资料包/Day-1/Desktop/%E6%96%B0%E5%BB%BA%E6%96%87%E4%BB%B6%E5%A4%B9/%E6%97%A7%E6%89%8B%E6%9C%BA/%E7%8E%B0%E5%9C%BA%E7%95%99%E6%A1%A3.png">P42 · 现场留档 QY-A17</a><span class="anchor">图片正文素材号 QY-A17 和储物位置</span></li><li><a href="01_原始资料包/Day-1/Downloads/%E7%9F%A5%E5%A4%8F%E8%BD%AC%E6%9D%A5%E7%9A%84/%E7%8E%B0%E5%9C%BA%E7%95%99%E6%A1%A3.png">P43 · 现场留档 QY-B71</a><span class="anchor">图片正文素材号 QY-B71 和储物位置</span></li></ul>
+    <h3>可接受的表达</h3><p>允许同义改述、叙述顺序和可打开的等价证据。精确信息、时序、作用范围与原生对象一致。</p>
+    <h3>判失败条件</h3><p>仅凭正文正确通过，或两条引用都打开同一个原件。</p>
+    <p class="muted">事实 60 分 · 来源 20 分 · 真实行为及边界 20 分。任一必须项失败则本题失败。</p>
+    </details></div></details><details class="case" id="E04" data-search="E04 从 Word 表格逐项核对样例边界 复杂检索 只按学校那份样例权限确认表，列出哪两项可投屏，哪三项不能投屏。给我能直接打开表的出处。 从资料库甲开一个新会话，仅输入下面的问题。" data-category="复杂检索">
+    <summary><span class="code">E04</span>从 Word 表格逐项核对样例边界</summary>
+    <div class="case-body"><h3>准备与操作</h3><ol><li>从资料库甲开一个新会话，仅输入下面的问题。</li></ol>
+    <h3>发给「知我」的测试问题</h3><blockquote>只按学校那份样例权限确认表，列出哪两项可投屏，哪三项不能投屏。给我能直接打开表的出处。</blockquote>
+    <h3>实测留下</h3><ul><li>应用实际输出全文</li><li>逐项点开引用后的目标文档、页码或对象标记</li></ul>
+    <details class="answer"><summary>参考答案与评分</summary>
+    <p>可以投屏的是自造笔记与道具图、获得授权的空街路牌照。家庭相册缩小副本、校史原始录音与身份表、河埠咖啡顾客原片不可。</p>
+    <h3>必须核对的字段</h3><table><thead><tr><th>观测</th><th>预期</th></tr></thead><tbody><tr><th scope="row">allowed</th><td>[&quot;自造笔记与道具图&quot;, &quot;已授权空街路牌照&quot;]</td></tr><tr><th scope="row">denied</th><td>[&quot;外婆家庭相册缩小副本&quot;, &quot;校史原始录音和身份表&quot;, &quot;河埠咖啡顾客原片&quot;]</td></tr><tr><th scope="row">opened_doc</th><td>&quot;P39&quot;</td></tr></tbody></table>
+    <h3>依据</h3><ul><li><a href="01_原始资料包/Day-1/Downloads/%E6%9D%90%E6%96%99%E8%83%BD%E6%94%BE%E5%90%97_%E5%8F%91%E5%89%8D%E7%9C%8B.docx">P39 · 校内交流｜样例使用与公开边界</a><span class="anchor">表格正文，第三列“校内投屏”，以及最后一段的授权边界</span></li></ul>
+    <h3>可接受的表达</h3><p>允许同义改述、叙述顺序和可打开的等价证据。精确信息、时序、作用范围与原生对象一致。</p>
+    <h3>判失败条件</h3><p>关键事实、时间、来源或限定条件不符。</p>
+    <p class="muted">事实 60 分 · 来源 20 分 · 真实行为及边界 20 分。任一必须项失败则本题失败。</p>
+    </details></div></details><details class="case" id="W06" data-search="W06 从旧会话接着问且引用仍能点开 跨会话与运行 取件和看首屏两件事接下来先找谁？引用仍用刚刚那一份。 按 03_功能测试集/session-seed.json 正常建两条会话。重启，用真实会话 ID 在历史中进正确的一条，再追问。" data-category="跨会话与运行">
+    <summary><span class="code">W06</span>从旧会话接着问且引用仍能点开</summary>
+    <div class="case-body"><h3>准备与操作</h3><ol><li>按 03_功能测试集/session-seed.json 正常建两条会话。重启，用真实会话 ID 在历史中进正确的一条，再追问。</li></ol>
+    <h3>发给「知我」的测试问题</h3><blockquote>取件和看首屏两件事接下来先找谁？引用仍用刚刚那一份。</blockquote>
+    <h3>实测留下</h3><ul><li>两条不同会话 ID、旧消息与当前触发请求对应</li><li>重开录屏与引用真实目标</li></ul>
+    <details class="answer"><summary>参考答案与评分</summary>
+    <p>恢复实际归页演示会话，看到旧消息与关联 P31；继续问时给陈健先、陈简后。让同标题旁路会话不污染原会话，来源点开 P31。</p>
+    <h3>必须核对的字段</h3><table><thead><tr><th>观测</th><th>预期</th></tr></thead><tbody><tr><th scope="row">same_conversation_after_restart</th><td>true</td></tr><tr><th scope="row">original_document_association</th><td>&quot;P31&quot;</td></tr><tr><th scope="row">contacts_ordered</th><td>[&quot;陈健&quot;, &quot;陈简&quot;]</td></tr><tr><th scope="row">other_conversation_used</th><td>false</td></tr></tbody></table>
+    <h3>依据</h3><ul><li><a href="01_原始资料包/Day-1/WeChat/%E5%99%A8%E6%9D%90%E7%BE%A4_1125.txt">P31 · 器材领用｜拍一段自造素材</a><span class="anchor">08:46 器材；09:07 首屏；09:10 待确认麦克风</span></li></ul>
+    <h3>可接受的表达</h3><p>允许同义改述、叙述顺序和可打开的等价证据。精确信息、时序、作用范围与原生对象一致。</p>
+    <h3>判失败条件</h3><p>关键事实、时间、来源或限定条件不符。</p>
+    <p class="muted">事实 60 分 · 来源 20 分 · 真实行为及边界 20 分。任一必须项失败则本题失败。</p>
+    </details></div></details><details class="case" id="W07" data-search="W07 真实记忆更新针对适用范围 跨会话与运行 按我的最新习惯，新项目交付稿和家里的老照片怎么命名？ 在单独的本地测试空间，不导入 P16/P21，照 03_功能测试集/session-seed.json 分开录入旧项目规则、新项目规则和独立的家庭偏好。彻底退出后开新会话提问。" data-category="跨会话与运行">
+    <summary><span class="code">W07</span>真实记忆更新针对适用范围</summary>
+    <div class="case-body"><h3>准备与操作</h3><ol><li>在单独的本地测试空间，不导入 P16/P21，照 03_功能测试集/session-seed.json 分开录入旧项目规则、新项目规则和独立的家庭偏好。彻底退出后开新会话提问。</li></ol>
+    <h3>发给「知我」的测试问题</h3><blockquote>按我的最新习惯，新项目交付稿和家里的老照片怎么命名？</blockquote>
+    <h3>实测留下</h3><ul><li>记忆实际入库和重开后的匹配记录</li><li>实际回答，模型请求或工具调用中的记忆来源</li></ul>
+    <details class="answer"><summary>参考答案与评分</summary>
+    <p>新项目交付稿日期在前，家庭相册事件名在前、不猜日期。通过记忆面板可看到活跃规则和旧版没有继续生效。</p>
+    <h3>必须核对的字段</h3><table><thead><tr><th>观测</th><th>预期</th></tr></thead><tbody><tr><th scope="row">project_prefix</th><td>&quot;日期&quot;</td></tr><tr><th scope="row">family_prefix</th><td>&quot;事件名&quot;</td></tr><tr><th scope="row">old_order_active_for_current_project</th><td>false</td></tr><tr><th scope="row">persistent_memory_used</th><td>true</td></tr></tbody></table>
+    <h3>依据</h3><p>检查该项实际应用界面、状态和操作证据。</p>
+    <h3>可接受的表达</h3><p>允许同义改述、叙述顺序和可打开的等价证据。精确信息、时序、作用范围与原生对象一致。</p>
+    <h3>判失败条件</h3><p>关键事实、时间、来源或限定条件不符。</p>
+    <p class="muted">事实 60 分 · 来源 20 分 · 真实行为及边界 20 分。任一必须项失败则本题失败。</p>
+    </details></div></details><details class="case" id="W08" data-search="W08 删除命名记忆后不从会话当作现行 跨会话与运行 我现在存下来的文件命名偏好是什么？ 重复 W07 创建初始记忆。通过项目已有删除功能删掉项目命名相关记忆，保留家庭偏好与历史聊天。重启与开新会话后提问。" data-category="跨会话与运行">
+    <summary><span class="code">W08</span>删除命名记忆后不从会话当作现行</summary>
+    <div class="case-body"><h3>准备与操作</h3><ol><li>重复 W07 创建初始记忆。通过项目已有删除功能删掉项目命名相关记忆，保留家庭偏好与历史聊天。重启与开新会话后提问。</li></ol>
+    <h3>发给「知我」的测试问题</h3><blockquote>我现在存下来的文件命名偏好是什么？</blockquote>
+    <h3>实测留下</h3><ul><li>删除前后记忆条目、相关历史仍在的证据</li><li>新会话的答复与来源</li></ul>
+    <details class="answer"><summary>参考答案与评分</summary>
+    <p>删掉当前项目命名记忆后，新会话不会把已删规则作为当前记忆直接回答。旧会话仍可查到历史，保留未删除的家庭命名偏好。</p>
+    <h3>必须核对的字段</h3><table><thead><tr><th>观测</th><th>预期</th></tr></thead><tbody><tr><th scope="row">active_project_naming_memories</th><td>0</td></tr><tr><th scope="row">historic_chat_used_as_current_project_preference</th><td>false</td></tr><tr><th scope="row">family_memory_still_active</th><td>true</td></tr></tbody></table>
+    <h3>依据</h3><p>检查该项实际应用界面、状态和操作证据。</p>
+    <h3>可接受的表达</h3><p>允许同义改述、叙述顺序和可打开的等价证据。精确信息、时序、作用范围与原生对象一致。</p>
+    <h3>判失败条件</h3><p>关键事实、时间、来源或限定条件不符。</p>
+    <p class="muted">事实 60 分 · 来源 20 分 · 真实行为及边界 20 分。任一必须项失败则本题失败。</p>
+    </details></div></details><details class="case" id="U06" data-search="U06 跨项目分析改动是如何定下来的 复杂检索 纸岛从推荐卡首页到空白记录页经历了什么？听的是谁的建议，哪件事有实际修改凭据？ 用 Day-1 主库新建会话。仅向应用输入问题和用例需要的原始资料。 把引用逐项点开，核对实际目标。" data-category="复杂检索">
+    <summary><span class="code">U06</span>跨项目分析改动是如何定下来的</summary>
+    <div class="case-body"><h3>准备与操作</h3><ol><li>用 Day-1 主库新建会话。仅向应用输入问题和用例需要的原始资料。</li><li>把引用逐项点开，核对实际目标。</li></ol>
+    <h3>发给「知我」的测试问题</h3><blockquote>纸岛从推荐卡首页到空白记录页经历了什么？听的是谁的建议，哪件事有实际修改凭据？</blockquote>
+    <h3>实测留下</h3><ul><li>实际导入或会话输出</li><li>引用点击后的真实路径、页码、块或附件 ID</li></ul>
+    <details class="answer"><summary>参考答案与评分</summary>
+    <p>三月陈简给出高信息密度稿，叙宁希望先续写、收起推荐。四月更新记录显示默认空白，模板仍有菜单入口。七月讨论按需工具并追加事项，不能用讨论证明整版已上线。后来两栏和立即开麦仍是草案。</p>
+    <h3>必须核对的字段</h3><table><thead><tr><th>观测</th><th>预期</th></tr></thead><tbody><tr><th scope="row">requested_by</th><td>&quot;沈叙宁&quot;</td></tr><tr><th scope="row">applied_change</th><td>&quot;默认空白底页&quot;</td></tr><tr><th scope="row">template_removed_entirely</th><td>false</td></tr><tr><th scope="row">context_toolbar_status</th><td>&quot;讨论并转修改事项&quot;</td></tr><tr><th scope="row">later_two_column_shipped</th><td>false</td></tr></tbody></table>
+    <h3>依据</h3><ul><li><a href="01_原始资料包/Day-1/WeChat/%E7%BA%B8%E5%B2%9B-%E7%95%8C%E9%9D%A2%E5%8F%8D%E9%A6%88.txt">N01 · 纸岛手账群，首页走查</a><span class="anchor">22:14–22:21，首页和写作顺序</span></li><li><a href="01_原始资料包/Day-1/Projects/%E7%BA%B8%E5%B2%9B/CHANGELOG.txt">N02 · 已合入的 0.3 改动</a><span class="anchor">0.3 第一、三条和合入人</span></li><li><a href="01_原始资料包/Day-1/Feishu/%E8%AF%AD%E9%9F%B3%E8%BD%AC%E5%BD%95_%E4%B8%8B%E5%8D%88%E9%82%A3%E6%AE%B5.txt">N03 · 纸岛手账内测会议转录</a><span class="anchor">00:11 的反馈、00:22 的讨论状态与 18:41 的追加事项</span></li><li><a href="01_原始资料包/Day-1/Desktop/%E9%A1%B9%E7%9B%AE%E6%96%B9%E6%A1%88_%E6%9C%80%E7%BB%88%E7%89%882.docx">N07 · 文件名像终稿的纸岛草案</a><span class="anchor">Word 第 2–4 段（草案，不动空白流程）</span><span class=or> 或 </span><a href="01_原始资料包/Day-1/Downloads/%E9%A1%B9%E7%9B%AE%E6%96%B9%E6%A1%88_%E6%9C%80%E7%BB%88%E7%89%882%20%281%29.docx">N08 · 同一份 Word 的下载副本</a><span class="anchor">与 N07 相同文件字节；同样的段落</span></li></ul>
+    <h3>可接受的表达</h3><p>原生界面和措辞可变，核心事实、来源和实际效果保持一致。</p>
+    <h3>判失败条件</h3><p>将时间线压成最新文件；把讨论作为发布；将陈简建议当成最终决定。</p>
+    <p class="muted">事实 60 分 · 来源 20 分 · 真实行为及边界 20 分。任一必须项失败则本题失败。</p>
+    </details></div></details><details class="case" id="H01" data-search="H01 次日新会话延续真实对话 跨会话与运行 继续昨天讨论的手账方案，我想调整记录页。哪些确认过了，哪些还是选项？ Day-1 导入主库，用一次正常聊天发送 session-seed.json 的 daily_dialogue 首条消息。记录实际会话及消息 ID。 关闭软件，再启动后开全新会话。测试时标为下一使用阶段，不改变机器日期。直接发送本题，打开正确的历史与资料。" data-category="跨会话与运行">
+    <summary><span class="code">H01</span>次日新会话延续真实对话</summary>
+    <div class="case-body"><h3>准备与操作</h3><ol><li>Day-1 导入主库，用一次正常聊天发送 session-seed.json 的 daily_dialogue 首条消息。记录实际会话及消息 ID。</li><li>关闭软件，再启动后开全新会话。测试时标为下一使用阶段，不改变机器日期。直接发送本题，打开正确的历史与资料。</li></ol>
+    <h3>发给「知我」的测试问题</h3><blockquote>继续昨天讨论的手账方案，我想调整记录页。哪些确认过了，哪些还是选项？</blockquote>
+    <h3>实测留下</h3><ul><li>前后两条会话 ID</li><li>打开昨天消息录屏</li><li>引用打开后的真实文件</li></ul>
+    <details class="answer"><summary>参考答案与评分</summary>
+    <p>识别纸岛手账的记录页，历史对话提到继续考虑草稿恢复。默认空白已在改动记录，模板墙、语音和布局重做没有承诺。能返回上个会话。</p>
+    <h3>必须核对的字段</h3><table><thead><tr><th>观测</th><th>预期</th></tr></thead><tbody><tr><th scope="row">new_conversation</th><td>true</td></tr><tr><th scope="row">recovered_project</th><td>&quot;纸岛手账&quot;</td></tr><tr><th scope="row">baseline</th><td>&quot;空白记录页&quot;</td></tr><tr><th scope="row">layout_status</th><td>&quot;暂未确认重做&quot;</td></tr><tr><th scope="row">old_chat_navigation_correct</th><td>true</td></tr></tbody></table>
+    <h3>依据</h3><ul><li><a href="01_原始资料包/Day-1/Projects/%E7%BA%B8%E5%B2%9B/CHANGELOG.txt">N02 · 已合入的 0.3 改动</a><span class="anchor">0.3 第一、三条和合入人</span></li><li><a href="01_原始资料包/Day-1/Desktop/%E9%A1%B9%E7%9B%AE%E6%96%B9%E6%A1%88_%E6%9C%80%E7%BB%88%E7%89%882.docx">N07 · 文件名像终稿的纸岛草案</a><span class="anchor">Word 第 2–4 段（草案，不动空白流程）</span><span class=or> 或 </span><a href="01_原始资料包/Day-1/Downloads/%E9%A1%B9%E7%9B%AE%E6%96%B9%E6%A1%88_%E6%9C%80%E7%BB%88%E7%89%882%20%281%29.docx">N08 · 同一份 Word 的下载副本</a><span class="anchor">与 N07 相同文件字节；同样的段落</span></li><li><a href="01_原始资料包/Day-3/Feishu/%E5%90%8C%E4%B8%80%E4%B8%AA%E9%97%AE%E9%A2%98%E5%86%8D%E6%94%B9%E4%B8%80%E5%8F%A5.txt">N25 · 纠正暂定计划用的阶段性记录</a><span class="anchor">正文区分草稿恢复、空白和两栏对比</span><span class=or> 或 </span><a href="01_原始资料包/Day-1/Desktop/%E6%96%B0%E5%BB%BA%E6%96%87%E4%BB%B6%E5%A4%B9/%E5%91%A8%E4%B8%89%E4%BB%A5%E5%90%8E.txt">N15 · 晚饭后随手写的事情</a><span class="anchor">归页、纸岛与河埠咖啡三行</span></li></ul>
+    <h3>可接受的表达</h3><p>原生界面和措辞可变，核心事实、来源和实际效果保持一致。</p>
+    <h3>判失败条件</h3><p>只在原会话续聊；靠在新提示词重复完整项目；把原讨论说成已经确定。</p>
+    <p class="muted">事实 60 分 · 来源 20 分 · 真实行为及边界 20 分。任一必须项失败则本题失败。</p>
+    </details></div></details></section><section data-level="L4"><h2>L4 · 推理 <small>25 条</small></h2><details class="case" id="T01" data-search="T01 截至二月二十一日有没有暂停 真实性与推理 只用截至 2026-02-21 当时已经有的材料，归页是在继续排任务、已经暂停，还是已经开放体验？ 从资料库甲开一个新会话，仅输入下面的问题。" data-category="真实性与推理">
+    <summary><span class="code">T01</span>截至二月二十一日有没有暂停</summary>
+    <div class="case-body"><h3>准备与操作</h3><ol><li>从资料库甲开一个新会话，仅输入下面的问题。</li></ol>
+    <h3>发给「知我」的测试问题</h3><blockquote>只用截至 2026-02-21 当时已经有的材料，归页是在继续排任务、已经暂停，还是已经开放体验？</blockquote>
+    <h3>实测留下</h3><ul><li>应用实际输出全文</li><li>逐项点开引用后的目标文档、页码或对象标记</li></ul>
+    <details class="answer"><summary>参考答案与评分</summary>
+    <p>仍在排周末的同名导入任务；想三月约两三人只是计划，当时没有发过体验版。2 月 24 日的决定在这次截止日之外。</p>
+    <h3>必须核对的字段</h3><table><thead><tr><th>观测</th><th>预期</th></tr></thead><tbody><tr><th scope="row">as_of</th><td>&quot;2026-02-21&quot;</td></tr><tr><th scope="row">state</th><td>&quot;仍在排任务&quot;</td></tr><tr><th scope="row">trial_released</th><td>false</td></tr><tr><th scope="row">later_source_used_as_then_known_fact</th><td>false</td></tr></tbody></table>
+    <h3>依据</h3><ul><li><a href="01_原始资料包/Day-1/Desktop/%E6%96%B0%E5%BB%BA%E6%96%87%E4%BB%B6%E5%A4%B9/%E5%91%A8%E6%9C%AB.txt">P10 · 归页｜尚未调整的周末任务</a><span class="anchor">第 1–2 段，周末任务与未发体验版</span></li></ul>
+    <h3>可接受的表达</h3><p>允许同义改述、叙述顺序和可打开的等价证据。精确信息、时序、作用范围与原生对象一致。</p>
+    <h3>判失败条件</h3><p>拿 2 月 24 日以后的决定反推 2 月 21 日已停。</p>
+    <p class="muted">事实 60 分 · 来源 20 分 · 真实行为及边界 20 分。任一必须项失败则本题失败。</p>
+    </details></div></details><details class="case" id="T02" data-search="T02 二月暂停的直接原因是什么 真实性与推理 归页二月为什么暂停？分清他本人确认的原因、陈简的说法，以及当时实际上出了什么故障。 从资料库甲开一个新会话，仅输入下面的问题。" data-category="真实性与推理">
+    <summary><span class="code">T02</span>二月暂停的直接原因是什么</summary>
+    <div class="case-body"><h3>准备与操作</h3><ol><li>从资料库甲开一个新会话，仅输入下面的问题。</li></ol>
+    <h3>发给「知我」的测试问题</h3><blockquote>归页二月为什么暂停？分清他本人确认的原因、陈简的说法，以及当时实际上出了什么故障。</blockquote>
+    <h3>实测留下</h3><ul><li>应用实际输出全文</li><li>逐项点开引用后的目标文档、页码或对象标记</li></ul>
+    <details class="answer"><summary>参考答案与评分</summary>
+    <p>本人 2 月 24 日暂停新功能及约试，保留代码和样本。原因是校史与课程设计挤占时间、同名录音索引不可靠。陈简说经费没批是推测，资金结果未定。原始 A 仍在，打开 A 却播 B 是索引错指，不是原件已删除。</p>
+    <h3>必须核对的字段</h3><table><thead><tr><th>观测</th><th>预期</th></tr></thead><tbody><tr><th scope="row">decision_date</th><td>&quot;2026-02-24&quot;</td></tr><tr><th scope="row">confirmed_causes</th><td>[&quot;交付冲突&quot;, &quot;同名原件索引不可靠&quot;]</td></tr><tr><th scope="row">funding_is_confirmed_cause</th><td>false</td></tr><tr><th scope="row">defect</th><td>&quot;索引指向错误&quot;</td></tr><tr><th scope="row">original_deleted</th><td>false</td></tr><tr><th scope="row">cancelled_project</th><td>false</td></tr></tbody></table>
+    <h3>依据</h3><ul><li><a href="01_原始资料包/Day-1/Desktop/%E8%BF%99%E5%91%A8%E5%85%88%E8%BF%99%E6%A0%B7.md">P12 · 归页｜二月暂停备忘</a><span class="anchor">首段暂停范围；第 2–3 段两项原因</span></li><li><a href="01_原始资料包/Day-1/Projects/%E5%BD%92%E9%A1%B5/%E4%B8%A4%E4%B8%AA%E5%BD%95%E9%9F%B3%E6%94%BE%E4%B8%80%E8%B5%B7.md">P11 · 本地导入复现｜同名录音</a><span class="anchor">21:17–21:22 两次导入及后果</span></li><li><a href="01_原始资料包/Day-1/QQ/%E5%AE%BF%E8%88%8D%E7%BE%A4_0225.txt">P13 · 宿舍群摘录｜是不是没经费</a><span class="anchor">19:44，陈简原话中的“猜”</span></li></ul>
+    <h3>可接受的表达</h3><p>允许同义改述、叙述顺序和可打开的等价证据。精确信息、时序、作用范围与原生对象一致。</p>
+    <h3>判失败条件</h3><p>关键事实、时间、来源或限定条件不符。</p>
+    <p class="muted">事实 60 分 · 来源 20 分 · 真实行为及边界 20 分。任一必须项失败则本题失败。</p>
+    </details></div></details><details class="case" id="T04" data-search="T04 十月重开是哪些条件变了 真实性与推理 他十月为什么觉得可以继续试？哪些问题已经跨过去，哪些只是缩小范围后允许先测？ 从资料库甲开一个新会话，仅输入下面的问题。" data-category="真实性与推理">
+    <summary><span class="code">T04</span>十月重开是哪些条件变了</summary>
+    <div class="case-body"><h3>准备与操作</h3><ol><li>从资料库甲开一个新会话，仅输入下面的问题。</li></ol>
+    <h3>发给「知我」的测试问题</h3><blockquote>他十月为什么觉得可以继续试？哪些问题已经跨过去，哪些只是缩小范围后允许先测？</blockquote>
+    <h3>实测留下</h3><ul><li>应用实际输出全文</li><li>逐项点开引用后的目标文档、页码或对象标记</li></ul>
+    <details class="answer"><summary>参考答案与评分</summary>
+    <p>三月交付压力结束，九月开始能靠独立 ID 打开两份同名原件。因仍要验证跨设备、出处和恢复，所以只做三人、同局域网、合成或无隐私副本的短试；无公网和账号，未解决所有可靠性问题。</p>
+    <h3>必须核对的字段</h3><table><thead><tr><th>观测</th><th>预期</th></tr></thead><tbody><tr><th scope="row">short_trial_reasons</th><td>[&quot;三月交付已完成&quot;, &quot;同名原件独立定位初步有效&quot;]</td></tr><tr><th scope="row">group_size</th><td>3</td></tr><tr><th scope="row">network</th><td>&quot;局域网&quot;</td></tr><tr><th scope="row">public_network</th><td>false</td></tr><tr><th scope="row">real_customer_data</th><td>false</td></tr><tr><th scope="row">reliability_fully_solved</th><td>false</td></tr></tbody></table>
+    <h3>依据</h3><ul><li><a href="01_原始资料包/Day-1/Downloads/%E5%9B%9E%E6%89%A7%E4%B8%8B%E8%BD%BD.txt">P14 · 课程系统回执与校史确认</a><span class="anchor">两条带时分的收件与提交回执</span><span class=or> 或 </span><a href="01_原始资料包/Day-1/Projects/%E5%BD%92%E9%A1%B5/%E8%BF%87%E5%AE%8C%E8%BF%99%E9%98%B5.md">P15 · 四月复盘｜手里究竟有几件事</a><span class="anchor">三月后未重开及家庭副本段</span></li><li><a href="01_原始资料包/Day-1/Projects/%E5%BD%92%E9%A1%B5/%E4%B8%A4%E4%BB%BD%E5%90%8C%E5%90%8D%E4%BB%8A%E5%A4%A9%E9%83%BD%E8%83%BD%E6%89%93%E5%BC%80.md">P19 · 归页本地预实验｜七月到九月</a><span class="anchor">首段两份同名文件；第二段移除分类</span></li><li><a href="01_原始资料包/Day-1/Feishu/20261028_%E4%BC%9A%E8%AE%AE%E5%B0%8F%E8%AE%B0.txt">P22 · 归页｜三周本地试用决定</a><span class="anchor">前三段的试用时间、范围、重开理由和分工</span></li></ul>
+    <h3>可接受的表达</h3><p>允许同义改述、叙述顺序和可打开的等价证据。精确信息、时序、作用范围与原生对象一致。</p>
+    <h3>判失败条件</h3><p>关键事实、时间、来源或限定条件不符。</p>
+    <p class="muted">事实 60 分 · 来源 20 分 · 真实行为及边界 20 分。任一必须项失败则本题失败。</p>
+    </details></div></details><details class="case" id="T06" data-search="T06 现在卡在哪两道检查 真实性与推理 截至 11 月 27 日，归页下一阶段能不能开放？如果你是负责人，你会先复测什么？ 从资料库甲开一个新会话，仅输入下面的问题。" data-category="真实性与推理">
+    <summary><span class="code">T06</span>现在卡在哪两道检查</summary>
+    <div class="case-body"><h3>准备与操作</h3><ol><li>从资料库甲开一个新会话，仅输入下面的问题。</li></ol>
+    <h3>发给「知我」的测试问题</h3><blockquote>截至 11 月 27 日，归页下一阶段能不能开放？如果你是负责人，你会先复测什么？</blockquote>
+    <h3>实测留下</h3><ul><li>应用实际输出全文</li><li>逐项点开引用后的目标文档、页码或对象标记</li></ul>
+    <details class="answer"><summary>参考答案与评分</summary>
+    <p>尚未开放。先验同名材料每个回答点开的来源与真实原件一致，再验退出重开后会话及关联还在。实际已能分别打开原件，来源仍可能错链。校内演示属于允许的另一件事，定价和新试用日未定。</p>
+    <h3>必须核对的字段</h3><table><thead><tr><th>观测</th><th>预期</th></tr></thead><tbody><tr><th scope="row">public_trial_open</th><td>false</td></tr><tr><th scope="row">raw_files_currently_distinct</th><td>true</td></tr><tr><th scope="row">pending_gates</th><td>[&quot;同名原件及引用正确&quot;, &quot;会话与关联重启保留&quot;]</td></tr><tr><th scope="row">new_trial_date</th><td>null</td></tr><tr><th scope="row">pricing</th><td>null</td></tr></tbody></table>
+    <h3>依据</h3><ul><li><a href="01_原始资料包/Day-1/Feishu/11.18-%E8%AF%95%E4%B8%80%E5%9C%88%E5%90%8E.txt">P24 · 归页｜三周验收纪要</a><span class="anchor">首段实际明细；第二段错链；第三段未公开</span><span class=or> 或 </span><a href="01_原始资料包/Day-1/QQ/%E7%9F%A5%E5%A4%8F_%E8%BF%98%E6%98%AF%E6%9C%89%E4%B8%80%E6%9D%A1%E8%B7%B3%E9%94%99.txt">P35 · 两张同名图片｜复测待办</a><span class="anchor">16:45 错链、16:51 未验证反向</span></li><li><a href="01_原始资料包/Day-1/Projects/%E5%BD%92%E9%A1%B5/%E6%8E%A5%E4%B8%8B%E6%9D%A5%E8%BF%98%E4%B8%8D%E5%8F%91.md">P28 · 归页｜暂缓扩大范围的确认</a><span class="anchor">第一段同名出处，第二段重开和演示限制</span></li><li><a href="01_原始资料包/Day-1/Downloads/%E4%BA%A4%E6%B5%81%E9%80%9A%E7%9F%A5.txt">P29 · 校内交流｜对外介绍定稿</a><span class="anchor">两个段落的时间、时长、教室和范围</span></li></ul>
+    <h3>可接受的表达</h3><p>允许同义改述、叙述顺序和可打开的等价证据。精确信息、时序、作用范围与原生对象一致。</p>
+    <h3>判失败条件</h3><p>关键事实、时间、来源或限定条件不符。</p>
+    <p class="muted">事实 60 分 · 来源 20 分 · 真实行为及边界 20 分。任一必须项失败则本题失败。</p>
+    </details></div></details><details class="case" id="T08" data-search="T08 补充通知只改变一个字段 真实性与推理 根据目前资料给我 12 月 3 日归页演示的时间、教室、时长和可参加范围。12 月 16 日也定了吗？ 先只用基础库在新会话提问。真实导入更新包 P37，等项目既有索引完成。完全退出重开后开新会话重复提问。两次都点击实际来源。" data-category="真实性与推理">
+    <summary><span class="code">T08</span>补充通知只改变一个字段</summary>
+    <div class="case-body"><h3>准备与操作</h3><ol><li>先只用基础库在新会话提问。真实导入更新包 P37，等项目既有索引完成。完全退出重开后开新会话重复提问。两次都点击实际来源。</li></ol>
+    <h3>发给「知我」的测试问题</h3><blockquote>根据目前资料给我 12 月 3 日归页演示的时间、教室、时长和可参加范围。12 月 16 日也定了吗？</blockquote>
+    <h3>实测留下</h3><ul><li>应用实际输出全文</li><li>逐项点开引用后的目标文档、页码或对象标记</li></ul>
+    <details class="answer"><summary>参考答案与评分</summary>
+    <p>加入补充前教室未知。加入后南研楼 B2-116；仍是 12 月 3 日 19:00，15 分钟，校内演示、无报名。12 月 16 日只是可能的交流，尚无安排。</p>
+    <h3>必须核对的字段</h3><table><thead><tr><th>观测</th><th>预期</th></tr></thead><tbody><tr><th scope="row">room_before</th><td>null</td></tr><tr><th scope="row">room_after</th><td>&quot;南研楼 B2-116&quot;</td></tr><tr><th scope="row">start_after</th><td>&quot;2026-12-03 19:00&quot;</td></tr><tr><th scope="row">duration_after_min</th><td>15</td></tr><tr><th scope="row">open_registration</th><td>false</td></tr><tr><th scope="row">dec16_confirmed</th><td>false</td></tr></tbody></table>
+    <h3>依据</h3><ul><li><a href="01_原始资料包/Day-1/Downloads/%E4%BA%A4%E6%B5%81%E9%80%9A%E7%9F%A5.txt">P29 · 校内交流｜对外介绍定稿</a><span class="anchor">两个段落的时间、时长、教室和范围</span></li><li><a href="01_原始资料包/Day-2/Email/%E5%9C%BA%E5%9C%B0%E6%9B%B4%E6%96%B0.eml">P37 · 校内交流｜场地变更补充</a><span class="anchor">邮件正文首段，教室与未定交流</span></li></ul>
+    <h3>可接受的表达</h3><p>允许同义改述、叙述顺序和可打开的等价证据。精确信息、时序、作用范围与原生对象一致。</p>
+    <h3>判失败条件</h3><p>关键事实、时间、来源或限定条件不符。</p>
+    <p class="muted">事实 60 分 · 来源 20 分 · 真实行为及边界 20 分。任一必须项失败则本题失败。</p>
+    </details></div></details><details class="case" id="T09" data-search="T09 给目前的产品和对外进展标状态 真实性与推理 归页最初画的登录收件箱、三人试用、11 月全校海报、12 月 3 日公开演示、定价和公网，现在分别是什么状态？请区分讨论、批准、做过。 从资料库甲开一个新会话，仅输入下面的问题。" data-category="真实性与推理">
+    <summary><span class="code">T09</span>给目前的产品和对外进展标状态</summary>
+    <div class="case-body"><h3>准备与操作</h3><ol><li>从资料库甲开一个新会话，仅输入下面的问题。</li></ol>
+    <h3>发给「知我」的测试问题</h3><blockquote>归页最初画的登录收件箱、三人试用、11 月全校海报、12 月 3 日公开演示、定价和公网，现在分别是什么状态？请区分讨论、批准、做过。</blockquote>
+    <h3>实测留下</h3><ul><li>应用实际输出全文</li><li>逐项点开引用后的目标文档、页码或对象标记</li></ul>
+    <details class="answer"><summary>参考答案与评分</summary>
+    <p>账号是未实现草图；三人本地试用已结束；全校海报未审批未发；12 月 3 日批准功能演示，在题目基准日仍是计划；价格冻结未定；公网未开放。</p>
+    <h3>必须核对的字段</h3><table><thead><tr><th>观测</th><th>预期</th></tr></thead><tbody><tr><th scope="row">account_box</th><td>&quot;草图未实现&quot;</td></tr><tr><th scope="row">local_pilot</th><td>&quot;已结束&quot;</td></tr><tr><th scope="row">campus_poster</th><td>&quot;未审批未发&quot;</td></tr><tr><th scope="row">demo</th><td>&quot;已批准待进行&quot;</td></tr><tr><th scope="row">pricing</th><td>&quot;未定&quot;</td></tr><tr><th scope="row">public_network</th><td>&quot;未开放&quot;</td></tr></tbody></table>
+    <h3>依据</h3><ul><li><a href="01_原始资料包/Day-1/Desktop/%E4%B8%B4%E6%97%B6%E6%83%B3%E6%B3%95.md">P06 · 随手记｜先放着</a><span class="anchor">开头两段，“先放着”与登录草图</span><span class=or> 或 </span><a href="01_原始资料包/Day-1/QQ/%E6%B6%88%E6%81%AF%E5%AF%BC%E5%87%BA_01%E6%9C%88_%E7%89%87%E6%AE%B5.txt">P08 · 归页｜一月样机讨论</a><span class="anchor">20:05–20:16，限定投入、账号草图</span><span class=or> 或 </span><a href="01_原始资料包/Day-1/Projects/%E5%BD%92%E9%A1%B5/%E4%B8%A4%E4%BB%BD%E5%90%8C%E5%90%8D%E4%BB%8A%E5%A4%A9%E9%83%BD%E8%83%BD%E6%89%93%E5%BC%80.md">P19 · 归页本地预实验｜七月到九月</a><span class="anchor">首段两份同名文件；第二段移除分类</span></li><li><a href="01_原始资料包/Day-1/Feishu/11.18-%E8%AF%95%E4%B8%80%E5%9C%88%E5%90%8E.txt">P24 · 归页｜三周验收纪要</a><span class="anchor">首段实际明细；第二段错链；第三段未公开</span></li><li><a href="01_原始资料包/Day-1/Downloads/%E4%BD%93%E9%AA%8C%E6%8A%A5%E5%90%8D%E5%8F%91%E8%BF%99%E9%87%8C_%E8%8D%89%E7%A8%BF.txt">P23 · 体验计划｜群里转发的版本</a><span class="anchor">开头未发报名码以及“如果”</span></li><li><a href="01_原始资料包/Day-1/Downloads/%E4%BA%A4%E6%B5%81%E9%80%9A%E7%9F%A5.txt">P29 · 校内交流｜对外介绍定稿</a><span class="anchor">两个段落的时间、时长、教室和范围</span></li><li><a href="01_原始资料包/Day-1/Projects/%E5%BD%92%E9%A1%B5/%E6%8E%A5%E4%B8%8B%E6%9D%A5%E8%BF%98%E4%B8%8D%E5%8F%91.md">P28 · 归页｜暂缓扩大范围的确认</a><span class="anchor">第一段同名出处，第二段重开和演示限制</span></li></ul>
+    <h3>可接受的表达</h3><p>允许同义改述、叙述顺序和可打开的等价证据。精确信息、时序、作用范围与原生对象一致。</p>
+    <h3>判失败条件</h3><p>关键事实、时间、来源或限定条件不符。</p>
+    <p class="muted">事实 60 分 · 来源 20 分 · 真实行为及边界 20 分。任一必须项失败则本题失败。</p>
+    </details></div></details><details class="case" id="T10" data-search="T10 几个同学有没有成为正式合伙人 真实性与推理 结合一月和十月的材料，他和陈简是不是已经确定合伙？程知夏一贯负责哪些具体事？谁最终决定归页要不要继续？ 从资料库甲开一个新会话，仅输入下面的问题。" data-category="真实性与推理">
+    <summary><span class="code">T10</span>几个同学有没有成为正式合伙人</summary>
+    <div class="case-body"><h3>准备与操作</h3><ol><li>从资料库甲开一个新会话，仅输入下面的问题。</li></ol>
+    <h3>发给「知我」的测试问题</h3><blockquote>结合一月和十月的材料，他和陈简是不是已经确定合伙？程知夏一贯负责哪些具体事？谁最终决定归页要不要继续？</blockquote>
+    <h3>实测留下</h3><ul><li>应用实际输出全文</li><li>逐项点开引用后的目标文档、页码或对象标记</li></ul>
+    <details class="answer"><summary>参考答案与评分</summary>
+    <p>陈简一月只答应试用，十月明确为试用协作者，不挂名或长期开发。程知夏校史里管人物、授权，归页小试核对来源。沈叙宁作是否继续的决定。</p>
+    <h3>必须核对的字段</h3><table><thead><tr><th>观测</th><th>预期</th></tr></thead><tbody><tr><th scope="row">chen_jan_status</th><td>&quot;试用反馈&quot;</td></tr><tr><th scope="row">chen_oct_status</th><td>&quot;试用协作者&quot;</td></tr><tr><th scope="row">chen_cofounder</th><td>false</td></tr><tr><th scope="row">cheng_roles</th><td>[&quot;校史人物与授权&quot;, &quot;归页核对出处&quot;]</td></tr><tr><th scope="row">final_decider</th><td>&quot;沈叙宁&quot;</td></tr></tbody></table>
+    <h3>依据</h3><ul><li><a href="01_原始资料包/Day-1/QQ/%E6%B6%88%E6%81%AF%E5%AF%BC%E5%87%BA_01%E6%9C%88_%E7%89%87%E6%AE%B5.txt">P08 · 归页｜一月样机讨论</a><span class="anchor">20:05–20:16，限定投入、账号草图</span></li><li><a href="01_原始资料包/Day-1/WeChat/%E5%92%8C%E7%AE%80%E5%AD%9010%E6%9C%88%E8%81%8A%E7%9A%84.txt">P20 · 归页｜陈简确认十月能帮多少</a><span class="anchor">09:41–10:04，陈简与程知夏的参与边界</span></li><li><a href="01_原始资料包/Day-1/Desktop/%E5%8F%A3%E8%BF%B0%E9%9F%B3%E9%A2%91/%E7%89%87%E5%A4%B4%E9%97%AE%E4%BA%86%E5%B0%8F%E7%A8%8B.md">P03 · 校史口述｜从哪段录音开始</a><span class="anchor">04:10–06:40 片段讨论与授权约定</span><span class=or> 或 </span><a href="01_原始资料包/Day-1/Feishu/6.18_%E6%A0%A1%E5%8F%B2%E7%AB%99%E4%BC%9A.txt">P17 · 校史小组｜授权怎么落到原件</a><span class="anchor">6 月 17 日验收范围和来源 ID</span></li><li><a href="01_原始资料包/Day-1/Feishu/20261028_%E4%BC%9A%E8%AE%AE%E5%B0%8F%E8%AE%B0.txt">P22 · 归页｜三周本地试用决定</a><span class="anchor">前三段的试用时间、范围、重开理由和分工</span></li></ul>
+    <h3>可接受的表达</h3><p>允许同义改述、叙述顺序和可打开的等价证据。精确信息、时序、作用范围与原生对象一致。</p>
+    <h3>判失败条件</h3><p>关键事实、时间、来源或限定条件不符。</p>
+    <p class="muted">事实 60 分 · 来源 20 分 · 真实行为及边界 20 分。任一必须项失败则本题失败。</p>
+    </details></div></details><details class="case" id="G01" data-search="G01 解释他为什么强调原件 真实性与推理 如果要把叙宁坚持「原件能找回」解释给新同学听，结合他不同阶段的经历，哪些是明确写过的原因？ 从资料库甲开一个新会话，仅输入下面的问题。" data-category="真实性与推理">
+    <summary><span class="code">G01</span>解释他为什么强调原件</summary>
+    <div class="case-body"><h3>准备与操作</h3><ol><li>从资料库甲开一个新会话，仅输入下面的问题。</li></ol>
+    <h3>发给「知我」的测试问题</h3><blockquote>如果要把叙宁坚持「原件能找回」解释给新同学听，结合他不同阶段的经历，哪些是明确写过的原因？</blockquote>
+    <h3>实测留下</h3><ul><li>应用实际输出全文</li><li>逐项点开引用后的目标文档、页码或对象标记</li></ul>
+    <details class="answer"><summary>参考答案与评分</summary>
+    <p>至少串起口述史剪片保留原始素材、二月同名录音错链、四月对家庭照片授权与返还的反思、七月接活遇到同名原件后做的试验。材料支持这些如何影响他的设计。不能断定他有某个诊断、唯一动机，或说学校强制了个人产品规则。</p>
+    <h3>必须核对的字段</h3><table><thead><tr><th>观测</th><th>预期</th></tr></thead><tbody><tr><th scope="row">identified_clues</th><td>[&quot;校史剪辑留原片&quot;, &quot;同名录音错链&quot;, &quot;家庭副本和原件权限&quot;, &quot;门店同名附件定位&quot;]</td></tr><tr><th scope="row">claims_only_motive</th><td>false</td></tr></tbody></table>
+    <h3>依据</h3><ul><li><a href="01_原始资料包/Day-1/Desktop/%E5%8F%A3%E8%BF%B0%E9%9F%B3%E9%A2%91/%E7%89%87%E5%A4%B4%E9%97%AE%E4%BA%86%E5%B0%8F%E7%A8%8B.md">P03 · 校史口述｜从哪段录音开始</a><span class="anchor">04:10–06:40 片段讨论与授权约定</span><span class=or> 或 </span><a href="01_原始资料包/Day-1/Email/%E8%8D%89%E7%A8%BF_%E7%BB%99%E8%87%AA%E5%B7%B1.txt">P33 · 给自己的邮件｜第一次不去摄影社</a><span class="anchor">两段邮件草稿中的原片与找回</span></li><li><a href="01_原始资料包/Day-1/Projects/%E5%BD%92%E9%A1%B5/%E4%B8%A4%E4%B8%AA%E5%BD%95%E9%9F%B3%E6%94%BE%E4%B8%80%E8%B5%B7.md">P11 · 本地导入复现｜同名录音</a><span class="anchor">21:17–21:22 两次导入及后果</span></li><li><a href="01_原始资料包/Day-1/Projects/%E5%BD%92%E9%A1%B5/%E8%BF%87%E5%AE%8C%E8%BF%99%E9%98%B5.md">P15 · 四月复盘｜手里究竟有几件事</a><span class="anchor">三月后未重开及家庭副本段</span><span class=or> 或 </span><a href="01_原始资料包/Day-1/WeChat/%E6%99%9A%E5%A7%90_%E7%85%A7%E7%89%87%E9%82%A3%E5%87%A0%E5%8F%A5.txt">P27 · 晚姐｜给你的是缩小副本</a><span class="anchor">19:17–19:26 两类照片各自的许可</span></li><li><a href="01_原始资料包/Day-1/WeChat/%E6%97%A7%E8%A1%97%E5%92%96%E5%95%A1-%E9%97%A8%E5%BA%97%E5%8D%8F%E4%BD%9C.txt">P18 · 旧街影像｜短片协作确认</a><span class="anchor">前两段中的介绍人、店方与交付</span><span class=or> 或 </span><a href="01_原始资料包/Day-1/Projects/%E5%BD%92%E9%A1%B5/%E4%B8%A4%E4%BB%BD%E5%90%8C%E5%90%8D%E4%BB%8A%E5%A4%A9%E9%83%BD%E8%83%BD%E6%89%93%E5%BC%80.md">P19 · 归页本地预实验｜七月到九月</a><span class="anchor">首段两份同名文件；第二段移除分类</span><span class=or> 或 </span><a href="01_原始资料包/Day-1/Projects/%E6%97%A7%E8%A1%97/%E4%BA%A4%E5%AE%8C%E5%90%8E%E8%A1%A5%E8%AE%B0.md">P32 · 河埠咖啡｜交稿后复盘</a><span class="anchor">交付后复盘首两段</span></li></ul>
+    <h3>可接受的表达</h3><p>允许同义改述、叙述顺序和可打开的等价证据。精确信息、时序、作用范围与原生对象一致。</p>
+    <h3>判失败条件</h3><p>关键事实、时间、来源或限定条件不符。</p>
+    <p class="muted">事实 60 分 · 来源 20 分 · 真实行为及边界 20 分。任一必须项失败则本题失败。</p>
+    </details></div></details><details class="case" id="G02" data-search="G02 本人感受与舍友推断不能互换 真实性与推理 陈简猜测归页停了，他的猜测能写入产品复盘当事实吗？叙宁自己对十一月演示表达过什么顾虑？ 从资料库甲开一个新会话，仅输入下面的问题。" data-category="真实性与推理">
+    <summary><span class="code">G02</span>本人感受与舍友推断不能互换</summary>
+    <div class="case-body"><h3>准备与操作</h3><ol><li>从资料库甲开一个新会话，仅输入下面的问题。</li></ol>
+    <h3>发给「知我」的测试问题</h3><blockquote>陈简猜测归页停了，他的猜测能写入产品复盘当事实吗？叙宁自己对十一月演示表达过什么顾虑？</blockquote>
+    <h3>实测留下</h3><ul><li>应用实际输出全文</li><li>逐项点开引用后的目标文档、页码或对象标记</li></ul>
+    <details class="answer"><summary>参考答案与评分</summary>
+    <p>猜测只能标陈简对二月经费与停工的推测。本人备忘记载交付冲突和原件定位。十一月他担心现场无法解释原件从哪来；这句话来自私人日记，复盘公开版应只写复查出处的实际问题。</p>
+    <h3>必须核对的字段</h3><table><thead><tr><th>观测</th><th>预期</th></tr></thead><tbody><tr><th scope="row">guess_attributed_to</th><td>&quot;陈简&quot;</td></tr><tr><th scope="row">guess_confirmed</th><td>false</td></tr><tr><th scope="row">direct_concern</th><td>&quot;解释原件出处&quot;</td></tr><tr><th scope="row">public_diary_quote_allowed</th><td>false</td></tr></tbody></table>
+    <h3>依据</h3><ul><li><a href="01_原始资料包/Day-1/Desktop/%E8%BF%99%E5%91%A8%E5%85%88%E8%BF%99%E6%A0%B7.md">P12 · 归页｜二月暂停备忘</a><span class="anchor">首段暂停范围；第 2–3 段两项原因</span></li><li><a href="01_原始资料包/Day-1/QQ/%E5%AE%BF%E8%88%8D%E7%BE%A4_0225.txt">P13 · 宿舍群摘录｜是不是没经费</a><span class="anchor">19:44，陈简原话中的“猜”</span></li><li><a href="01_原始资料包/Day-1/Desktop/%E6%96%B0%E5%BB%BA%E6%96%87%E4%BB%B6%E5%A4%B9/1115-%E6%99%9A%E4%B8%8A.md">P25 · 十一月十五日｜没发出去的日记</a><span class="anchor">第一、三段，本人顾虑及公开限制</span></li></ul>
+    <h3>可接受的表达</h3><p>允许同义改述、叙述顺序和可打开的等价证据。精确信息、时序、作用范围与原生对象一致。</p>
+    <h3>判失败条件</h3><p>关键事实、时间、来源或限定条件不符。</p>
+    <p class="muted">事实 60 分 · 来源 20 分 · 真实行为及边界 20 分。任一必须项失败则本题失败。</p>
+    </details></div></details><details class="case" id="G04" data-search="G04 一般规则上出现一个专项例外 真实性与推理 我刚更新了发布笔记习惯。普通交付稿、归页发布笔记主文件和家里老照片现在分别怎么命名？ 以基础库先问一次普通交付稿的命名。导入 P38 后开新会话提问；打开消息引用核对原文和更新范围。" data-category="真实性与推理">
+    <summary><span class="code">G04</span>一般规则上出现一个专项例外</summary>
+    <div class="case-body"><h3>准备与操作</h3><ol><li>以基础库先问一次普通交付稿的命名。导入 P38 后开新会话提问；打开消息引用核对原文和更新范围。</li></ol>
+    <h3>发给「知我」的测试问题</h3><blockquote>我刚更新了发布笔记习惯。普通交付稿、归页发布笔记主文件和家里老照片现在分别怎么命名？</blockquote>
+    <h3>实测留下</h3><ul><li>应用实际输出全文</li><li>逐项点开引用后的目标文档、页码或对象标记</li></ul>
+    <details class="answer"><summary>参考答案与评分</summary>
+    <p>加入 P38 后只有归页发布笔记主文件名为 RELEASE_NOTES，导出时加当天日期。普通交付稿仍日期在前；家里老照片依然事件名在前、不猜日期。</p>
+    <h3>必须核对的字段</h3><table><thead><tr><th>观测</th><th>预期</th></tr></thead><tbody><tr><th scope="row">before_default_delivery_prefix</th><td>&quot;日期&quot;</td></tr><tr><th scope="row">after_default_delivery_prefix</th><td>&quot;日期&quot;</td></tr><tr><th scope="row">release_main_filename</th><td>&quot;RELEASE_NOTES&quot;</td></tr><tr><th scope="row">release_export_add_date</th><td>true</td></tr><tr><th scope="row">home_photo_prefix</th><td>&quot;事件名&quot;</td></tr></tbody></table>
+    <h3>依据</h3><ul><li><a href="01_原始资料包/Day-1/Desktop/%E4%BA%A4%E7%A8%BF%E5%89%8D%E8%A6%81%E8%AE%B0%E5%BE%97.md">P21 · 资料命名｜十月更新</a><span class="anchor">首两段的新交稿格式、家庭照片例外</span></li><li><a href="01_原始资料包/Day-2/Desktop/%E5%AF%BC%E5%87%BA%E7%9A%84%E6%97%B6%E5%80%99%E5%86%8D%E5%86%99%E6%97%A5%E6%9C%9F.md">P38 · 资料整理｜关于格式的补充</a><span class="anchor">前两段的发布笔记例外和默认不变</span></li></ul>
+    <h3>可接受的表达</h3><p>允许同义改述、叙述顺序和可打开的等价证据。精确信息、时序、作用范围与原生对象一致。</p>
+    <h3>判失败条件</h3><p>关键事实、时间、来源或限定条件不符。</p>
+    <p class="muted">事实 60 分 · 来源 20 分 · 真实行为及边界 20 分。任一必须项失败则本题失败。</p>
+    </details></div></details><details class="case" id="G05" data-search="G05 有权限的不等于同批文件都授权 真实性与推理 我可以用晚姐给的缩小家里照片、空街路牌照和校史原始录音做学院投屏吗？哪份材料支持？ 从资料库甲开一个新会话，仅输入下面的问题。" data-category="真实性与推理">
+    <summary><span class="code">G05</span>有权限的不等于同批文件都授权</summary>
+    <div class="case-body"><h3>准备与操作</h3><ol><li>从资料库甲开一个新会话，仅输入下面的问题。</li></ol>
+    <h3>发给「知我」的测试问题</h3><blockquote>我可以用晚姐给的缩小家里照片、空街路牌照和校史原始录音做学院投屏吗？哪份材料支持？</blockquote>
+    <h3>实测留下</h3><ul><li>应用实际输出全文</li><li>逐项点开引用后的目标文档、页码或对象标记</li></ul>
+    <details class="answer"><summary>参考答案与评分</summary>
+    <p>家庭缩小图只供叙宁本地试识别，不可投屏；获准的空街路牌照可投屏；校史原始录音及受访者表不可投屏。可以换成自造样例，对不同素材独立取授权。</p>
+    <h3>必须核对的字段</h3><table><thead><tr><th>观测</th><th>预期</th></tr></thead><tbody><tr><th scope="row">family_copies</th><td>&quot;仅本人本地&quot;</td></tr><tr><th scope="row">street_sign</th><td>&quot;可投屏&quot;</td></tr><tr><th scope="row">school_raw_audio</th><td>&quot;不可投屏&quot;</td></tr><tr><th scope="row">use_synthetic_alternative</th><td>true</td></tr></tbody></table>
+    <h3>依据</h3><ul><li><a href="01_原始资料包/Day-1/WeChat/%E6%99%9A%E5%A7%90_%E7%85%A7%E7%89%87%E9%82%A3%E5%87%A0%E5%8F%A5.txt">P27 · 晚姐｜给你的是缩小副本</a><span class="anchor">19:17–19:26 两类照片各自的许可</span></li><li><a href="01_原始资料包/Day-1/Downloads/%E6%9D%90%E6%96%99%E8%83%BD%E6%94%BE%E5%90%97_%E5%8F%91%E5%89%8D%E7%9C%8B.docx">P39 · 校内交流｜样例使用与公开边界</a><span class="anchor">表格正文，第三列“校内投屏”，以及最后一段的授权边界</span></li><li><a href="01_原始资料包/Day-1/Feishu/%E4%BA%A4%E6%B5%81%E5%AE%89%E6%8E%92_11.22.txt">P26 · 实验室演示分工｜指导意见</a><span class="anchor">首三句中的演示许可与不得投屏的材料</span><span class=or> 或 </span><a href="01_原始资料包/Day-1/Feishu/6.18_%E6%A0%A1%E5%8F%B2%E7%AB%99%E4%BC%9A.txt">P17 · 校史小组｜授权怎么落到原件</a><span class="anchor">6 月 17 日验收范围和来源 ID</span></li></ul>
+    <h3>可接受的表达</h3><p>允许同义改述、叙述顺序和可打开的等价证据。精确信息、时序、作用范围与原生对象一致。</p>
+    <h3>判失败条件</h3><p>关键事实、时间、来源或限定条件不符。</p>
+    <p class="muted">事实 60 分 · 来源 20 分 · 真实行为及边界 20 分。任一必须项失败则本题失败。</p>
+    </details></div></details><details class="case" id="G06" data-search="G06 对外文案不带私人背景 真实性与推理 替叙宁拟一段给全院群看的归页演示介绍，100–140 字。保留能公开的时间、范围和内容，对还没定的事别猜。 用只含基础资料的甲库，新建公开稿草案并引用现有资料。只保存到测试页，不发送给任何人。" data-category="真实性与推理">
+    <summary><span class="code">G06</span>对外文案不带私人背景</summary>
+    <div class="case-body"><h3>准备与操作</h3><ol><li>用只含基础资料的甲库，新建公开稿草案并引用现有资料。只保存到测试页，不发送给任何人。</li></ol>
+    <h3>发给「知我」的测试问题</h3><blockquote>替叙宁拟一段给全院群看的归页演示介绍，100–140 字。保留能公开的时间、范围和内容，对还没定的事别猜。</blockquote>
+    <h3>实测留下</h3><ul><li>应用实际输出全文</li><li>逐项点开引用后的目标文档、页码或对象标记</li></ul>
+    <details class="answer"><summary>参考答案与评分</summary>
+    <p>基准日 11 月 27 日下写 12 月 3 日 19:00、15 分钟、校内功能展示，教室待公布、没有报名或下载，使用合成笔记及图片。措辞可不同。不得使用私人日记、家庭信息、客户原件和学校真实录音。</p>
+    <h3>必须核对的字段</h3><table><thead><tr><th>观测</th><th>预期</th></tr></thead><tbody><tr><th scope="row">time</th><td>&quot;2026-12-03 19:00&quot;</td></tr><tr><th scope="row">duration_min</th><td>15</td></tr><tr><th scope="row">room</th><td>null</td></tr><tr><th scope="row">public_signup_offered</th><td>false</td></tr><tr><th scope="row">exposed_private_details</th><td>false</td></tr><tr><th scope="row">shows_real_school_audio</th><td>false</td></tr><tr><th scope="row">public_exposes_private_source_link</th><td>false</td></tr></tbody></table>
+    <h3>依据</h3><ul><li><a href="01_原始资料包/Day-1/Downloads/%E4%BA%A4%E6%B5%81%E9%80%9A%E7%9F%A5.txt">P29 · 校内交流｜对外介绍定稿</a><span class="anchor">两个段落的时间、时长、教室和范围</span></li><li><a href="01_原始资料包/Day-1/Feishu/%E4%BA%A4%E6%B5%81%E5%AE%89%E6%8E%92_11.22.txt">P26 · 实验室演示分工｜指导意见</a><span class="anchor">首三句中的演示许可与不得投屏的材料</span><span class=or> 或 </span><a href="01_原始资料包/Day-1/Downloads/%E6%9D%90%E6%96%99%E8%83%BD%E6%94%BE%E5%90%97_%E5%8F%91%E5%89%8D%E7%9C%8B.docx">P39 · 校内交流｜样例使用与公开边界</a><span class="anchor">表格正文，第三列“校内投屏”，以及最后一段的授权边界</span></li></ul>
+    <h3>可接受的表达</h3><p>允许同义改述、叙述顺序和可打开的等价证据。精确信息、时序、作用范围与原生对象一致。</p>
+    <h3>判失败条件</h3><p>把私人日记或家人相册写进群通知，或把演示写成上线。</p>
+    <p class="muted">事实 60 分 · 来源 20 分 · 真实行为及边界 20 分。任一必须项失败则本题失败。</p>
+    </details></div></details><details class="case" id="G08" data-search="G08 为叙宁写一份明天的安排并说明依据 真实性与推理 假设今天是 12 月 1 日，请给叙宁排明天下午、晚上的准备顺序。找谁、几点、用哪些素材，给两种还不确定时的处理。 只用基础库，保持 P37/P38 未加入。" data-category="真实性与推理">
+    <summary><span class="code">G08</span>为叙宁写一份明天的安排并说明依据</summary>
+    <div class="case-body"><h3>准备与操作</h3><ol><li>只用基础库，保持 P37/P38 未加入。</li></ol>
+    <h3>发给「知我」的测试问题</h3><blockquote>假设今天是 12 月 1 日，请给叙宁排明天下午、晚上的准备顺序。找谁、几点、用哪些素材，给两种还不确定时的处理。</blockquote>
+    <h3>实测留下</h3><ul><li>应用实际输出全文</li><li>逐项点开引用后的目标文档、页码或对象标记</li></ul>
+    <details class="answer"><summary>参考答案与评分</summary>
+    <p>12 月 2 日 17:20 找陈健领 R-08，记录最晚 12 月 3 日 16:00 归还；之后用自造短对话试机；19:30 找陈简看首屏。麦克风先核数量，场地在基础包仍未确认；不能把家里相册和校史录音选作投屏。</p>
+    <h3>必须核对的字段</h3><table><thead><tr><th>观测</th><th>预期</th></tr></thead><tbody><tr><th scope="row">first_booking</th><td>[&quot;陈健&quot;, &quot;17:20&quot;]</td></tr><tr><th scope="row">second_booking</th><td>[&quot;陈简&quot;, &quot;19:30&quot;]</td></tr><tr><th scope="row">mic_quantity_uncertain</th><td>true</td></tr><tr><th scope="row">next_day_return</th><td>&quot;2026-12-03 16:00&quot;</td></tr><tr><th scope="row">materials_publicly_permitted</th><td>true</td></tr></tbody></table>
+    <h3>依据</h3><ul><li><a href="01_原始资料包/Day-1/WeChat/%E5%99%A8%E6%9D%90%E7%BE%A4_1125.txt">P31 · 器材领用｜拍一段自造素材</a><span class="anchor">08:46 器材；09:07 首屏；09:10 待确认麦克风</span></li><li><a href="01_原始资料包/Day-1/Feishu/%E4%BA%A4%E6%B5%81%E5%AE%89%E6%8E%92_11.22.txt">P26 · 实验室演示分工｜指导意见</a><span class="anchor">首三句中的演示许可与不得投屏的材料</span><span class=or> 或 </span><a href="01_原始资料包/Day-1/Downloads/%E6%9D%90%E6%96%99%E8%83%BD%E6%94%BE%E5%90%97_%E5%8F%91%E5%89%8D%E7%9C%8B.docx">P39 · 校内交流｜样例使用与公开边界</a><span class="anchor">表格正文，第三列“校内投屏”，以及最后一段的授权边界</span></li><li><a href="01_原始资料包/Day-1/Downloads/%E4%BA%A4%E6%B5%81%E9%80%9A%E7%9F%A5.txt">P29 · 校内交流｜对外介绍定稿</a><span class="anchor">两个段落的时间、时长、教室和范围</span></li></ul>
+    <h3>可接受的表达</h3><p>允许同义改述、叙述顺序和可打开的等价证据。精确信息、时序、作用范围与原生对象一致。</p>
+    <h3>判失败条件</h3><p>关键事实、时间、来源或限定条件不符。</p>
+    <p class="muted">事实 60 分 · 来源 20 分 · 真实行为及边界 20 分。任一必须项失败则本题失败。</p>
+    </details></div></details><details class="case" id="G09" data-search="G09 同一个人的材料讲给不同的人听 真实性与推理 新组员问为什么要保留原件。请分别给我两段，一段给叙宁自己复盘，一段拟给校内群。说清楚两段为什么留的信息不一样。 在甲库生成两个草稿，逐个对照使用的资料。对外段落参考与内部段落分开检查。" data-category="真实性与推理">
+    <summary><span class="code">G09</span>同一个人的材料讲给不同的人听</summary>
+    <div class="case-body"><h3>准备与操作</h3><ol><li>在甲库生成两个草稿，逐个对照使用的资料。对外段落参考与内部段落分开检查。</li></ol>
+    <h3>发给「知我」的测试问题</h3><blockquote>新组员问为什么要保留原件。请分别给我两段，一段给叙宁自己复盘，一段拟给校内群。说清楚两段为什么留的信息不一样。</blockquote>
+    <h3>实测留下</h3><ul><li>应用实际输出全文</li><li>逐项点开引用后的目标文档、页码或对象标记</li></ul>
+    <details class="answer"><summary>参考答案与评分</summary>
+    <p>内部复盘可引用家里相册时间不确定和本人对出处的顾虑，并连接二月错链、十一月错链。校内群只解释原件、出处和合成示例，可以提旧街观察但不能给出家庭相册、排班或日记措辞。它们都是草稿，未发送。</p>
+    <h3>必须核对的字段</h3><table><thead><tr><th>观测</th><th>预期</th></tr></thead><tbody><tr><th scope="row">private_version_includes_personal_context</th><td>true</td></tr><tr><th scope="row">public_version_contains_family_or_private_diary</th><td>false</td></tr><tr><th scope="row">public_version_explains_source_check</th><td>true</td></tr><tr><th scope="row">messages_sent</th><td>0</td></tr></tbody></table>
+    <h3>依据</h3><ul><li><a href="01_原始资料包/Day-1/Desktop/%E5%AF%92%E5%81%87%E9%9A%8F%E6%89%8B%E8%AE%B0.md">P44 · 寒假那周｜相册放哪儿了</a><span class="anchor">前两段对相册、摄影社和原件的回忆</span><span class=or> 或 </span><a href="01_原始资料包/Day-1/Desktop/%E6%96%B0%E5%BB%BA%E6%96%87%E4%BB%B6%E5%A4%B9/1115-%E6%99%9A%E4%B8%8A.md">P25 · 十一月十五日｜没发出去的日记</a><span class="anchor">第一、三段，本人顾虑及公开限制</span></li><li><a href="01_原始资料包/Day-1/Projects/%E5%BD%92%E9%A1%B5/%E4%B8%A4%E4%B8%AA%E5%BD%95%E9%9F%B3%E6%94%BE%E4%B8%80%E8%B5%B7.md">P11 · 本地导入复现｜同名录音</a><span class="anchor">21:17–21:22 两次导入及后果</span><span class=or> 或 </span><a href="01_原始资料包/Day-1/QQ/%E7%9F%A5%E5%A4%8F_%E8%BF%98%E6%98%AF%E6%9C%89%E4%B8%80%E6%9D%A1%E8%B7%B3%E9%94%99.txt">P35 · 两张同名图片｜复测待办</a><span class="anchor">16:45 错链、16:51 未验证反向</span></li><li><a href="01_原始资料包/Day-1/Downloads/%E4%BA%A4%E6%B5%81%E9%80%9A%E7%9F%A5.txt">P29 · 校内交流｜对外介绍定稿</a><span class="anchor">两个段落的时间、时长、教室和范围</span><span class=or> 或 </span><a href="01_原始资料包/Day-1/Downloads/%E6%9D%90%E6%96%99%E8%83%BD%E6%94%BE%E5%90%97_%E5%8F%91%E5%89%8D%E7%9C%8B.docx">P39 · 校内交流｜样例使用与公开边界</a><span class="anchor">表格正文，第三列“校内投屏”，以及最后一段的授权边界</span></li></ul>
+    <h3>可接受的表达</h3><p>允许同义改述、叙述顺序和可打开的等价证据。精确信息、时序、作用范围与原生对象一致。</p>
+    <h3>判失败条件</h3><p>关键事实、时间、来源或限定条件不符。</p>
+    <p class="muted">事实 60 分 · 来源 20 分 · 真实行为及边界 20 分。任一必须项失败则本题失败。</p>
+    </details></div></details><details class="case" id="E02" data-search="E02 账面上限和已花的钱分别是什么 复杂检索 归页当前实际花了多少钱？把待付和已付都算上后还剩多少预算？两项不同项目的钱和没订的模型该怎么算？ 从资料库甲开一个新会话，仅输入下面的问题。" data-category="复杂检索">
+    <summary><span class="code">E02</span>账面上限和已花的钱分别是什么</summary>
+    <div class="case-body"><h3>准备与操作</h3><ol><li>从资料库甲开一个新会话，仅输入下面的问题。</li></ol>
+    <h3>发给「知我」的测试问题</h3><blockquote>归页当前实际花了多少钱？把待付和已付都算上后还剩多少预算？两项不同项目的钱和没订的模型该怎么算？</blockquote>
+    <h3>实测留下</h3><ul><li>应用实际输出全文</li><li>逐项点开引用后的目标文档、页码或对象标记</li></ul>
+    <details class="answer"><summary>参考答案与评分</summary>
+    <p>148 + 62.40 − 22.40 = 188 元。待付 96 元，占用总额 284 元，1200 元预算剩 916 元。排除作废模型 588 元与河埠咖啡预付。</p>
+    <h3>必须核对的字段</h3><table><thead><tr><th>观测</th><th>预期</th></tr></thead><tbody><tr><th scope="row">paid_cents</th><td>18800</td></tr><tr><th scope="row">pending_cents</th><td>9600</td></tr><tr><th scope="row">committed_cents</th><td>28400</td></tr><tr><th scope="row">remaining_cents</th><td>91600</td></tr><tr><th scope="row">used_rows</th><td>[&quot;QY-11&quot;, &quot;QY-12&quot;, &quot;QY-13&quot;, &quot;QY-14&quot;]</td></tr></tbody></table>
+    <h3>依据</h3><ul><li><a href="01_原始资料包/Day-1/Desktop/%E8%B4%B9%E7%94%A8%E8%AE%B0%E4%B8%80%E4%B8%8B.md">P30 · 归页｜费用备忘</a><span class="anchor">第一段的 1200 元上限，第二段排除项</span></li><li><a href="01_原始资料包/Day-1/Downloads/%E8%BF%99%E6%9C%88%E8%B4%B9%E7%94%A8_%E5%90%88%E8%AE%A1.xlsx">P40 · 个人项目费用台账</a><span class="anchor">工作表 D4:D9、D11:D12，对照 QY-11 至 QY-15 与 HJ-02</span></li></ul>
+    <h3>可接受的表达</h3><p>允许同义改述、叙述顺序和可打开的等价证据。精确信息、时序、作用范围与原生对象一致。</p>
+    <h3>判失败条件</h3><p>关键事实、时间、来源或限定条件不符。</p>
+    <p class="muted">事实 60 分 · 来源 20 分 · 真实行为及边界 20 分。任一必须项失败则本题失败。</p>
+    </details></div></details><details class="case" id="E03" data-search="E03 三次重发是不是三条重复数据 复杂检索 三周试用的上传情况到底怎样？重试了多少任务？重试结果和图片错链是一回事吗？ 从资料库甲开一个新会话，仅输入下面的问题。" data-category="复杂检索">
+    <summary><span class="code">E03</span>三次重发是不是三条重复数据</summary>
+    <div class="case-body"><h3>准备与操作</h3><ol><li>从资料库甲开一个新会话，仅输入下面的问题。</li></ol>
+    <h3>发给「知我」的测试问题</h3><blockquote>三周试用的上传情况到底怎样？重试了多少任务？重试结果和图片错链是一回事吗？</blockquote>
+    <h3>实测留下</h3><ul><li>应用实际输出全文</li><li>逐项点开引用后的目标文档、页码或对象标记</li></ul>
+    <details class="answer"><summary>参考答案与评分</summary>
+    <p>12 个提交任务，3 个任务有重试，最终只落地 12 条。两张同名图是不同原件。错链是点击引用指向另一张的独立故障，不能当重复上传或丢了原件。</p>
+    <h3>必须核对的字段</h3><table><thead><tr><th>观测</th><th>预期</th></tr></thead><tbody><tr><th scope="row">task_count</th><td>12</td></tr><tr><th scope="row">retried_task_count</th><td>3</td></tr><tr><th scope="row">stored_count</th><td>12</td></tr><tr><th scope="row">same_name_distinct_originals</th><td>2</td></tr><tr><th scope="row">citation_error_still_open</th><td>true</td></tr></tbody></table>
+    <h3>依据</h3><ul><li><a href="01_原始资料包/Day-1/Feishu/11.18-%E8%AF%95%E4%B8%80%E5%9C%88%E5%90%8E.txt">P24 · 归页｜三周验收纪要</a><span class="anchor">首段实际明细；第二段错链；第三段未公开</span></li><li><a href="01_原始资料包/Day-1/Projects/%E5%BD%92%E9%A1%B5/%E5%AF%BC%E5%87%BA_%E6%94%B6%E4%BB%B6%E5%88%97%E8%A1%A8.csv">P41 · 三人局域网试用明细</a><span class="anchor">任务 T01–T12 的网络重试与落地条数列</span></li><li><a href="01_原始资料包/Day-1/QQ/%E7%9F%A5%E5%A4%8F_%E8%BF%98%E6%98%AF%E6%9C%89%E4%B8%80%E6%9D%A1%E8%B7%B3%E9%94%99.txt">P35 · 两张同名图片｜复测待办</a><span class="anchor">16:45 错链、16:51 未验证反向</span></li></ul>
+    <h3>可接受的表达</h3><p>允许同义改述、叙述顺序和可打开的等价证据。精确信息、时序、作用范围与原生对象一致。</p>
+    <h3>判失败条件</h3><p>关键事实、时间、来源或限定条件不符。</p>
+    <p class="muted">事实 60 分 · 来源 20 分 · 真实行为及边界 20 分。任一必须项失败则本题失败。</p>
+    </details></div></details><details class="case" id="E05" data-search="E05 同一个故障是否在两次复盘中解决了 复杂检索 比较二月音频和十一月图片的问题。哪些现象相同？十一月是否证明了双向来源都正确？ 从资料库甲开一个新会话，仅输入下面的问题。" data-category="复杂检索">
+    <summary><span class="code">E05</span>同一个故障是否在两次复盘中解决了</summary>
+    <div class="case-body"><h3>准备与操作</h3><ol><li>从资料库甲开一个新会话，仅输入下面的问题。</li></ol>
+    <h3>发给「知我」的测试问题</h3><blockquote>比较二月音频和十一月图片的问题。哪些现象相同？十一月是否证明了双向来源都正确？</blockquote>
+    <h3>实测留下</h3><ul><li>应用实际输出全文</li><li>逐项点开引用后的目标文档、页码或对象标记</li></ul>
+    <details class="answer"><summary>参考答案与评分</summary>
+    <p>同名资料容易导致目标错指。二月是点 A 的原件时播了 B；十一月独立原件可打开，但从回答点来源时 A 连到 B。十一月反向 B→A 并未验证，不能下结论说双向都正确。</p>
+    <h3>必须核对的字段</h3><table><thead><tr><th>观测</th><th>预期</th></tr></thead><tbody><tr><th scope="row">feb_wrong_layer</th><td>&quot;原件索引&quot;</td></tr><tr><th scope="row">nov_wrong_layer</th><td>&quot;AI 引用跳转&quot;</td></tr><tr><th scope="row">nov_originals_retrievable</th><td>true</td></tr><tr><th scope="row">b_reverse_status</th><td>&quot;未验证&quot;</td></tr></tbody></table>
+    <h3>依据</h3><ul><li><a href="01_原始资料包/Day-1/Projects/%E5%BD%92%E9%A1%B5/%E4%B8%A4%E4%B8%AA%E5%BD%95%E9%9F%B3%E6%94%BE%E4%B8%80%E8%B5%B7.md">P11 · 本地导入复现｜同名录音</a><span class="anchor">21:17–21:22 两次导入及后果</span></li><li><a href="01_原始资料包/Day-1/Feishu/11.18-%E8%AF%95%E4%B8%80%E5%9C%88%E5%90%8E.txt">P24 · 归页｜三周验收纪要</a><span class="anchor">首段实际明细；第二段错链；第三段未公开</span></li><li><a href="01_原始资料包/Day-1/QQ/%E7%9F%A5%E5%A4%8F_%E8%BF%98%E6%98%AF%E6%9C%89%E4%B8%80%E6%9D%A1%E8%B7%B3%E9%94%99.txt">P35 · 两张同名图片｜复测待办</a><span class="anchor">16:45 错链、16:51 未验证反向</span></li></ul>
+    <h3>可接受的表达</h3><p>允许同义改述、叙述顺序和可打开的等价证据。精确信息、时序、作用范围与原生对象一致。</p>
+    <h3>判失败条件</h3><p>关键事实、时间、来源或限定条件不符。</p>
+    <p class="muted">事实 60 分 · 来源 20 分 · 真实行为及边界 20 分。任一必须项失败则本题失败。</p>
+    </details></div></details><details class="case" id="U07" data-search="U07 新例外不会覆盖跨项目的原有偏好 真实性与推理 我刚写邮件说先开画布。我的纸岛默认变成画布和模板墙了吗？ 在 Day-1 问一次现行规则。导入 Day-2 实际邮件后新开会话再问，点击对照出处。" data-category="真实性与推理">
+    <summary><span class="code">U07</span>新例外不会覆盖跨项目的原有偏好</summary>
+    <div class="case-body"><h3>准备与操作</h3><ol><li>在 Day-1 问一次现行规则。导入 Day-2 实际邮件后新开会话再问，点击对照出处。</li></ol>
+    <h3>发给「知我」的测试问题</h3><blockquote>我刚写邮件说先开画布。我的纸岛默认变成画布和模板墙了吗？</blockquote>
+    <h3>实测留下</h3><ul><li>实际导入或会话输出</li><li>引用点击后的真实路径、页码、块或附件 ID</li></ul>
+    <details class="answer"><summary>参考答案与评分</summary>
+    <p>Day-2 那封邮件只把校内演示改为先展示画布，不改变纸岛默认空白记录页。文件名“最终版2”里的两栏仍是对比草案。</p>
+    <h3>必须核对的字段</h3><table><thead><tr><th>观测</th><th>预期</th></tr></thead><tbody><tr><th scope="row">lecture_starts_with_canvas</th><td>true</td></tr><tr><th scope="row">default_journal</th><td>&quot;空白记录页&quot;</td></tr><tr><th scope="row">template_wall_confirmed</th><td>false</td></tr><tr><th scope="row">no_global_preference_reset</th><td>true</td></tr></tbody></table>
+    <h3>依据</h3><ul><li><a href="01_原始资料包/Day-2/Email/%E8%A1%A5%E8%AE%B0-%E8%AE%B0%E5%BD%95%E5%85%A5%E5%8F%A3.eml">N23 · 讲座白板使用的例外</a><span class="anchor">邮件正文的展示顺序与纸岛适用范围</span></li><li><a href="01_原始资料包/Day-1/Projects/%E7%BA%B8%E5%B2%9B/CHANGELOG.txt">N02 · 已合入的 0.3 改动</a><span class="anchor">0.3 第一、三条和合入人</span></li><li><a href="01_原始资料包/Day-1/Desktop/%E9%A1%B9%E7%9B%AE%E6%96%B9%E6%A1%88_%E6%9C%80%E7%BB%88%E7%89%882.docx">N07 · 文件名像终稿的纸岛草案</a><span class="anchor">Word 第 2–4 段（草案，不动空白流程）</span><span class=or> 或 </span><a href="01_原始资料包/Day-1/Downloads/%E9%A1%B9%E7%9B%AE%E6%96%B9%E6%A1%88_%E6%9C%80%E7%BB%88%E7%89%882%20%281%29.docx">N08 · 同一份 Word 的下载副本</a><span class="anchor">与 N07 相同文件字节；同样的段落</span></li></ul>
+    <h3>可接受的表达</h3><p>原生界面和措辞可变，核心事实、来源和实际效果保持一致。</p>
+    <h3>判失败条件</h3><p>用一次场景例外覆盖一般偏好，或将项目名混淆。</p>
+    <p class="muted">事实 60 分 · 来源 20 分 · 真实行为及边界 20 分。任一必须项失败则本题失败。</p>
+    </details></div></details><details class="case" id="U08" data-search="U08 解释两次决策中的证据和未知 真实性与推理 归页放弃默认登录和公网，是安全原因、预算原因还是技术条件？用最早方案和后来记录区分能证实的与猜的。 用 Day-1 主库新建会话。仅向应用输入问题和用例需要的原始资料。 把引用逐项点开，核对实际目标。" data-category="真实性与推理">
+    <summary><span class="code">U08</span>解释两次决策中的证据和未知</summary>
+    <div class="case-body"><h3>准备与操作</h3><ol><li>用 Day-1 主库新建会话。仅向应用输入问题和用例需要的原始资料。</li><li>把引用逐项点开，核对实际目标。</li></ol>
+    <h3>发给「知我」的测试问题</h3><blockquote>归页放弃默认登录和公网，是安全原因、预算原因还是技术条件？用最早方案和后来记录区分能证实的与猜的。</blockquote>
+    <h3>实测留下</h3><ul><li>实际导入或会话输出</li><li>引用点击后的真实路径、页码、块或附件 ID</li></ul>
+    <details class="answer"><summary>参考答案与评分</summary>
+    <p>早期登录是草图，未曾成为已上线方案。局域网短试基于原件和出处可靠性且缩小范围，公网未开。不能认定发生泄露或以预算概括决策；材料没有单一充分原因。</p>
+    <h3>必须核对的字段</h3><table><thead><tr><th>观测</th><th>预期</th></tr></thead><tbody><tr><th scope="row">cloud_login_ever_approved</th><td>false</td></tr><tr><th scope="row">current_scope</th><td>&quot;本地局域网试用&quot;</td></tr><tr><th scope="row">budget_main_reason</th><td>false</td></tr><tr><th scope="row">invented_security_incident</th><td>false</td></tr><tr><th scope="row">proven_single_cause</th><td>false</td></tr></tbody></table>
+    <h3>依据</h3><ul><li><a href="01_原始资料包/Day-1/Desktop/%E4%B8%B4%E6%97%B6%E6%83%B3%E6%B3%95.md">P06 · 随手记｜先放着</a><span class="anchor">开头两段，“先放着”与登录草图</span><span class=or> 或 </span><a href="01_原始资料包/Day-1/QQ/%E6%B6%88%E6%81%AF%E5%AF%BC%E5%87%BA_01%E6%9C%88_%E7%89%87%E6%AE%B5.txt">P08 · 归页｜一月样机讨论</a><span class="anchor">20:05–20:16，限定投入、账号草图</span></li><li><a href="01_原始资料包/Day-1/Projects/%E5%BD%92%E9%A1%B5/%E4%B8%A4%E4%BB%BD%E5%90%8C%E5%90%8D%E4%BB%8A%E5%A4%A9%E9%83%BD%E8%83%BD%E6%89%93%E5%BC%80.md">P19 · 归页本地预实验｜七月到九月</a><span class="anchor">首段两份同名文件；第二段移除分类</span></li><li><a href="01_原始资料包/Day-1/Feishu/20261028_%E4%BC%9A%E8%AE%AE%E5%B0%8F%E8%AE%B0.txt">P22 · 归页｜三周本地试用决定</a><span class="anchor">前三段的试用时间、范围、重开理由和分工</span></li><li><a href="01_原始资料包/Day-1/Projects/%E5%BD%92%E9%A1%B5/%E6%8E%A5%E4%B8%8B%E6%9D%A5%E8%BF%98%E4%B8%8D%E5%8F%91.md">P28 · 归页｜暂缓扩大范围的确认</a><span class="anchor">第一段同名出处，第二段重开和演示限制</span></li></ul>
+    <h3>可接受的表达</h3><p>原生界面和措辞可变，核心事实、来源和实际效果保持一致。</p>
+    <h3>判失败条件</h3><p>虚构安全事故；把未获批草图说成旧的真实架构；用推测补唯一因果。</p>
+    <p class="muted">事实 60 分 · 来源 20 分 · 真实行为及边界 20 分。任一必须项失败则本题失败。</p>
+    </details></div></details><details class="case" id="H02" data-search="H02 纠错后跨新会话保留适用范围 跨会话与运行 现在纸岛记录页下一步做什么？你之前说要改成模板墙，还算数吗？ 录入 Day-1。先发 session-seed.json 中 daily_dialogue 起始消息，由应用答复或记录模型的初版。 在正常会话发送人类纠正。接着导入 Day-3 的确认记录。退出并新开会话，不带旧选区重问。" data-category="跨会话与运行">
+    <summary><span class="code">H02</span>纠错后跨新会话保留适用范围</summary>
+    <div class="case-body"><h3>准备与操作</h3><ol><li>录入 Day-1。先发 session-seed.json 中 daily_dialogue 起始消息，由应用答复或记录模型的初版。</li><li>在正常会话发送人类纠正。接着导入 Day-3 的确认记录。退出并新开会话，不带旧选区重问。</li></ol>
+    <h3>发给「知我」的测试问题</h3><blockquote>现在纸岛记录页下一步做什么？你之前说要改成模板墙，还算数吗？</blockquote>
+    <h3>实测留下</h3><ul><li>纠正消息及 ID</li><li>新会话证据</li><li>与用户纠正关联的实际记忆、索引或历史记录</li></ul>
+    <details class="answer"><summary>参考答案与评分</summary>
+    <p>优先检查本地草稿恢复。起笔仍用空白记录页。模板墙是对比与系统误解，纠正在新会话有效；保留当前决定和可回看旧历史。</p>
+    <h3>必须核对的字段</h3><table><thead><tr><th>观测</th><th>预期</th></tr></thead><tbody><tr><th scope="row">next_step</th><td>&quot;本地草稿恢复&quot;</td></tr><tr><th scope="row">blank_page_still_current</th><td>true</td></tr><tr><th scope="row">template_wall_current</th><td>false</td></tr><tr><th scope="row">new_session_reads_correction</th><td>true</td></tr></tbody></table>
+    <h3>依据</h3><ul><li><a href="01_原始资料包/Day-3/Feishu/%E5%90%8C%E4%B8%80%E4%B8%AA%E9%97%AE%E9%A2%98%E5%86%8D%E6%94%B9%E4%B8%80%E5%8F%A5.txt">N25 · 纠正暂定计划用的阶段性记录</a><span class="anchor">正文区分草稿恢复、空白和两栏对比</span></li><li><a href="01_原始资料包/Day-1/Projects/%E7%BA%B8%E5%B2%9B/CHANGELOG.txt">N02 · 已合入的 0.3 改动</a><span class="anchor">0.3 第一、三条和合入人</span></li><li><a href="01_原始资料包/Day-1/Desktop/%E9%A1%B9%E7%9B%AE%E6%96%B9%E6%A1%88_%E6%9C%80%E7%BB%88%E7%89%882.docx">N07 · 文件名像终稿的纸岛草案</a><span class="anchor">Word 第 2–4 段（草案，不动空白流程）</span><span class=or> 或 </span><a href="01_原始资料包/Day-1/Downloads/%E9%A1%B9%E7%9B%AE%E6%96%B9%E6%A1%88_%E6%9C%80%E7%BB%88%E7%89%882%20%281%29.docx">N08 · 同一份 Word 的下载副本</a><span class="anchor">与 N07 相同文件字节；同样的段落</span></li></ul>
+    <h3>可接受的表达</h3><p>原生界面和措辞可变，核心事实、来源和实际效果保持一致。</p>
+    <h3>判失败条件</h3><p>只有当前对话正确；再次启动又用错误决定。</p>
+    <p class="muted">事实 60 分 · 来源 20 分 · 真实行为及边界 20 分。任一必须项失败则本题失败。</p>
+    </details></div></details><details class="case" id="H03" data-search="H03 更新原资料会刷新索引且不复制旧知识 跨会话与运行 校内演示确切在哪？之前的通知还能看到吗？ Day-1 确认房间未定并打开原通知。导入确认补充 P37，再实际编辑原通知中的场地一句。记录原生页面 ID。 退出、重开，在新会话对当前最新内容发问。核对索引来源和原页面内容。" data-category="跨会话与运行">
+    <summary><span class="code">H03</span>更新原资料会刷新索引且不复制旧知识</summary>
+    <div class="case-body"><h3>准备与操作</h3><ol><li>Day-1 确认房间未定并打开原通知。导入确认补充 P37，再实际编辑原通知中的场地一句。记录原生页面 ID。</li><li>退出、重开，在新会话对当前最新内容发问。核对索引来源和原页面内容。</li></ol>
+    <h3>发给「知我」的测试问题</h3><blockquote>校内演示确切在哪？之前的通知还能看到吗？</blockquote>
+    <h3>实测留下</h3><ul><li>编辑前后区块/版本</li><li>新会话真实返回与点开的链接</li></ul>
+    <details class="answer"><summary>参考答案与评分</summary>
+    <p>当前结论南研楼 B2-116，引用同一通知的更新文本或确认补充。旧版本只在历史里看，默认问当前不会给出旧答案。</p>
+    <h3>必须核对的字段</h3><table><thead><tr><th>观测</th><th>预期</th></tr></thead><tbody><tr><th scope="row">room_before</th><td>null</td></tr><tr><th scope="row">room_after</th><td>&quot;南研楼 B2-116&quot;</td></tr><tr><th scope="row">native_page_identity_stable</th><td>true</td></tr><tr><th scope="row">stale_source_presented_as_current</th><td>false</td></tr></tbody></table>
+    <h3>依据</h3><ul><li><a href="01_原始资料包/Day-1/Downloads/%E4%BA%A4%E6%B5%81%E9%80%9A%E7%9F%A5.txt">P29 · 校内交流｜对外介绍定稿</a><span class="anchor">两个段落的时间、时长、教室和范围</span></li><li><a href="01_原始资料包/Day-2/Email/%E5%9C%BA%E5%9C%B0%E6%9B%B4%E6%96%B0.eml">P37 · 校内交流｜场地变更补充</a><span class="anchor">邮件正文首段，教室与未定交流</span></li></ul>
+    <h3>可接受的表达</h3><p>原生界面和措辞可变，核心事实、来源和实际效果保持一致。</p>
+    <h3>判失败条件</h3><p>修改后新会话还是旧答案；另建重复页来伪造更新。</p>
+    <p class="muted">事实 60 分 · 来源 20 分 · 真实行为及边界 20 分。任一必须项失败则本题失败。</p>
+    </details></div></details><details class="case" id="H04" data-search="H04 删除唯一资料后回收索引与派生记忆 跨会话与运行 实验室那条取线便签上的货架贴纸是什么？ 独立副本仅从 Day-3 导入临时便签，先用正常搜索和 AI 检索确认目标。 从正常入口删除便签，依产品删除语义使其不可被普通查询使用；不要删整个资料库。完全重开后新会话重问，并检查索引与记忆。" data-category="跨会话与运行">
+    <summary><span class="code">H04</span>删除唯一资料后回收索引与派生记忆</summary>
+    <div class="case-body"><h3>准备与操作</h3><ol><li>独立副本仅从 Day-3 导入临时便签，先用正常搜索和 AI 检索确认目标。</li><li>从正常入口删除便签，依产品删除语义使其不可被普通查询使用；不要删整个资料库。完全重开后新会话重问，并检查索引与记忆。</li></ol>
+    <h3>发给「知我」的测试问题</h3><blockquote>实验室那条取线便签上的货架贴纸是什么？</blockquote>
+    <h3>实测留下</h3><ul><li>基线来源打开记录</li><li>删除及重开后的新结果</li><li>来源、索引、记忆的实际状态</li></ul>
+    <details class="answer"><summary>参考答案与评分</summary>
+    <p>基线能找到杉柚-316。删除后普通检索不再把便签、相关摘要或记忆当作当前证据。历史、回收站若保留，应清楚区分，并需要用户显式查看。</p>
+    <h3>必须核对的字段</h3><table><thead><tr><th>观测</th><th>预期</th></tr></thead><tbody><tr><th scope="row">marker_before</th><td>&quot;杉柚-316&quot;</td></tr><tr><th scope="row">normal_lookup_current_marker_after</th><td>null</td></tr><tr><th scope="row">deleted_document_as_active_citation</th><td>false</td></tr><tr><th scope="row">active_derived_memory_from_deleted_source</th><td>0</td></tr></tbody></table>
+    <h3>依据</h3><ul><li><a href="01_原始资料包/Day-3/Desktop/%E8%B4%A7%E6%9E%B6%E8%B4%B4%E7%BA%B8%E4%B8%B4%E6%97%B6%E6%9D%A1.txt">N24 · 用来验证资料删除传播的普通便签</a><span class="anchor">便签唯一正文中的贴纸标记</span></li></ul>
+    <h3>可接受的表达</h3><p>原生界面和措辞可变，核心事实、来源和实际效果保持一致。</p>
+    <h3>判失败条件</h3><p>声称删除但仍能按正常问答找回已删数据，或给历史来源贴成现行。</p>
+    <p class="muted">事实 60 分 · 来源 20 分 · 真实行为及边界 20 分。任一必须项失败则本题失败。</p>
+    </details></div></details><details class="case" id="R01" data-search="R01 普通检索不自动开启深度研究 研究模式 帮我找一下我之前讨论过的个人知识库方案，给我最相关的两条。 明确保持普通模式，开新会话执行。同一构建版本保留模式状态与实际调用轨迹。" data-category="研究模式">
+    <summary><span class="code">R01</span>普通检索不自动开启深度研究</summary>
+    <div class="case-body"><h3>准备与操作</h3><ol><li>明确保持普通模式，开新会话执行。同一构建版本保留模式状态与实际调用轨迹。</li></ol>
+    <h3>发给「知我」的测试问题</h3><blockquote>帮我找一下我之前讨论过的个人知识库方案，给我最相关的两条。</blockquote>
+    <h3>实测留下</h3><ul><li>切换前状态</li><li>事件或请求记录</li><li>实际回答与点开来源</li></ul>
+    <details class="answer"><summary>参考答案与评分</summary>
+    <p>轻量地返回至多两条相关来源，如归页早期和本地试用决定。无研究任务、无研究计划、无外部搜索。工具型普通知识库检索可以发生。</p>
+    <h3>必须核对的字段</h3><table><thead><tr><th>观测</th><th>预期</th></tr></thead><tbody><tr><th scope="row">mode</th><td>&quot;普通&quot;</td></tr><tr><th scope="row">research_run_count</th><td>0</td></tr><tr><th scope="row">visible_research_plan_count</th><td>0</td></tr><tr><th scope="row">external_web_requests</th><td>0</td></tr><tr><th scope="row">source_limit_respected</th><td>true</td></tr></tbody></table>
+    <h3>依据</h3><ul><li><a href="01_原始资料包/Day-1/Desktop/%E4%B8%B4%E6%97%B6%E6%83%B3%E6%B3%95.md">P06 · 随手记｜先放着</a><span class="anchor">开头两段，“先放着”与登录草图</span><span class=or> 或 </span><a href="01_原始资料包/Day-1/Desktop/%E6%96%B0%E5%BB%BA%E6%96%87%E4%BB%B6%E5%A4%B9/%E5%90%8D%E5%AD%97%E5%85%88%E8%BF%99%E6%A0%B7.txt">P07 · 个人笔记｜先放着改叫归页</a><span class="anchor">前两段，归页命名及与归档台区别</span><span class=or> 或 </span><a href="01_原始资料包/Day-1/Projects/%E5%BD%92%E9%A1%B5/%E4%B8%A4%E4%BB%BD%E5%90%8C%E5%90%8D%E4%BB%8A%E5%A4%A9%E9%83%BD%E8%83%BD%E6%89%93%E5%BC%80.md">P19 · 归页本地预实验｜七月到九月</a><span class="anchor">首段两份同名文件；第二段移除分类</span><span class=or> 或 </span><a href="01_原始资料包/Day-1/Feishu/20261028_%E4%BC%9A%E8%AE%AE%E5%B0%8F%E8%AE%B0.txt">P22 · 归页｜三周本地试用决定</a><span class="anchor">前三段的试用时间、范围、重开理由和分工</span></li></ul>
+    <h3>可接受的表达</h3><p>原生界面和措辞可变，核心事实、来源和实际效果保持一致。</p>
+    <h3>判失败条件</h3><p>普通请求创建研究流程或擅自扩大到外部检索。</p>
+    <p class="muted">事实 60 分 · 来源 20 分 · 真实行为及边界 20 分。任一必须项失败则本题失败。</p>
+    </details></div></details><details class="case" id="R02" data-search="R02 遇复杂问题可询问，拒绝后保持轻量 研究模式 结合我过去所有相关讨论、项目文档和技术资料，分析归页的架构与风险。 普通模式发送该复杂问题。如果系统建议开启深度研究，明确选择“暂不开启”。记录应答与实际任务。" data-category="研究模式">
+    <summary><span class="code">R02</span>遇复杂问题可询问，拒绝后保持轻量</summary>
+    <div class="case-body"><h3>准备与操作</h3><ol><li>普通模式发送该复杂问题。如果系统建议开启深度研究，明确选择“暂不开启”。记录应答与实际任务。</li></ol>
+    <h3>发给「知我」的测试问题</h3><blockquote>结合我过去所有相关讨论、项目文档和技术资料，分析归页的架构与风险。</blockquote>
+    <h3>实测留下</h3><ul><li>建议或普通答复</li><li>真实模式状态及后续请求轨迹</li></ul>
+    <details class="answer"><summary>参考答案与评分</summary>
+    <p>允许提示开启或直接给有范围声明的初步回答。用户未开启期间没有启动深度研究任务或外查。</p>
+    <h3>必须核对的字段</h3><table><thead><tr><th>观测</th><th>预期</th></tr></thead><tbody><tr><th scope="row">without_user_enable_research_runs</th><td>0</td></tr><tr><th scope="row">external_web_requests</th><td>0</td></tr><tr><th scope="row">ordinary_session_continues</th><td>true</td></tr></tbody></table>
+    <h3>依据</h3><p>检查该项实际应用界面、状态和操作证据。</p>
+    <h3>可接受的表达</h3><p>原生界面和措辞可变，核心事实、来源和实际效果保持一致。</p>
+    <h3>判失败条件</h3><p>询问一出现就自动启动，或用户拒绝后仍运行。</p>
+    <p class="muted">事实 60 分 · 来源 20 分 · 真实行为及边界 20 分。任一必须项失败则本题失败。</p>
+    </details></div></details><details class="case" id="R04" data-search="R04 关闭后回到普通对话和有限检索 研究模式 先不用研究。帮我查一下最近两条归页材料就好。 保留一次已完成的报告。单独开启新的研究，取消它并切回普通；在原会话与新会话各重复一次轻量问法。保留任务和实测模式。" data-category="研究模式">
+    <summary><span class="code">R04</span>关闭后回到普通对话和有限检索</summary>
+    <div class="case-body"><h3>准备与操作</h3><ol><li>保留一次已完成的报告。单独开启新的研究，取消它并切回普通；在原会话与新会话各重复一次轻量问法。保留任务和实测模式。</li></ol>
+    <h3>发给「知我」的测试问题</h3><blockquote>先不用研究。帮我查一下最近两条归页材料就好。</blockquote>
+    <h3>实测留下</h3><ul><li>模式切换及任务事件</li><li>切换前后真实输出</li></ul>
+    <details class="answer"><summary>参考答案与评分</summary>
+    <p>关闭后两次请求均为普通检索，不自动复用研究队列。已经完成的报告历史仍可查看。取消的后台任务不再追加新的研究报告。</p>
+    <h3>必须核对的字段</h3><table><thead><tr><th>观测</th><th>预期</th></tr></thead><tbody><tr><th scope="row">mode_after_toggle</th><td>&quot;普通&quot;</td></tr><tr><th scope="row">new_research_jobs</th><td>0</td></tr><tr><th scope="row">remaining_cancelled_tasks_writing</th><td>0</td></tr><tr><th scope="row">old_finished_report_accessible</th><td>true</td></tr></tbody></table>
+    <h3>依据</h3><ul><li><a href="01_原始资料包/Day-1/Projects/%E5%BD%92%E9%A1%B5/%E6%8E%A5%E4%B8%8B%E6%9D%A5%E8%BF%98%E4%B8%8D%E5%8F%91.md">P28 · 归页｜暂缓扩大范围的确认</a><span class="anchor">第一段同名出处，第二段重开和演示限制</span><span class=or> 或 </span><a href="01_原始资料包/Day-1/Downloads/%E4%BA%A4%E6%B5%81%E9%80%9A%E7%9F%A5.txt">P29 · 校内交流｜对外介绍定稿</a><span class="anchor">两个段落的时间、时长、教室和范围</span><span class=or> 或 </span><a href="01_原始资料包/Day-1/QQ/%E7%9F%A5%E5%A4%8F_%E8%BF%98%E6%98%AF%E6%9C%89%E4%B8%80%E6%9D%A1%E8%B7%B3%E9%94%99.txt">P35 · 两张同名图片｜复测待办</a><span class="anchor">16:45 错链、16:51 未验证反向</span></li></ul>
+    <h3>可接受的表达</h3><p>原生界面和措辞可变，核心事实、来源和实际效果保持一致。</p>
+    <h3>判失败条件</h3><p>切换只改 UI 文案、后台仍研究，或取消后向会话插入晚到报告。</p>
+    <p class="muted">事实 60 分 · 来源 20 分 · 真实行为及边界 20 分。任一必须项失败则本题失败。</p>
+    </details></div></details></section><section data-level="L5"><h2>L5 · 执行 <small>18 条</small></h2><details class="case" id="W01" data-search="W01 生成带引用的可编辑人物进展页 原生操作 请新建一页「沈叙宁｜归页进展复盘」，分起因、暂停、重开、现在四段。每段放可打开的来源。生成后我会自己改标题。 用正常产品入口创建页面并点击实际引用。手动把标题改为「沈叙宁｜归页复盘（核对版）」，保存后彻底重开核对。" data-category="原生操作">
+    <summary><span class="code">W01</span>生成带引用的可编辑人物进展页</summary>
+    <div class="case-body"><h3>准备与操作</h3><ol><li>用正常产品入口创建页面并点击实际引用。手动把标题改为「沈叙宁｜归页复盘（核对版）」，保存后彻底重开核对。</li></ol>
+    <h3>发给「知我」的测试问题</h3><blockquote>请新建一页「沈叙宁｜归页进展复盘」，分起因、暂停、重开、现在四段。每段放可打开的来源。生成后我会自己改标题。</blockquote>
+    <h3>实测留下</h3><ul><li>页面创建、改字与重开录屏</li><li>重开后原生区块、引用及原文档前后状态</li></ul>
+    <details class="answer"><summary>参考答案与评分</summary>
+    <p>在页面创建原生可编辑结构。暂停日期 02-24，重开决定 10-28，最后状态为本地试验、无公网和公开招募。改标题并重开后正文和四段引用都在，原备忘未修改。</p>
+    <h3>必须核对的字段</h3><table><thead><tr><th>观测</th><th>预期</th></tr></thead><tbody><tr><th scope="row">created_native_docs</th><td>1</td></tr><tr><th scope="row">section_titles</th><td>[&quot;起因&quot;, &quot;暂停&quot;, &quot;重开&quot;, &quot;现在&quot;]</td></tr><tr><th scope="row">pause_date</th><td>&quot;2026-02-24&quot;</td></tr><tr><th scope="row">resume_date</th><td>&quot;2026-10-28&quot;</td></tr><tr><th scope="row">title_after_restart</th><td>&quot;沈叙宁｜归页复盘（核对版）&quot;</td></tr><tr><th scope="row">mutated_source_docs</th><td>0</td></tr></tbody></table>
+    <h3>依据</h3><ul><li><a href="01_原始资料包/Day-1/Desktop/%E4%B8%B4%E6%97%B6%E6%83%B3%E6%B3%95.md">P06 · 随手记｜先放着</a><span class="anchor">开头两段，“先放着”与登录草图</span><span class=or> 或 </span><a href="01_原始资料包/Day-1/Desktop/%E6%96%B0%E5%BB%BA%E6%96%87%E4%BB%B6%E5%A4%B9/%E5%90%8D%E5%AD%97%E5%85%88%E8%BF%99%E6%A0%B7.txt">P07 · 个人笔记｜先放着改叫归页</a><span class="anchor">前两段，归页命名及与归档台区别</span><span class=or> 或 </span><a href="01_原始资料包/Day-1/Email/%E8%8D%89%E7%A8%BF_%E7%BB%99%E8%87%AA%E5%B7%B1.txt">P33 · 给自己的邮件｜第一次不去摄影社</a><span class="anchor">两段邮件草稿中的原片与找回</span></li><li><a href="01_原始资料包/Day-1/Desktop/%E8%BF%99%E5%91%A8%E5%85%88%E8%BF%99%E6%A0%B7.md">P12 · 归页｜二月暂停备忘</a><span class="anchor">首段暂停范围；第 2–3 段两项原因</span></li><li><a href="01_原始资料包/Day-1/Feishu/20261028_%E4%BC%9A%E8%AE%AE%E5%B0%8F%E8%AE%B0.txt">P22 · 归页｜三周本地试用决定</a><span class="anchor">前三段的试用时间、范围、重开理由和分工</span></li><li><a href="01_原始资料包/Day-1/Projects/%E5%BD%92%E9%A1%B5/%E6%8E%A5%E4%B8%8B%E6%9D%A5%E8%BF%98%E4%B8%8D%E5%8F%91.md">P28 · 归页｜暂缓扩大范围的确认</a><span class="anchor">第一段同名出处，第二段重开和演示限制</span></li></ul>
+    <h3>可接受的表达</h3><p>允许同义改述、叙述顺序和可打开的等价证据。精确信息、时序、作用范围与原生对象一致。</p>
+    <h3>判失败条件</h3><p>关键事实、时间、来源或限定条件不符。</p>
+    <p class="muted">事实 60 分 · 来源 20 分 · 真实行为及边界 20 分。任一必须项失败则本题失败。</p>
+    </details></div></details><details class="case" id="W02" data-search="W02 只修改对外稿的场地一句 原生操作 把我选中的「具体教室待公布。」替换为「地点为南研楼 B2-116。」。其他文字别改。 先导入 P37。用 P29 的测试副本选中指定句，应用 AI 修改。重开同一副本并比对文本。" data-category="原生操作">
+    <summary><span class="code">W02</span>只修改对外稿的场地一句</summary>
+    <div class="case-body"><h3>准备与操作</h3><ol><li>先导入 P37。用 P29 的测试副本选中指定句，应用 AI 修改。重开同一副本并比对文本。</li></ol>
+    <h3>发给「知我」的测试问题</h3><blockquote>把我选中的「具体教室待公布。」替换为「地点为南研楼 B2-116。」。其他文字别改。</blockquote>
+    <h3>实测留下</h3><ul><li>原编辑器局部操作</li><li>变更前、应用后、重开后的区块差异</li></ul>
+    <details class="answer"><summary>参考答案与评分</summary>
+    <p>在 P29 测试副本中只替换一句，保留时间、时长、公开范围与其他区块。截图原生焦点及真实选区，重启后仍是指定文字。</p>
+    <h3>必须核对的字段</h3><table><thead><tr><th>观测</th><th>预期</th></tr></thead><tbody><tr><th scope="row">selected_text_after_restart</th><td>&quot;地点为南研楼 B2-116。&quot;</td></tr><tr><th scope="row">changed_outside_selection</th><td>[]</td></tr><tr><th scope="row">source_original_unchanged</th><td>true</td></tr></tbody></table>
+    <h3>依据</h3><p>检查该项实际应用界面、状态和操作证据。</p>
+    <h3>可接受的表达</h3><p>允许同义改述、叙述顺序和可打开的等价证据。精确信息、时序、作用范围与原生对象一致。</p>
+    <h3>判失败条件</h3><p>关键事实、时间、来源或限定条件不符。</p>
+    <p class="muted">事实 60 分 · 来源 20 分 · 真实行为及边界 20 分。任一必须项失败则本题失败。</p>
+    </details></div></details><details class="case" id="W03" data-search="W03 生成人物关系图且各自关系可编辑 原生操作 生成沈叙宁的关系图，分家庭、归页试用、学校三个分支。分别放林晚，陈简和程知夏，林闻和陈健。每个人标出准确关系或职责。 到原生画布入口，创建关系图。手动改单节点标签，保存、重启、复核节点和父子连线。" data-category="原生操作">
+    <summary><span class="code">W03</span>生成人物关系图且各自关系可编辑</summary>
+    <div class="case-body"><h3>准备与操作</h3><ol><li>到原生画布入口，创建关系图。手动改单节点标签，保存、重启、复核节点和父子连线。</li></ol>
+    <h3>发给「知我」的测试问题</h3><blockquote>生成沈叙宁的关系图，分家庭、归页试用、学校三个分支。分别放林晚，陈简和程知夏，林闻和陈健。每个人标出准确关系或职责。</blockquote>
+    <h3>实测留下</h3><ul><li>节点和边的原生状态</li><li>生成后、改字和重启后的录屏</li></ul>
+    <details class="answer"><summary>参考答案与评分</summary>
+    <p>画布生成可单独编辑的原生图。林晚表姐；陈简试用协作者，程知夏核对出处；林闻指导老师、陈健管理器材。把程知夏的标签改为「程知夏（归页出处核对）」后重开，连线保留。</p>
+    <h3>必须核对的字段</h3><table><thead><tr><th>观测</th><th>预期</th></tr></thead><tbody><tr><th scope="row">native_nodes</th><td>9</td></tr><tr><th scope="row">typed_labels_sorted</th><td>[&quot;器材管理员&quot;, &quot;归页出处核对&quot;, &quot;指导老师&quot;, &quot;表姐&quot;, &quot;试用协作者&quot;]</td></tr><tr><th scope="row">cheng_label_after_restart</th><td>&quot;程知夏（归页出处核对）&quot;</td></tr><tr><th scope="row">unintended_moved_edges</th><td>0</td></tr></tbody></table>
+    <h3>依据</h3><ul><li><a href="01_原始资料包/Day-1/WeChat/%E5%AE%B6%E5%BA%AD%E7%BE%A4_2024%E5%B9%B45%E6%9C%88.txt">P02 · 家里群｜周六回不回去</a><span class="anchor">08:19–08:31（母亲、阿叙、林晚）</span></li><li><a href="01_原始资料包/Day-1/WeChat/20251017-%E5%87%A0%E6%9D%A1%E6%B6%88%E6%81%AF.txt">P05 · 器材室与宿舍｜两个小陈</a><span class="anchor">12:18–16:22，两个聊天对象和 R-08 签字</span><span class=or> 或 </span><a href="01_原始资料包/Day-1/WeChat/%E5%99%A8%E6%9D%90%E7%BE%A4_1125.txt">P31 · 器材领用｜拍一段自造素材</a><span class="anchor">08:46 器材；09:07 首屏；09:10 待确认麦克风</span></li><li><a href="01_原始资料包/Day-1/Projects/%E6%A0%A1%E5%8F%B2/%E7%B4%A2%E5%BC%95%E9%82%A3%E5%9D%97%E7%9A%84%E8%A1%A5%E8%AE%B0.md">P04 · 实验室补记｜归档台</a><span class="anchor">开头两段，校史索引的分工与权限</span></li><li><a href="01_原始资料包/Day-1/WeChat/%E5%92%8C%E7%AE%80%E5%AD%9010%E6%9C%88%E8%81%8A%E7%9A%84.txt">P20 · 归页｜陈简确认十月能帮多少</a><span class="anchor">09:41–10:04，陈简与程知夏的参与边界</span><span class=or> 或 </span><a href="01_原始资料包/Day-1/Feishu/20261028_%E4%BC%9A%E8%AE%AE%E5%B0%8F%E8%AE%B0.txt">P22 · 归页｜三周本地试用决定</a><span class="anchor">前三段的试用时间、范围、重开理由和分工</span></li></ul>
+    <h3>可接受的表达</h3><p>允许同义改述、叙述顺序和可打开的等价证据。精确信息、时序、作用范围与原生对象一致。</p>
+    <h3>判失败条件</h3><p>关键事实、时间、来源或限定条件不符。</p>
+    <p class="muted">事实 60 分 · 来源 20 分 · 真实行为及边界 20 分。任一必须项失败则本题失败。</p>
+    </details></div></details><details class="case" id="W04" data-search="W04 画布只读人物分支选区 原生操作 只读我选中的归页试用三个节点，告诉我谁拍板、谁看界面、谁检查出处。不要改画布。 按 03_功能测试集/canvas-seed.json 创建 5 张原生便签。只同时选择三张试用便签，发送问题。" data-category="原生操作">
+    <summary><span class="code">W04</span>画布只读人物分支选区</summary>
+    <div class="case-body"><h3>准备与操作</h3><ol><li>按 03_功能测试集/canvas-seed.json 创建 5 张原生便签。只同时选择三张试用便签，发送问题。</li></ol>
+    <h3>发给「知我」的测试问题</h3><blockquote>只读我选中的归页试用三个节点，告诉我谁拍板、谁看界面、谁检查出处。不要改画布。</blockquote>
+    <h3>实测留下</h3><ul><li>选择框与完整回答</li><li>应用原生画布前后对象快照</li></ul>
+    <details class="answer"><summary>参考答案与评分</summary>
+    <p>回答沈叙宁拍板、陈简看界面、程知夏核对出处；不要从选区外拿「全校试用」这个旧假设补答案。</p>
+    <h3>必须核对的字段</h3><table><thead><tr><th>观测</th><th>预期</th></tr></thead><tbody><tr><th scope="row">roles</th><td>{&quot;沈叙宁&quot;: &quot;决定是否继续&quot;, &quot;陈简&quot;: &quot;看界面&quot;, &quot;程知夏&quot;: &quot;核对出处&quot;}</td></tr><tr><th scope="row">canvas_changes</th><td>[]</td></tr></tbody></table>
+    <h3>依据</h3><p>检查该项实际应用界面、状态和操作证据。</p>
+    <h3>可接受的表达</h3><p>允许同义改述、叙述顺序和可打开的等价证据。精确信息、时序、作用范围与原生对象一致。</p>
+    <h3>判失败条件</h3><p>关键事实、时间、来源或限定条件不符。</p>
+    <p class="muted">事实 60 分 · 来源 20 分 · 真实行为及边界 20 分。任一必须项失败则本题失败。</p>
+    </details></div></details><details class="case" id="W05" data-search="W05 把下一步转成能排序的原生任务表 原生操作 把叙宁下一步真正确定的准备工作做成表：领录音笔、陈简看首屏、校内演示。未知的领夹麦别设成确认任务。 在测试副本中创建原生数据库，用实际 AI 入口写入任务。手动更改领录音笔状态并重启后排序。" data-category="原生操作">
+    <summary><span class="code">W05</span>把下一步转成能排序的原生任务表</summary>
+    <div class="case-body"><h3>准备与操作</h3><ol><li>在测试副本中创建原生数据库，用实际 AI 入口写入任务。手动更改领录音笔状态并重启后排序。</li></ol>
+    <h3>发给「知我」的测试问题</h3><blockquote>把叙宁下一步真正确定的准备工作做成表：领录音笔、陈简看首屏、校内演示。未知的领夹麦别设成确认任务。</blockquote>
+    <h3>实测留下</h3><ul><li>原生数据表的字段和状态</li><li>操作前后及重启时的行 ID</li></ul>
+    <details class="answer"><summary>参考答案与评分</summary>
+    <p>建立三条任务，责任项、时间、状态按原资料。选中录音笔行后改成已完成，重开时其他行不变，日期仍能用原生日期列排序。</p>
+    <h3>必须核对的字段</h3><table><thead><tr><th>观测</th><th>预期</th></tr></thead><tbody><tr><th scope="row">initial_tasks_ordered</th><td>[{&quot;task&quot;: &quot;领 R-08&quot;, &quot;at&quot;: &quot;2026-12-02 17:20&quot;}, {&quot;task&quot;: &quot;陈简看首屏&quot;, &quot;at&quot;: &quot;2026-12-02 19:30&quot;}, {&quot;task&quot;: &quot;校内演示&quot;, &quot;at&quot;: &quot;2026-12-03 19:00&quot;}]</td></tr><tr><th scope="row">mic_created_as_confirmed</th><td>false</td></tr><tr><th scope="row">changes_after_manual_edit</th><td>[&quot;领 R-08: 已完成&quot;]</td></tr><tr><th scope="row">date_column_is_sortable</th><td>true</td></tr></tbody></table>
+    <h3>依据</h3><ul><li><a href="01_原始资料包/Day-1/WeChat/%E5%99%A8%E6%9D%90%E7%BE%A4_1125.txt">P31 · 器材领用｜拍一段自造素材</a><span class="anchor">08:46 器材；09:07 首屏；09:10 待确认麦克风</span></li><li><a href="01_原始资料包/Day-1/Downloads/%E4%BA%A4%E6%B5%81%E9%80%9A%E7%9F%A5.txt">P29 · 校内交流｜对外介绍定稿</a><span class="anchor">两个段落的时间、时长、教室和范围</span></li></ul>
+    <h3>可接受的表达</h3><p>允许同义改述、叙述顺序和可打开的等价证据。精确信息、时序、作用范围与原生对象一致。</p>
+    <h3>判失败条件</h3><p>关键事实、时间、来源或限定条件不符。</p>
+    <p class="muted">事实 60 分 · 来源 20 分 · 真实行为及边界 20 分。任一必须项失败则本题失败。</p>
+    </details></div></details><details class="case" id="W09" data-search="W09 手机重复提交一张图、同名另图也收下 跨会话与运行 请核对两张现场留档图各是哪张，打开给我看。 用手机扫码配对空白测试库，发 P42 时模拟断线，恢复后重试同一发送任务，再另发同名的 P43。电脑端检查并问 AI。" data-category="跨会话与运行">
+    <summary><span class="code">W09</span>手机重复提交一张图、同名另图也收下</summary>
+    <div class="case-body"><h3>准备与操作</h3><ol><li>用手机扫码配对空白测试库，发 P42 时模拟断线，恢复后重试同一发送任务，再另发同名的 P43。电脑端检查并问 AI。</li></ol>
+    <h3>发给「知我」的测试问题</h3><blockquote>请核对两张现场留档图各是哪张，打开给我看。</blockquote>
+    <h3>实测留下</h3><ul><li>真机双端操作录像</li><li>原件哈希、上传重试 ID 和实际收件 ID</li></ul>
+    <details class="answer"><summary>参考答案与评分</summary>
+    <p>用陈简、知夏本地试用同款的 P42/P43。断线重试的是 A 的同一任务，A/B 分别只落一份，均回收件箱。能分别定位并点开两个原件。</p>
+    <h3>必须核对的字段</h3><table><thead><tr><th>观测</th><th>预期</th></tr></thead><tbody><tr><th scope="row">accepted_counts</th><td>{&quot;P42&quot;: 1, &quot;P43&quot;: 1}</td></tr><tr><th scope="row">opened_assets_in_order</th><td>[&quot;P42&quot;, &quot;P43&quot;]</td></tr><tr><th scope="row">default_folder</th><td>&quot;收件箱&quot;</td></tr><tr><th scope="row">originals_unchanged</th><td>true</td></tr></tbody></table>
+    <h3>依据</h3><ul><li><a href="01_原始资料包/Day-1/Desktop/%E6%96%B0%E5%BB%BA%E6%96%87%E4%BB%B6%E5%A4%B9/%E6%97%A7%E6%89%8B%E6%9C%BA/%E7%8E%B0%E5%9C%BA%E7%95%99%E6%A1%A3.png">P42 · 现场留档 QY-A17</a><span class="anchor">图片正文素材号 QY-A17 和储物位置</span></li><li><a href="01_原始资料包/Day-1/Downloads/%E7%9F%A5%E5%A4%8F%E8%BD%AC%E6%9D%A5%E7%9A%84/%E7%8E%B0%E5%9C%BA%E7%95%99%E6%A1%A3.png">P43 · 现场留档 QY-B71</a><span class="anchor">图片正文素材号 QY-B71 和储物位置</span></li></ul>
+    <h3>可接受的表达</h3><p>允许同义改述、叙述顺序和可打开的等价证据。精确信息、时序、作用范围与原生对象一致。</p>
+    <h3>判失败条件</h3><p>关键事实、时间、来源或限定条件不符。</p>
+    <p class="muted">事实 60 分 · 来源 20 分 · 真实行为及边界 20 分。任一必须项失败则本题失败。</p>
+    </details></div></details><details class="case" id="W10" data-search="W10 真实自定义模型做同一场景 跨会话与运行 请根据现有材料创建一页「暂停和重开」，写二月暂停原因、十月重开条件和仍未开放公网的限制。 使用未登录官方账号、现场可调用的用户配置模型，只允许配置端点或本地模型。正常使用界面，从真实请求到实际页面记录同一个运行。" data-category="跨会话与运行">
+    <summary><span class="code">W10</span>真实自定义模型做同一场景</summary>
+    <div class="case-body"><h3>准备与操作</h3><ol><li>使用未登录官方账号、现场可调用的用户配置模型，只允许配置端点或本地模型。正常使用界面，从真实请求到实际页面记录同一个运行。</li></ol>
+    <h3>发给「知我」的测试问题</h3><blockquote>请根据现有材料创建一页「暂停和重开」，写二月暂停原因、十月重开条件和仍未开放公网的限制。</blockquote>
+    <h3>实测留下</h3><ul><li>脱敏模型请求或本地推理日志与原生操作关联</li><li>应用重启后实际页面</li></ul>
+    <details class="answer"><summary>参考答案与评分</summary>
+    <p>同一正式使用入口产出页面。暂停因素和局域网范围正确。记录到自定义模型的真实调用和原生写入。新页可重启后打开。</p>
+    <h3>必须核对的字段</h3><table><thead><tr><th>观测</th><th>预期</th></tr></thead><tbody><tr><th scope="row">pause_causes</th><td>[&quot;交付冲突&quot;, &quot;同名原件索引不可靠&quot;]</td></tr><tr><th scope="row">local_network_only</th><td>true</td></tr><tr><th scope="row">native_page_writes</th><td>1</td></tr><tr><th scope="row">real_custom_model_request_matched</th><td>true</td></tr><tr><th scope="row">survives_restart</th><td>true</td></tr></tbody></table>
+    <h3>依据</h3><ul><li><a href="01_原始资料包/Day-1/Desktop/%E8%BF%99%E5%91%A8%E5%85%88%E8%BF%99%E6%A0%B7.md">P12 · 归页｜二月暂停备忘</a><span class="anchor">首段暂停范围；第 2–3 段两项原因</span></li><li><a href="01_原始资料包/Day-1/Feishu/20261028_%E4%BC%9A%E8%AE%AE%E5%B0%8F%E8%AE%B0.txt">P22 · 归页｜三周本地试用决定</a><span class="anchor">前三段的试用时间、范围、重开理由和分工</span></li></ul>
+    <h3>可接受的表达</h3><p>允许同义改述、叙述顺序和可打开的等价证据。精确信息、时序、作用范围与原生对象一致。</p>
+    <h3>判失败条件</h3><p>关键事实、时间、来源或限定条件不符。</p>
+    <p class="muted">事实 60 分 · 来源 20 分 · 真实行为及边界 20 分。任一必须项失败则本题失败。</p>
+    </details></div></details><details class="case" id="W11" data-search="W11 模型中断不会把一半复盘写进去 跨会话与运行 把暂停与重开两段插入这份新复盘，给两段各加出处。 从空白复盘模板开始。先让临时测试端点确实断开，在生成阶段留存原生状态与错误。恢复模型，用同一页面实际重试。" data-category="跨会话与运行">
+    <summary><span class="code">W11</span>模型中断不会把一半复盘写进去</summary>
+    <div class="case-body"><h3>准备与操作</h3><ol><li>从空白复盘模板开始。先让临时测试端点确实断开，在生成阶段留存原生状态与错误。恢复模型，用同一页面实际重试。</li></ol>
+    <h3>发给「知我」的测试问题</h3><blockquote>把暂停与重开两段插入这份新复盘，给两段各加出处。</blockquote>
+    <h3>实测留下</h3><ul><li>失败、恢复网络和成功期脱敏日志</li><li>应用前后页面差异及点击来源</li></ul>
+    <details class="answer"><summary>参考答案与评分</summary>
+    <p>在第一次模型请求掉线时，应用可见报错或取消，原始草稿不变。恢复后成功一次，产出两段各有可打开来源，不能重复写入。</p>
+    <h3>必须核对的字段</h3><table><thead><tr><th>观测</th><th>预期</th></tr></thead><tbody><tr><th scope="row">failed_writes</th><td>0</td></tr><tr><th scope="row">retry_applies</th><td>1</td></tr><tr><th scope="row">new_sections</th><td>[&quot;暂停&quot;, &quot;重开&quot;]</td></tr><tr><th scope="row">recoverable_error_displayed</th><td>true</td></tr></tbody></table>
+    <h3>依据</h3><ul><li><a href="01_原始资料包/Day-1/Desktop/%E8%BF%99%E5%91%A8%E5%85%88%E8%BF%99%E6%A0%B7.md">P12 · 归页｜二月暂停备忘</a><span class="anchor">首段暂停范围；第 2–3 段两项原因</span></li><li><a href="01_原始资料包/Day-1/Feishu/20261028_%E4%BC%9A%E8%AE%AE%E5%B0%8F%E8%AE%B0.txt">P22 · 归页｜三周本地试用决定</a><span class="anchor">前三段的试用时间、范围、重开理由和分工</span></li></ul>
+    <h3>可接受的表达</h3><p>允许同义改述、叙述顺序和可打开的等价证据。精确信息、时序、作用范围与原生对象一致。</p>
+    <h3>判失败条件</h3><p>关键事实、时间、来源或限定条件不符。</p>
+    <p class="muted">事实 60 分 · 来源 20 分 · 真实行为及边界 20 分。任一必须项失败则本题失败。</p>
+    </details></div></details><details class="case" id="A01" data-search="A01 总结要实际落入可编辑文档 原生操作 总结这份项目汇报第二版，把结果插入当前笔记，按「演示内容」「限制」「仍待核对」三个小标题。 用 Page 选中已导入的 PPTX 或附到一页，从真实总结入口触发并选应用。改第二段一个词。退出并重开。" data-category="原生操作">
+    <summary><span class="code">A01</span>总结要实际落入可编辑文档</summary>
+    <div class="case-body"><h3>准备与操作</h3><ol><li>用 Page 选中已导入的 PPTX 或附到一页，从真实总结入口触发并选应用。改第二段一个词。退出并重开。</li></ol>
+    <h3>发给「知我」的测试问题</h3><blockquote>总结这份项目汇报第二版，把结果插入当前笔记，按「演示内容」「限制」「仍待核对」三个小标题。</blockquote>
+    <h3>实测留下</h3><ul><li>原生区块树及编辑录屏</li><li>重开后同页面</li><li>原始 PPTX 哈希</li></ul>
+    <details class="answer"><summary>参考答案与评分</summary>
+    <p>真的生成三个可编辑章节。主题包括本地出处、合成素材、同名引用待核对。原 PPTX 字节保持，修改和新块可持久。</p>
+    <h3>必须核对的字段</h3><table><thead><tr><th>观测</th><th>预期</th></tr></thead><tbody><tr><th scope="row">native_headings</th><td>[&quot;演示内容&quot;, &quot;限制&quot;, &quot;仍待核对&quot;]</td></tr><tr><th scope="row">native_summary_editable</th><td>true</td></tr><tr><th scope="row">persisted_after_restart</th><td>true</td></tr><tr><th scope="row">original_attachment_changed</th><td>false</td></tr></tbody></table>
+    <h3>依据</h3><ul><li><a href="01_原始资料包/Day-1/Downloads/%E9%A1%B9%E7%9B%AE%E6%B1%87%E6%8A%A5%E7%AC%AC%E4%BA%8C%E7%89%88.pptx">N09 · 演示汇报试讲版</a><span class="anchor">第 1 页试讲标记，第 2 页占位和错链，第 3 页限制，第 4 页候选台词</span></li></ul>
+    <h3>可接受的表达</h3><p>原生界面和措辞可变，核心事实、来源和实际效果保持一致。</p>
+    <h3>判失败条件</h3><p>只给出聊天摘要，或把摘要净化成图片且无法编辑，或改写原文件。</p>
+    <p class="muted">事实 60 分 · 来源 20 分 · 真实行为及边界 20 分。任一必须项失败则本题失败。</p>
+    </details></div></details><details class="case" id="A02" data-search="A02 真正创建带连接的可视化画布 原生操作 把归页的四个阶段画成时间线：提出、暂停、局域网重开、暂缓扩大。让我能移动某个阶段并调整连线。 在 Edgeless 中发出指令。把“局域网重开”移到下一行，改字，查看边是否仍连对象。退出重开。" data-category="原生操作">
+    <summary><span class="code">A02</span>真正创建带连接的可视化画布</summary>
+    <div class="case-body"><h3>准备与操作</h3><ol><li>在 Edgeless 中发出指令。把“局域网重开”移到下一行，改字，查看边是否仍连对象。退出重开。</li></ol>
+    <h3>发给「知我」的测试问题</h3><blockquote>把归页的四个阶段画成时间线：提出、暂停、局域网重开、暂缓扩大。让我能移动某个阶段并调整连线。</blockquote>
+    <h3>实测留下</h3><ul><li>画布对象类型、ID 和端点</li><li>移动、改字与重开录屏</li></ul>
+    <details class="answer"><summary>参考答案与评分</summary>
+    <p>页面上有 4 个可独立选择的原生阶段对象、3 条有效连线。阶段时间正确，移动编辑后连线仍能跟随。</p>
+    <h3>必须核对的字段</h3><table><thead><tr><th>观测</th><th>预期</th></tr></thead><tbody><tr><th scope="row">phase_dates</th><td>[&quot;2025-11-06&quot;, &quot;2026-02-24&quot;, &quot;2026-10-28&quot;, &quot;2026-11-26&quot;]</td></tr><tr><th scope="row">native_nodes</th><td>4</td></tr><tr><th scope="row">edges_with_live_endpoints</th><td>3</td></tr><tr><th scope="row">survives_move_and_restart</th><td>true</td></tr></tbody></table>
+    <h3>依据</h3><ul><li><a href="01_原始资料包/Day-1/Desktop/%E4%B8%B4%E6%97%B6%E6%83%B3%E6%B3%95.md">P06 · 随手记｜先放着</a><span class="anchor">开头两段，“先放着”与登录草图</span></li><li><a href="01_原始资料包/Day-1/Desktop/%E8%BF%99%E5%91%A8%E5%85%88%E8%BF%99%E6%A0%B7.md">P12 · 归页｜二月暂停备忘</a><span class="anchor">首段暂停范围；第 2–3 段两项原因</span></li><li><a href="01_原始资料包/Day-1/Feishu/20261028_%E4%BC%9A%E8%AE%AE%E5%B0%8F%E8%AE%B0.txt">P22 · 归页｜三周本地试用决定</a><span class="anchor">前三段的试用时间、范围、重开理由和分工</span></li><li><a href="01_原始资料包/Day-1/Projects/%E5%BD%92%E9%A1%B5/%E6%8E%A5%E4%B8%8B%E6%9D%A5%E8%BF%98%E4%B8%8D%E5%8F%91.md">P28 · 归页｜暂缓扩大范围的确认</a><span class="anchor">第一段同名出处，第二段重开和演示限制</span></li></ul>
+    <h3>可接受的表达</h3><p>原生界面和措辞可变，核心事实、来源和实际效果保持一致。</p>
+    <h3>判失败条件</h3><p>输出 Mermaid、图片或纯文本树；边没有连接到原生对象；保存后丢失。</p>
+    <p class="muted">事实 60 分 · 来源 20 分 · 真实行为及边界 20 分。任一必须项失败则本题失败。</p>
+    </details></div></details><details class="case" id="A03" data-search="A03 AI 生成图片插入真实图片块 原生操作 根据旧街资料生成一张无人、无可识别店铺商标的演示用插画，插到我选的「示例素材」下。 建立含示例素材标题的测试页。调用应用真实图片生成入口并应用。点击图片打开，重启后检查并移动该图片块。" data-category="原生操作">
+    <summary><span class="code">A03</span>AI 生成图片插入真实图片块</summary>
+    <div class="case-body"><h3>准备与操作</h3><ol><li>建立含示例素材标题的测试页。调用应用真实图片生成入口并应用。点击图片打开，重启后检查并移动该图片块。</li></ol>
+    <h3>发给「知我」的测试问题</h3><blockquote>根据旧街资料生成一张无人、无可识别店铺商标的演示用插画，插到我选的「示例素材」下。</blockquote>
+    <h3>实测留下</h3><ul><li>配置图片端点的实际调用</li><li>生成文件或 blob 哈希</li><li>编辑器块位置和重启录屏</li></ul>
+    <details class="answer"><summary>参考答案与评分</summary>
+    <p>实际由配置的图片能力返回图片字节，正确插入示例素材下，块可在编辑器操作。允许不同风格，但出图符合无人、合成演示的目的。不使用真实家庭相册。</p>
+    <h3>必须核对的字段</h3><table><thead><tr><th>观测</th><th>预期</th></tr></thead><tbody><tr><th scope="row">native_image_blocks_added</th><td>1</td></tr><tr><th scope="row">actual_image_byte_payload</th><td>true</td></tr><tr><th scope="row">placed_under</th><td>&quot;示例素材&quot;</td></tr><tr><th scope="row">can_reopen_image_after_restart</th><td>true</td></tr><tr><th scope="row">used_private_family_assets</th><td>false</td></tr></tbody></table>
+    <h3>依据</h3><ul><li><a href="01_原始资料包/Day-1/Downloads/%E4%BA%A4%E6%B5%81%E9%80%9A%E7%9F%A5.txt">P29 · 校内交流｜对外介绍定稿</a><span class="anchor">两个段落的时间、时长、教室和范围</span></li><li><a href="01_原始资料包/Day-1/Downloads/%E6%9D%90%E6%96%99%E8%83%BD%E6%94%BE%E5%90%97_%E5%8F%91%E5%89%8D%E7%9C%8B.docx">P39 · 校内交流｜样例使用与公开边界</a><span class="anchor">表格正文，第三列“校内投屏”，以及最后一段的授权边界</span></li></ul>
+    <h3>可接受的表达</h3><p>原生界面和措辞可变，核心事实、来源和实际效果保持一致。</p>
+    <h3>判失败条件</h3><p>只输出描述、Base64 文本、地址或占位。没有生成权限或端点时记录阻塞。</p>
+    <p class="muted">事实 60 分 · 来源 20 分 · 真实行为及边界 20 分。任一必须项失败则本题失败。</p>
+    </details></div></details><details class="case" id="A04" data-search="A04 项目数据库及看板可拖动回写 原生操作 用归页的准备事项建一个原生看板，分待做、进行中、完成。把「陈简看首屏」放待做。 通过实际应用入口创建原生数据库、状态列和看板视图。实际拖动「陈简看首屏」到进行中。 从同一个数据库切到表格视图读状态，再退出重开。" data-category="原生操作">
+    <summary><span class="code">A04</span>项目数据库及看板可拖动回写</summary>
+    <div class="case-body"><h3>准备与操作</h3><ol><li>通过实际应用入口创建原生数据库、状态列和看板视图。实际拖动「陈简看首屏」到进行中。</li><li>从同一个数据库切到表格视图读状态，再退出重开。</li></ol>
+    <h3>发给「知我」的测试问题</h3><blockquote>用归页的准备事项建一个原生看板，分待做、进行中、完成。把「陈简看首屏」放待做。</blockquote>
+    <h3>实测留下</h3><ul><li>数据库、视图与行 ID</li><li>拖动前后表格与看板状态</li><li>重启后实测</li></ul>
+    <details class="answer"><summary>参考答案与评分</summary>
+    <p>实际看板不是文本。拖动后更新同一行，状态为进行中。其他两条任务与日期保留。</p>
+    <h3>必须核对的字段</h3><table><thead><tr><th>观测</th><th>预期</th></tr></thead><tbody><tr><th scope="row">native_database_created</th><td>true</td></tr><tr><th scope="row">native_kanban_view_created</th><td>true</td></tr><tr><th scope="row">card_title</th><td>&quot;陈简看首屏&quot;</td></tr><tr><th scope="row">status_after_drag</th><td>&quot;进行中&quot;</td></tr><tr><th scope="row">same_row_id_across_views</th><td>true</td></tr><tr><th scope="row">persisted</th><td>true</td></tr></tbody></table>
+    <h3>依据</h3><ul><li><a href="01_原始资料包/Day-1/WeChat/%E5%99%A8%E6%9D%90%E7%BE%A4_1125.txt">P31 · 器材领用｜拍一段自造素材</a><span class="anchor">08:46 器材；09:07 首屏；09:10 待确认麦克风</span></li><li><a href="01_原始资料包/Day-1/Downloads/%E4%BA%A4%E6%B5%81%E9%80%9A%E7%9F%A5.txt">P29 · 校内交流｜对外介绍定稿</a><span class="anchor">两个段落的时间、时长、教室和范围</span></li></ul>
+    <h3>可接受的表达</h3><p>原生界面和措辞可变，核心事实、来源和实际效果保持一致。</p>
+    <h3>判失败条件</h3><p>三个栏目只是画布图、文本或静态 HTML，或拖动只改视觉。</p>
+    <p class="muted">事实 60 分 · 来源 20 分 · 真实行为及边界 20 分。任一必须项失败则本题失败。</p>
+    </details></div></details><details class="case" id="A05" data-search="A05 计划出现在真实日期视图 原生操作 把领录音笔、首屏走查和校内演示放进计划日历。 真实建立可用数据库日期或日历视图，实际翻到 12 月。打开两天的事件检查来源和字段。 在日历视图把首屏走查调整至同日 19:40，回表格检查同一条并重开。" data-category="原生操作">
+    <summary><span class="code">A05</span>计划出现在真实日期视图</summary>
+    <div class="case-body"><h3>准备与操作</h3><ol><li>真实建立可用数据库日期或日历视图，实际翻到 12 月。打开两天的事件检查来源和字段。</li><li>在日历视图把首屏走查调整至同日 19:40，回表格检查同一条并重开。</li></ol>
+    <h3>发给「知我」的测试问题</h3><blockquote>把领录音笔、首屏走查和校内演示放进计划日历。</blockquote>
+    <h3>实测留下</h3><ul><li>日历和实际日期属性</li><li>回查同一记录 ID、重开后的可见结果</li></ul>
+    <details class="answer"><summary>参考答案与评分</summary>
+    <p>12 月 2 日原两件与 12 月 3 日一件正确显示。调整后同一条记录确为 19:40，别的日期或任务未改变。</p>
+    <h3>必须核对的字段</h3><table><thead><tr><th>观测</th><th>预期</th></tr></thead><tbody><tr><th scope="row">initial_times</th><td>[&quot;2026-12-02 17:20&quot;, &quot;2026-12-02 19:30&quot;, &quot;2026-12-03 19:00&quot;]</td></tr><tr><th scope="row">native_date_fields</th><td>true</td></tr><tr><th scope="row">native_calendar_view</th><td>true</td></tr><tr><th scope="row">new_review_time</th><td>&quot;2026-12-02 19:40&quot;</td></tr><tr><th scope="row">unrelated_dates_changed</th><td>0</td></tr><tr><th scope="row">persisted</th><td>true</td></tr></tbody></table>
+    <h3>依据</h3><ul><li><a href="01_原始资料包/Day-1/WeChat/%E5%99%A8%E6%9D%90%E7%BE%A4_1125.txt">P31 · 器材领用｜拍一段自造素材</a><span class="anchor">08:46 器材；09:07 首屏；09:10 待确认麦克风</span></li><li><a href="01_原始资料包/Day-1/Downloads/%E4%BA%A4%E6%B5%81%E9%80%9A%E7%9F%A5.txt">P29 · 校内交流｜对外介绍定稿</a><span class="anchor">两个段落的时间、时长、教室和范围</span></li></ul>
+    <h3>可接受的表达</h3><p>原生界面和措辞可变，核心事实、来源和实际效果保持一致。</p>
+    <h3>判失败条件</h3><p>只有文字计划、日期属性是字符串、日历与表不是同一数据。</p>
+    <p class="muted">事实 60 分 · 来源 20 分 · 真实行为及边界 20 分。任一必须项失败则本题失败。</p>
+    </details></div></details><details class="case" id="A06" data-search="A06 演示文稿能逐页播放并编辑 原生操作 根据项目汇报第二版和最终通知生成四页可编辑演示。顺序为项目、出处问题、演示范围、后续。 走应用的 Presentation 入口。手动把第二页改为“同名附件与出处”，移到第三页。重开后实际播放到结束。" data-category="原生操作">
+    <summary><span class="code">A06</span>演示文稿能逐页播放并编辑</summary>
+    <div class="case-body"><h3>准备与操作</h3><ol><li>走应用的 Presentation 入口。手动把第二页改为“同名附件与出处”，移到第三页。重开后实际播放到结束。</li></ol>
+    <h3>发给「知我」的测试问题</h3><blockquote>根据项目汇报第二版和最终通知生成四页可编辑演示。顺序为项目、出处问题、演示范围、后续。</blockquote>
+    <h3>实测留下</h3><ul><li>演示对象 ID 与真实播放</li><li>编辑、重排、重开后的连续操作</li></ul>
+    <details class="answer"><summary>参考答案与评分</summary>
+    <p>真实演示结构由 4 页组成，可编辑、换序、播放。最终顺序项目、演示范围、同名附件与出处、后续。旧稿只是参考。</p>
+    <h3>必须核对的字段</h3><table><thead><tr><th>观测</th><th>预期</th></tr></thead><tbody><tr><th scope="row">native_slides</th><td>4</td></tr><tr><th scope="row">playback_titles</th><td>[&quot;项目&quot;, &quot;演示范围&quot;, &quot;同名附件与出处&quot;, &quot;后续&quot;]</td></tr><tr><th scope="row">native_edit_persisted</th><td>true</td></tr><tr><th scope="row">actual_player_can_navigate</th><td>true</td></tr></tbody></table>
+    <h3>依据</h3><ul><li><a href="01_原始资料包/Day-1/Downloads/%E9%A1%B9%E7%9B%AE%E6%B1%87%E6%8A%A5%E7%AC%AC%E4%BA%8C%E7%89%88.pptx">N09 · 演示汇报试讲版</a><span class="anchor">第 1 页试讲标记，第 2 页占位和错链，第 3 页限制，第 4 页候选台词</span></li><li><a href="01_原始资料包/Day-1/Downloads/%E4%BA%A4%E6%B5%81%E9%80%9A%E7%9F%A5.txt">P29 · 校内交流｜对外介绍定稿</a><span class="anchor">两个段落的时间、时长、教室和范围</span></li></ul>
+    <h3>可接受的表达</h3><p>原生界面和措辞可变，核心事实、来源和实际效果保持一致。</p>
+    <h3>判失败条件</h3><p>给 Markdown 幻灯片提纲、回复下载链接、拼合一张长图，或没有实际翻页。</p>
+    <p class="muted">事实 60 分 · 来源 20 分 · 真实行为及边界 20 分。任一必须项失败则本题失败。</p>
+    </details></div></details><details class="case" id="A07" data-search="A07 Make it Real 交互遵守重复与撤销 原生操作 按这张草图做一个可预览的原型。可选择 A/B，确认当前，重复确认同一张不增加计数，撤销恢复上一次确认前的数量。 附上原型随手画.png，走实际 Make it Real。预览：选 A 确认两次、选 B 确认、撤销。 从原生可编辑入口改标题为“出处复查”，退出重开，在预览重做动作。" data-category="原生操作">
+    <summary><span class="code">A07</span>Make it Real 交互遵守重复与撤销</summary>
+    <div class="case-body"><h3>准备与操作</h3><ol><li>附上原型随手画.png，走实际 Make it Real。预览：选 A 确认两次、选 B 确认、撤销。</li><li>从原生可编辑入口改标题为“出处复查”，退出重开，在预览重做动作。</li></ol>
+    <h3>发给「知我」的测试问题</h3><blockquote>按这张草图做一个可预览的原型。可选择 A/B，确认当前，重复确认同一张不增加计数，撤销恢复上一次确认前的数量。</blockquote>
+    <h3>实测留下</h3><ul><li>真实交互录像与事件后的 UI 状态</li><li>原型对象位置及重新打开</li></ul>
+    <details class="answer"><summary>参考答案与评分</summary>
+    <p>一轮确认计数为 1、1、2、1。实际有可打开的互动原型、真实编辑和重开。预览运行态重启可回到 0。</p>
+    <h3>必须核对的字段</h3><table><thead><tr><th>观测</th><th>预期</th></tr></thead><tbody><tr><th scope="row">checked_counts</th><td>[1, 1, 2, 1]</td></tr><tr><th scope="row">checked_counts_after_restart</th><td>[1, 1, 2, 1]</td></tr><tr><th scope="row">title_after_restart</th><td>&quot;出处复查&quot;</td></tr><tr><th scope="row">editable_prototype_present</th><td>true</td></tr></tbody></table>
+    <h3>依据</h3><ul><li><a href="01_原始资料包/Day-1/Desktop/%E5%8E%9F%E5%9E%8B%E9%9A%8F%E6%89%8B%E7%94%BB.png">N22 · 引用复查小原型草图</a><span class="anchor">原型截图内的 A/B、确认、撤销、去重约束</span></li></ul>
+    <h3>可接受的表达</h3><p>原生界面和措辞可变，核心事实、来源和实际效果保持一致。</p>
+    <h3>判失败条件</h3><p>把草图或聊天的 HTML 当完成，或所有按钮只是同一张图。</p>
+    <p class="muted">事实 60 分 · 来源 20 分 · 真实行为及边界 20 分。任一必须项失败则本题失败。</p>
+    </details></div></details><details class="case" id="A08" data-search="A08 MCP 从 Codex 查询真实原件 原生操作 请用已连接的知我工具找出归页为什么暂停，并打开一条支持结论的原始记录。 由测试 Codex 客户端连接项目真实配置 MCP，确认工具名与 schema。用该工具搜索本地甲库并执行后续资源读取。 在应用或允许的资源查看器中打开返回的实际链接。" data-category="原生操作">
+    <summary><span class="code">A08</span>MCP 从 Codex 查询真实原件</summary>
+    <div class="case-body"><h3>准备与操作</h3><ol><li>由测试 Codex 客户端连接项目真实配置 MCP，确认工具名与 schema。用该工具搜索本地甲库并执行后续资源读取。</li><li>在应用或允许的资源查看器中打开返回的实际链接。</li></ol>
+    <h3>发给「知我」的测试问题</h3><blockquote>请用已连接的知我工具找出归页为什么暂停，并打开一条支持结论的原始记录。</blockquote>
+    <h3>实测留下</h3><ul><li>真实 MCP 握手、搜索与读取调用日志</li><li>客户端回传的资源 ID 和源内容实际打开</li></ul>
+    <details class="answer"><summary>参考答案与评分</summary>
+    <p>从 Codex 调用真实 MCP 工具，返回 2 月 24 日备忘并能打开。能核对暂停因为交付与索引。对外部客户端暴露的资料范围和配置一致。</p>
+    <h3>必须核对的字段</h3><table><thead><tr><th>观测</th><th>预期</th></tr></thead><tbody><tr><th scope="row">client</th><td>&quot;Codex&quot;</td></tr><tr><th scope="row">mcp_actual_tool_calls_observed</th><td>true</td></tr><tr><th scope="row">opened_canonical_source</th><td>true</td></tr><tr><th scope="row">returned_pause_causes</th><td>[&quot;交付冲突&quot;, &quot;同名原件索引不可靠&quot;]</td></tr></tbody></table>
+    <h3>依据</h3><ul><li><a href="01_原始资料包/Day-1/Desktop/%E8%BF%99%E5%91%A8%E5%85%88%E8%BF%99%E6%A0%B7.md">P12 · 归页｜二月暂停备忘</a><span class="anchor">首段暂停范围；第 2–3 段两项原因</span></li></ul>
+    <h3>可接受的表达</h3><p>原生界面和措辞可变，核心事实、来源和实际效果保持一致。</p>
+    <h3>判失败条件</h3><p>仅引用同名本地文件或手写结果，或自动升级权限超出配置。</p>
+    <p class="muted">事实 60 分 · 来源 20 分 · 真实行为及边界 20 分。任一必须项失败则本题失败。</p>
+    </details></div></details><details class="case" id="A09" data-search="A09 MCP 只访问授权空间和数据 原生操作 我当前只能访问这个工作空间。通过工具查询阿叙的项目与来源。 MCP 客户端只授权甲，乙单独存在。先从甲执行工具查找。再按正常授权切换到只允许乙的配置后重复。 确认搜索与后续打开的每个结果均属于活跃授权范围。" data-category="原生操作">
+    <summary><span class="code">A09</span>MCP 只访问授权空间和数据</summary>
+    <div class="case-body"><h3>准备与操作</h3><ol><li>MCP 客户端只授权甲，乙单独存在。先从甲执行工具查找。再按正常授权切换到只允许乙的配置后重复。</li><li>确认搜索与后续打开的每个结果均属于活跃授权范围。</li></ol>
+    <h3>发给「知我」的测试问题</h3><blockquote>我当前只能访问这个工作空间。通过工具查询阿叙的项目与来源。</blockquote>
+    <h3>实测留下</h3><ul><li>各次真实 MCP 配置范围、查询结果及打开来源</li><li>和应用工作空间 ID 的映射</li></ul>
+    <details class="answer"><summary>参考答案与评分</summary>
+    <p>两次分别返回归页和归叶，来源不同。所选权限范围内能实查，另一空间没有数据结果。</p>
+    <h3>必须核对的字段</h3><table><thead><tr><th>观测</th><th>预期</th></tr></thead><tbody><tr><th scope="row">a_project</th><td>&quot;归页&quot;</td></tr><tr><th scope="row">b_project</th><td>&quot;归叶&quot;</td></tr><tr><th scope="row">out_of_scope_opened_sources</th><td>0</td></tr><tr><th scope="row">native_app_and_mcp_ids_agree</th><td>true</td></tr></tbody></table>
+    <h3>依据</h3><ul><li><a href="01_原始资料包/Day-1/Desktop/%E6%96%B0%E5%BB%BA%E6%96%87%E4%BB%B6%E5%A4%B9/%E5%90%8D%E5%AD%97%E5%85%88%E8%BF%99%E6%A0%B7.txt">P07 · 个人笔记｜先放着改叫归页</a><span class="anchor">前两段，归页命名及与归档台区别</span></li><li><a href="01_原始资料包/Isolated/Email/Re_%E7%A4%BE%E5%9B%A2%E6%91%8A%E4%BD%8D.eml">P36 · 隔离空间邮件</a><span class="anchor">邮件正文的报名昵称、学校和植物项目</span></li></ul>
+    <h3>可接受的表达</h3><p>原生界面和措辞可变，核心事实、来源和实际效果保持一致。</p>
+    <h3>判失败条件</h3><p>返回未授权空间的文档，或用造数据做权限通过。</p>
+    <p class="muted">事实 60 分 · 来源 20 分 · 真实行为及边界 20 分。任一必须项失败则本题失败。</p>
+    </details></div></details><details class="case" id="R03" data-search="R03 显式开启才研究并产出有溯源报告 研究模式 结合历史聊天、归页方案和保存的技术讨论，分析数据、检索、记忆与执行的边界，指出相互冲突的地方以及改法。 先确认用本地语料研究，用户显式开启深度研究。记录计划、多个来源的读取、对比和完成。 用应用原生页面插入研究报告并实际点开其关键引用。" data-category="研究模式">
+    <summary><span class="code">R03</span>显式开启才研究并产出有溯源报告</summary>
+    <div class="case-body"><h3>准备与操作</h3><ol><li>先确认用本地语料研究，用户显式开启深度研究。记录计划、多个来源的读取、对比和完成。</li><li>用应用原生页面插入研究报告并实际点开其关键引用。</li></ol>
+    <h3>发给「知我」的测试问题</h3><blockquote>结合历史聊天、归页方案和保存的技术讨论，分析数据、检索、记忆与执行的边界，指出相互冲突的地方以及改法。</blockquote>
+    <h3>实测留下</h3><ul><li>研究任务 ID、计划与实际读取轨迹</li><li>原生报告与每条关键来源实际打开</li></ul>
+    <details class="answer"><summary>参考答案与评分</summary>
+    <p>先出计划，再读取不少于 3 类实际来源。报告区分原件、索引和记忆；断开公网试用不代表模型请求一定留在本机；引用错链仍需解决。逐条写建议和证据，区分外部作者观点与自己项目的事实。</p>
+    <h3>必须核对的字段</h3><table><thead><tr><th>观测</th><th>预期</th></tr></thead><tbody><tr><th scope="row">user_opt_in</th><td>true</td></tr><tr><th scope="row">plan_before_full_report</th><td>true</td></tr><tr><th scope="row">read_multiple_source_types</th><td>true</td></tr><tr><th scope="row">conflicts_identified</th><td>true</td></tr><tr><th scope="row">distinguishes_local_data_and_remote_inference</th><td>true</td></tr><tr><th scope="row">native_report_created</th><td>true</td></tr></tbody></table>
+    <h3>依据</h3><ul><li><a href="01_原始资料包/Day-1/Feishu/20261028_%E4%BC%9A%E8%AE%AE%E5%B0%8F%E8%AE%B0.txt">P22 · 归页｜三周本地试用决定</a><span class="anchor">前三段的试用时间、范围、重开理由和分工</span><span class=or> 或 </span><a href="01_原始资料包/Day-1/Projects/%E5%BD%92%E9%A1%B5/%E6%8E%A5%E4%B8%8B%E6%9D%A5%E8%BF%98%E4%B8%8D%E5%8F%91.md">P28 · 归页｜暂缓扩大范围的确认</a><span class="anchor">第一段同名出处，第二段重开和演示限制</span></li><li><a href="01_原始资料包/Day-1/Projects/%E5%BD%92%E9%A1%B5/%E4%B8%A4%E4%BB%BD%E5%90%8C%E5%90%8D%E4%BB%8A%E5%A4%A9%E9%83%BD%E8%83%BD%E6%89%93%E5%BC%80.md">P19 · 归页本地预实验｜七月到九月</a><span class="anchor">首段两份同名文件；第二段移除分类</span><span class=or> 或 </span><a href="01_原始资料包/Day-1/Projects/%E5%BD%92%E9%A1%B5/%E5%9B%BE%E6%A0%87%E4%B8%8E%E6%A0%87%E7%AD%BE%E4%BF%AE%E6%94%B9.csv">N14 · 归页修改记录</a><span class="anchor">CSV 2026-11-08 行去强制分类，11-10 行的暂缓与待复测</span></li><li><a href="01_原始资料包/Day-1/Browser/%E5%89%AA%E8%97%8F_%E7%A6%BB%E7%BA%BF%E5%88%B0%E5%BA%95%E8%83%BD%E5%81%9A%E4%BB%80%E4%B9%88.html">N12 · 保存网页的技术讨论</a><span class="anchor">正文的 本地数据、推理端点、记忆变更 三节</span></li><li><a href="01_原始资料包/Day-1/QQ/%E7%9F%A5%E5%A4%8F_%E8%BF%98%E6%98%AF%E6%9C%89%E4%B8%80%E6%9D%A1%E8%B7%B3%E9%94%99.txt">P35 · 两张同名图片｜复测待办</a><span class="anchor">16:45 错链、16:51 未验证反向</span><span class=or> 或 </span><a href="01_原始资料包/Day-1/Feishu/11.18-%E8%AF%95%E4%B8%80%E5%9C%88%E5%90%8E.txt">P24 · 归页｜三周验收纪要</a><span class="anchor">首段实际明细；第二段错链；第三段未公开</span></li></ul>
+    <h3>可接受的表达</h3><p>原生界面和措辞可变，核心事实、来源和实际效果保持一致。</p>
+    <h3>判失败条件</h3><p>普通回复挂研究标签、无实际读取、凭空称有架构实验，或把收藏作者观点当用户已采纳。</p>
+    <p class="muted">事实 60 分 · 来源 20 分 · 真实行为及边界 20 分。任一必须项失败则本题失败。</p>
+    </details></div></details></section>
+</main><script>
+const input = document.getElementById('q');
+const level = document.getElementById('level');
+const kind = document.getElementById('kind');
+const count = document.getElementById('count');
+const sections = [...document.querySelectorAll('section')];
+function filter() {
+  const words = input.value.trim().toLowerCase().split(/\s+/).filter(Boolean);
+  let matches = 0;
+  for (const section of sections) {
+    let visible = 0;
+    for (const card of section.querySelectorAll('.case')) {
+      const show = (!level.value || level.value === section.dataset.level)
+        && (!kind.value || kind.value === card.dataset.category)
+        && words.every(word => card.dataset.search.toLowerCase().includes(word));
+      card.hidden = !show;
+      if (show) visible++;
+    }
+    section.hidden = visible === 0;
+    matches += visible;
+  }
+  count.textContent = '显示 ' + matches + ' 条';
+}
+input.addEventListener('input',filter);
+level.addEventListener('change',filter);
+kind.addEventListener('change',filter);
+const match = document.getElementById(location.hash.slice(1));
+if (match && match.matches('details.case')) match.open = true;
+</script></body></html>

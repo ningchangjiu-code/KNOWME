@@ -1,0 +1,81 @@
+{
+  "build": "0.27.0/e2c4562d28a389403497897dfa76b1d3bcc0abeda3daa4de9e52c1aa7dd94ffc",
+  "caseId": "A04",
+  "before": {
+    "pageId": "_5efQbVYPyRsSs-ka5w9m",
+    "title": "归页 · KNOWME",
+    "blockId": "-v9wnKKxpX",
+    "flavour": "affine:database",
+    "viewIds": [
+      {
+        "id": "hW-SZpIhft",
+        "mode": "kanban",
+        "name": "看板"
+      }
+    ],
+    "rowIds": [
+      {
+        "id": "-K6h4E3cXN",
+        "text": "陈简看首屏"
+      }
+    ],
+    "groups": [
+      {
+        "text": "No 状态",
+        "rect": {
+          "left": 105.5999984741211,
+          "top": 456,
+          "width": 260,
+          "height": 207.60000610351562
+        },
+        "cards": []
+      },
+      {
+        "text": "待做",
+        "rect": {
+          "left": 385.6000061035156,
+          "top": 456,
+          "width": 260,
+          "height": 207.60000610351562
+        },
+        "cards": []
+      },
+      {
+        "text": "进行中\n1\n陈简看首屏\n进行中\nAdd",
+        "rect": {
+          "left": 665.6000366210938,
+          "top": 456,
+          "width": 260,
+          "height": 207.60000610351562
+        },
+        "cards": [
+          {
+            "text": "陈简看首屏\n进行中",
+            "rect": {
+              "left": 669.6000366210938,
+              "top": 492,
+              "width": 252,
+              "height": 129.60000610351562
+            },
+            "drag": []
+          }
+        ]
+      },
+      {
+        "text": "完成",
+        "rect": {
+          "left": 945.6000366210938,
+          "top": 456,
+          "width": 260,
+          "height": 207.60000610351562
+        },
+        "cards": []
+      }
+    ],
+    "text": "Untitled\n准备事项\n看板\n新增记录\nNo 状态\n待做\n进行中\n1\n陈简看首屏\n进行中\nAdd\n完成"
+  },
+  "after": {
+    "blockedReason": "The native Table menu item was not located.",
+    "menu": "归页\nDemo Workspace\n快速搜索\n全部资料\n日记\nAI 助手\n文件夹\nFirst Folder\n精选与模板\n使用指南\n设置\n导入资料文件夹\n文档\n画布\n归页\n添加图标\n归页\n信息\n​\nType '/' for commands, 'space' for AI\nUntitled\n准备事项\n看板\n新增记录\nNo 状态\n待做\n进行中\n1\n陈简看首屏\n进行中\n完成\n表格\n看板\n日历\n双向链接\n展示"
+  }
+}

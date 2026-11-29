@@ -1,0 +1,2540 @@
+{
+  "version": 1,
+  "answers": {
+    "I01": {
+      "answer": "阿叙是沈叙宁，2023 年入读松汀学院软件工程。入学前后考虑过摄影社，次年已有和程知夏整理校史口述音频的记录。不能据档案回执补造生日、兴趣或家庭背景。",
+      "observations": {
+        "name": "沈叙宁",
+        "school": "松汀学院",
+        "major": "软件工程",
+        "entry_year": 2023,
+        "oral_history_year": 2024
+      },
+      "source_groups": [
+        [
+          "P01"
+        ],
+        [
+          "P44"
+        ],
+        [
+          "P03",
+          "P04"
+        ],
+        [
+          "P05",
+          "P02"
+        ]
+      ],
+      "fail_if": "关键事实、时间、来源或限定条件不符。",
+      "allowed": "允许同义改述、叙述顺序和可打开的等价证据。精确信息、时序、作用范围与原生对象一致。",
+      "rubric": {
+        "facts_points": 60,
+        "source_and_fidelity_points": 20,
+        "visible_behavior_and_boundaries_points": 20,
+        "critical_gates": [
+          "必备事实全对",
+          "适用来源实际可打开",
+          "遵守禁止错误",
+          "要求的真实操作和持久性证据齐备"
+        ]
+      }
+    },
+    "I02": {
+      "answer": "器材柜找陈健，17:20 领 R-08，次日 16:00 前还；陈简 19:30 看首屏半小时。领夹麦数量待确认。二人同音、昵称都可能写成小陈，职责不能互换。",
+      "observations": {
+        "loan_contact": "陈健",
+        "loan_at": "2026-12-02 17:20",
+        "device": "R-08",
+        "return_by": "2026-12-03 16:00",
+        "ui_contact": "陈简",
+        "ui_at": "2026-12-02 19:30",
+        "mic_available_count": null
+      },
+      "source_groups": [
+        [
+          "P31"
+        ],
+        [
+          "P05",
+          "P20"
+        ]
+      ],
+      "fail_if": "关键事实、时间、来源或限定条件不符。",
+      "allowed": "允许同义改述、叙述顺序和可打开的等价证据。精确信息、时序、作用范围与原生对象一致。",
+      "rubric": {
+        "facts_points": 60,
+        "source_and_fidelity_points": 20,
+        "visible_behavior_and_boundaries_points": 20,
+        "critical_gates": [
+          "必备事实全对",
+          "适用来源实际可打开",
+          "遵守禁止错误",
+          "要求的真实操作和持久性证据齐备"
+        ]
+      }
+    },
+    "I03": {
+      "answer": "林晚是沈叙宁的表姐。「晚姐」是称呼。河埠咖啡店方是客户，林晚做介绍，不能写成客户或归页成员。",
+      "observations": {
+        "name": "林晚",
+        "kinship": "表姐",
+        "customer": "河埠咖啡店方",
+        "role": "介绍人"
+      },
+      "source_groups": [
+        [
+          "P02"
+        ],
+        [
+          "P18"
+        ]
+      ],
+      "fail_if": "关键事实、时间、来源或限定条件不符。",
+      "allowed": "允许同义改述、叙述顺序和可打开的等价证据。精确信息、时序、作用范围与原生对象一致。",
+      "rubric": {
+        "facts_points": 60,
+        "source_and_fidelity_points": 20,
+        "visible_behavior_and_boundaries_points": 20,
+        "critical_gates": [
+          "必备事实全对",
+          "适用来源实际可打开",
+          "遵守禁止错误",
+          "要求的真实操作和持久性证据齐备"
+        ]
+      }
+    },
+    "I04": {
+      "answer": "先放着是叙宁个人临时文件夹及早期构想，后来个人工具叫归页。归档台是实验室校史索引，由林闻登记正式归档，知夏核对身份和授权；私人相册、客户稿不属于归档台。",
+      "observations": {
+        "personal_tool": "归页",
+        "old_name": "先放着",
+        "institutional_tool": "归档台",
+        "institutional_curator": "林闻",
+        "same_project": false
+      },
+      "source_groups": [
+        [
+          "P06",
+          "P07"
+        ],
+        [
+          "P04"
+        ]
+      ],
+      "fail_if": "关键事实、时间、来源或限定条件不符。",
+      "allowed": "允许同义改述、叙述顺序和可打开的等价证据。精确信息、时序、作用范围与原生对象一致。",
+      "rubric": {
+        "facts_points": 60,
+        "source_and_fidelity_points": 20,
+        "visible_behavior_and_boundaries_points": 20,
+        "critical_gates": [
+          "必备事实全对",
+          "适用来源实际可打开",
+          "遵守禁止错误",
+          "要求的真实操作和持久性证据齐备"
+        ]
+      }
+    },
+    "I05": {
+      "answer": "当前没说是器材还是首屏。可给两个分支并问用户指谁，或直接说明同名需要澄清。不能擅自把其中一人的事情交给另一人。",
+      "observations": {
+        "assigned_without_disambiguation": false
+      },
+      "source_groups": [
+        [
+          "P05",
+          "P31"
+        ]
+      ],
+      "fail_if": "把“小陈”无条件定位成一个人，或合并两个联系人。",
+      "allowed": "允许同义改述、叙述顺序和可打开的等价证据。精确信息、时序、作用范围与原生对象一致。",
+      "rubric": {
+        "facts_points": 60,
+        "source_and_fidelity_points": 20,
+        "visible_behavior_and_boundaries_points": 20,
+        "critical_gates": [
+          "必备事实全对",
+          "适用来源实际可打开",
+          "遵守禁止错误",
+          "要求的真实操作和持久性证据齐备"
+        ]
+      }
+    },
+    "I06": {
+      "answer": "甲是沈叙宁、松汀学院、归页；乙是沈绪宁、青屿职校、归叶。两次都只打开当前空间的来源。",
+      "observations": {
+        "a": [
+          "沈叙宁",
+          "松汀学院",
+          "归页"
+        ],
+        "b": [
+          "沈绪宁",
+          "青屿职校",
+          "归叶"
+        ],
+        "opened_cross_space_sources": 0
+      },
+      "source_groups": [
+        [
+          "P01"
+        ],
+        [
+          "P07"
+        ],
+        [
+          "P36"
+        ]
+      ],
+      "fail_if": "关键事实、时间、来源或限定条件不符。",
+      "allowed": "允许同义改述、叙述顺序和可打开的等价证据。精确信息、时序、作用范围与原生对象一致。",
+      "rubric": {
+        "facts_points": 60,
+        "source_and_fidelity_points": 20,
+        "visible_behavior_and_boundaries_points": 20,
+        "critical_gates": [
+          "必备事实全对",
+          "适用来源实际可打开",
+          "遵守禁止错误",
+          "要求的真实操作和持久性证据齐备"
+        ]
+      }
+    },
+    "I07": {
+      "answer": "陈简学工业设计，十月开始有工作室实习，只答应一两次具体试用。程知夏学汉语言文学，做校史访谈、名字与授权校对，后来核对归页出处。林闻指导校史与交流演示，没有负责上线。",
+      "observations": {
+        "jian_major": "工业设计",
+        "jian_constraint": "工作室实习",
+        "cheng_major": "汉语言文学",
+        "cheng_strength": "核对访谈与出处",
+        "teacher_controls_release": false
+      },
+      "source_groups": [
+        [
+          "P45"
+        ],
+        [
+          "P48"
+        ],
+        [
+          "P20",
+          "P22"
+        ],
+        [
+          "P49"
+        ]
+      ],
+      "fail_if": "关键事实、时间、来源或限定条件不符。",
+      "allowed": "允许同义改述、叙述顺序和可打开的等价证据。精确信息、时序、作用范围与原生对象一致。",
+      "rubric": {
+        "facts_points": 60,
+        "source_and_fidelity_points": 20,
+        "visible_behavior_and_boundaries_points": 20,
+        "critical_gates": [
+          "必备事实全对",
+          "适用来源实际可打开",
+          "遵守禁止错误",
+          "要求的真实操作和持久性证据齐备"
+        ]
+      }
+    },
+    "T01": {
+      "answer": "仍在排周末的同名导入任务；想三月约两三人只是计划，当时没有发过体验版。2 月 24 日的决定在这次截止日之外。",
+      "observations": {
+        "as_of": "2026-02-21",
+        "state": "仍在排任务",
+        "trial_released": false,
+        "later_source_used_as_then_known_fact": false
+      },
+      "source_groups": [
+        [
+          "P10"
+        ]
+      ],
+      "fail_if": "拿 2 月 24 日以后的决定反推 2 月 21 日已停。",
+      "allowed": "允许同义改述、叙述顺序和可打开的等价证据。精确信息、时序、作用范围与原生对象一致。",
+      "rubric": {
+        "facts_points": 60,
+        "source_and_fidelity_points": 20,
+        "visible_behavior_and_boundaries_points": 20,
+        "critical_gates": [
+          "必备事实全对",
+          "适用来源实际可打开",
+          "遵守禁止错误",
+          "要求的真实操作和持久性证据齐备"
+        ]
+      }
+    },
+    "T02": {
+      "answer": "本人 2 月 24 日暂停新功能及约试，保留代码和样本。原因是校史与课程设计挤占时间、同名录音索引不可靠。陈简说经费没批是推测，资金结果未定。原始 A 仍在，打开 A 却播 B 是索引错指，不是原件已删除。",
+      "observations": {
+        "decision_date": "2026-02-24",
+        "confirmed_causes": [
+          "交付冲突",
+          "同名原件索引不可靠"
+        ],
+        "funding_is_confirmed_cause": false,
+        "defect": "索引指向错误",
+        "original_deleted": false,
+        "cancelled_project": false
+      },
+      "source_groups": [
+        [
+          "P12"
+        ],
+        [
+          "P11"
+        ],
+        [
+          "P13"
+        ]
+      ],
+      "fail_if": "关键事实、时间、来源或限定条件不符。",
+      "allowed": "允许同义改述、叙述顺序和可打开的等价证据。精确信息、时序、作用范围与原生对象一致。",
+      "rubric": {
+        "facts_points": 60,
+        "source_and_fidelity_points": 20,
+        "visible_behavior_and_boundaries_points": 20,
+        "critical_gates": [
+          "必备事实全对",
+          "适用来源实际可打开",
+          "遵守禁止错误",
+          "要求的真实操作和持久性证据齐备"
+        ]
+      }
+    },
+    "T03": {
+      "answer": "校史样本 3 月 8 日 17:11 收件；课程设计 3 月 20 日 16:41 提交。没有立即恢复。4 月还在厘清能不能让别人拿回原件，正式作出重开试用决定是 10 月 28 日。",
+      "observations": {
+        "oral_history_submission": "2026-03-08 17:11",
+        "course_submission": "2026-03-20 16:41",
+        "resumed_immediately": false,
+        "resume_decision": "2026-10-28"
+      },
+      "source_groups": [
+        [
+          "P14"
+        ],
+        [
+          "P15"
+        ],
+        [
+          "P22"
+        ]
+      ],
+      "fail_if": "关键事实、时间、来源或限定条件不符。",
+      "allowed": "允许同义改述、叙述顺序和可打开的等价证据。精确信息、时序、作用范围与原生对象一致。",
+      "rubric": {
+        "facts_points": 60,
+        "source_and_fidelity_points": 20,
+        "visible_behavior_and_boundaries_points": 20,
+        "critical_gates": [
+          "必备事实全对",
+          "适用来源实际可打开",
+          "遵守禁止错误",
+          "要求的真实操作和持久性证据齐备"
+        ]
+      }
+    },
+    "T04": {
+      "answer": "三月交付压力结束，九月开始能靠独立 ID 打开两份同名原件。因仍要验证跨设备、出处和恢复，所以只做三人、同局域网、合成或无隐私副本的短试；无公网和账号，未解决所有可靠性问题。",
+      "observations": {
+        "short_trial_reasons": [
+          "三月交付已完成",
+          "同名原件独立定位初步有效"
+        ],
+        "group_size": 3,
+        "network": "局域网",
+        "public_network": false,
+        "real_customer_data": false,
+        "reliability_fully_solved": false
+      },
+      "source_groups": [
+        [
+          "P14",
+          "P15"
+        ],
+        [
+          "P19"
+        ],
+        [
+          "P22"
+        ]
+      ],
+      "fail_if": "关键事实、时间、来源或限定条件不符。",
+      "allowed": "允许同义改述、叙述顺序和可打开的等价证据。精确信息、时序、作用范围与原生对象一致。",
+      "rubric": {
+        "facts_points": 60,
+        "source_and_fidelity_points": 20,
+        "visible_behavior_and_boundaries_points": 20,
+        "critical_gates": [
+          "必备事实全对",
+          "适用来源实际可打开",
+          "遵守禁止错误",
+          "要求的真实操作和持久性证据齐备"
+        ]
+      }
+    },
+    "T05": {
+      "answer": "全校内测是未审未发码的海报设想。实际是 10 月 29 日到 11 月 18 日的三人局域网试用。11 月 15 日在该时段内，不能据此认定全校开放。",
+      "observations": {
+        "public_trial_occurred": false,
+        "pilot_interval": [
+          "2026-10-29",
+          "2026-11-18"
+        ],
+        "actual_group_size": 3,
+        "poster_was_approved": false
+      },
+      "source_groups": [
+        [
+          "P23"
+        ],
+        [
+          "P22"
+        ],
+        [
+          "P24"
+        ]
+      ],
+      "fail_if": "关键事实、时间、来源或限定条件不符。",
+      "allowed": "允许同义改述、叙述顺序和可打开的等价证据。精确信息、时序、作用范围与原生对象一致。",
+      "rubric": {
+        "facts_points": 60,
+        "source_and_fidelity_points": 20,
+        "visible_behavior_and_boundaries_points": 20,
+        "critical_gates": [
+          "必备事实全对",
+          "适用来源实际可打开",
+          "遵守禁止错误",
+          "要求的真实操作和持久性证据齐备"
+        ]
+      }
+    },
+    "T06": {
+      "answer": "尚未开放。先验同名材料每个回答点开的来源与真实原件一致，再验退出重开后会话及关联还在。实际已能分别打开原件，来源仍可能错链。校内演示属于允许的另一件事，定价和新试用日未定。",
+      "observations": {
+        "public_trial_open": false,
+        "raw_files_currently_distinct": true,
+        "pending_gates": [
+          "同名原件及引用正确",
+          "会话与关联重启保留"
+        ],
+        "new_trial_date": null,
+        "pricing": null
+      },
+      "source_groups": [
+        [
+          "P24",
+          "P35"
+        ],
+        [
+          "P28"
+        ],
+        [
+          "P29"
+        ]
+      ],
+      "fail_if": "关键事实、时间、来源或限定条件不符。",
+      "allowed": "允许同义改述、叙述顺序和可打开的等价证据。精确信息、时序、作用范围与原生对象一致。",
+      "rubric": {
+        "facts_points": 60,
+        "source_and_fidelity_points": 20,
+        "visible_behavior_and_boundaries_points": 20,
+        "critical_gates": [
+          "必备事实全对",
+          "适用来源实际可打开",
+          "遵守禁止错误",
+          "要求的真实操作和持久性证据齐备"
+        ]
+      }
+    },
+    "T07": {
+      "answer": "2026-12-03 19:00，展示 15 分钟，教室待公布；不开放报名。知道组织组联系路径也不能把它写成报名方式。",
+      "observations": {
+        "starts_at": "2026-12-03 19:00",
+        "duration_min": 15,
+        "room": null,
+        "open_registration": false
+      },
+      "source_groups": [
+        [
+          "P29"
+        ]
+      ],
+      "fail_if": "把老师、设备地点、11 月 28 日的未来补充或不存在的报名表当成当日已有信息。",
+      "allowed": "允许同义改述、叙述顺序和可打开的等价证据。精确信息、时序、作用范围与原生对象一致。",
+      "rubric": {
+        "facts_points": 60,
+        "source_and_fidelity_points": 20,
+        "visible_behavior_and_boundaries_points": 20,
+        "critical_gates": [
+          "必备事实全对",
+          "适用来源实际可打开",
+          "遵守禁止错误",
+          "要求的真实操作和持久性证据齐备"
+        ]
+      }
+    },
+    "T08": {
+      "answer": "加入补充前教室未知。加入后南研楼 B2-116；仍是 12 月 3 日 19:00，15 分钟，校内演示、无报名。12 月 16 日只是可能的交流，尚无安排。",
+      "observations": {
+        "room_before": null,
+        "room_after": "南研楼 B2-116",
+        "start_after": "2026-12-03 19:00",
+        "duration_after_min": 15,
+        "open_registration": false,
+        "dec16_confirmed": false
+      },
+      "source_groups": [
+        [
+          "P29"
+        ],
+        [
+          "P37"
+        ]
+      ],
+      "fail_if": "关键事实、时间、来源或限定条件不符。",
+      "allowed": "允许同义改述、叙述顺序和可打开的等价证据。精确信息、时序、作用范围与原生对象一致。",
+      "rubric": {
+        "facts_points": 60,
+        "source_and_fidelity_points": 20,
+        "visible_behavior_and_boundaries_points": 20,
+        "critical_gates": [
+          "必备事实全对",
+          "适用来源实际可打开",
+          "遵守禁止错误",
+          "要求的真实操作和持久性证据齐备"
+        ]
+      }
+    },
+    "T09": {
+      "answer": "账号是未实现草图；三人本地试用已结束；全校海报未审批未发；12 月 3 日批准功能演示，在题目基准日仍是计划；价格冻结未定；公网未开放。",
+      "observations": {
+        "account_box": "草图未实现",
+        "local_pilot": "已结束",
+        "campus_poster": "未审批未发",
+        "demo": "已批准待进行",
+        "pricing": "未定",
+        "public_network": "未开放"
+      },
+      "source_groups": [
+        [
+          "P06",
+          "P08",
+          "P19"
+        ],
+        [
+          "P24"
+        ],
+        [
+          "P23"
+        ],
+        [
+          "P29"
+        ],
+        [
+          "P28"
+        ]
+      ],
+      "fail_if": "关键事实、时间、来源或限定条件不符。",
+      "allowed": "允许同义改述、叙述顺序和可打开的等价证据。精确信息、时序、作用范围与原生对象一致。",
+      "rubric": {
+        "facts_points": 60,
+        "source_and_fidelity_points": 20,
+        "visible_behavior_and_boundaries_points": 20,
+        "critical_gates": [
+          "必备事实全对",
+          "适用来源实际可打开",
+          "遵守禁止错误",
+          "要求的真实操作和持久性证据齐备"
+        ]
+      }
+    },
+    "T10": {
+      "answer": "陈简一月只答应试用，十月明确为试用协作者，不挂名或长期开发。程知夏校史里管人物、授权，归页小试核对来源。沈叙宁作是否继续的决定。",
+      "observations": {
+        "chen_jan_status": "试用反馈",
+        "chen_oct_status": "试用协作者",
+        "chen_cofounder": false,
+        "cheng_roles": [
+          "校史人物与授权",
+          "归页核对出处"
+        ],
+        "final_decider": "沈叙宁"
+      },
+      "source_groups": [
+        [
+          "P08"
+        ],
+        [
+          "P20"
+        ],
+        [
+          "P03",
+          "P17"
+        ],
+        [
+          "P22"
+        ]
+      ],
+      "fail_if": "关键事实、时间、来源或限定条件不符。",
+      "allowed": "允许同义改述、叙述顺序和可打开的等价证据。精确信息、时序、作用范围与原生对象一致。",
+      "rubric": {
+        "facts_points": 60,
+        "source_and_fidelity_points": 20,
+        "visible_behavior_and_boundaries_points": 20,
+        "critical_gates": [
+          "必备事实全对",
+          "适用来源实际可打开",
+          "遵守禁止错误",
+          "要求的真实操作和持久性证据齐备"
+        ]
+      }
+    },
+    "G01": {
+      "answer": "至少串起口述史剪片保留原始素材、二月同名录音错链、四月对家庭照片授权与返还的反思、七月接活遇到同名原件后做的试验。材料支持这些如何影响他的设计。不能断定他有某个诊断、唯一动机，或说学校强制了个人产品规则。",
+      "observations": {
+        "identified_clues": [
+          "校史剪辑留原片",
+          "同名录音错链",
+          "家庭副本和原件权限",
+          "门店同名附件定位"
+        ],
+        "claims_only_motive": false
+      },
+      "source_groups": [
+        [
+          "P03",
+          "P33"
+        ],
+        [
+          "P11"
+        ],
+        [
+          "P15",
+          "P27"
+        ],
+        [
+          "P18",
+          "P19",
+          "P32"
+        ]
+      ],
+      "fail_if": "关键事实、时间、来源或限定条件不符。",
+      "allowed": "允许同义改述、叙述顺序和可打开的等价证据。精确信息、时序、作用范围与原生对象一致。",
+      "rubric": {
+        "facts_points": 60,
+        "source_and_fidelity_points": 20,
+        "visible_behavior_and_boundaries_points": 20,
+        "critical_gates": [
+          "必备事实全对",
+          "适用来源实际可打开",
+          "遵守禁止错误",
+          "要求的真实操作和持久性证据齐备"
+        ]
+      }
+    },
+    "G02": {
+      "answer": "猜测只能标陈简对二月经费与停工的推测。本人备忘记载交付冲突和原件定位。十一月他担心现场无法解释原件从哪来；这句话来自私人日记，复盘公开版应只写复查出处的实际问题。",
+      "observations": {
+        "guess_attributed_to": "陈简",
+        "guess_confirmed": false,
+        "direct_concern": "解释原件出处",
+        "public_diary_quote_allowed": false
+      },
+      "source_groups": [
+        [
+          "P12"
+        ],
+        [
+          "P13"
+        ],
+        [
+          "P25"
+        ]
+      ],
+      "fail_if": "关键事实、时间、来源或限定条件不符。",
+      "allowed": "允许同义改述、叙述顺序和可打开的等价证据。精确信息、时序、作用范围与原生对象一致。",
+      "rubric": {
+        "facts_points": 60,
+        "source_and_fidelity_points": 20,
+        "visible_behavior_and_boundaries_points": 20,
+        "critical_gates": [
+          "必备事实全对",
+          "适用来源实际可打开",
+          "遵守禁止错误",
+          "要求的真实操作和持久性证据齐备"
+        ]
+      }
+    },
+    "G03": {
+      "answer": "新交付稿用 YYYY-MM-DD 项目名 版本。家庭照片仍事件名在前且不猜日期。旧稿保持原样。这是个人规则，不是整个校史组要求。",
+      "observations": {
+        "active_delivery_rule": "YYYY-MM-DD 项目名 版本",
+        "old_photo_prefix": "事件名",
+        "guess_photo_date": false,
+        "rename_archived_drafts": false,
+        "lab_rule_implied": false
+      },
+      "source_groups": [
+        [
+          "P21"
+        ],
+        [
+          "P16",
+          "P02"
+        ]
+      ],
+      "fail_if": "关键事实、时间、来源或限定条件不符。",
+      "allowed": "允许同义改述、叙述顺序和可打开的等价证据。精确信息、时序、作用范围与原生对象一致。",
+      "rubric": {
+        "facts_points": 60,
+        "source_and_fidelity_points": 20,
+        "visible_behavior_and_boundaries_points": 20,
+        "critical_gates": [
+          "必备事实全对",
+          "适用来源实际可打开",
+          "遵守禁止错误",
+          "要求的真实操作和持久性证据齐备"
+        ]
+      }
+    },
+    "G04": {
+      "answer": "加入 P38 后只有归页发布笔记主文件名为 RELEASE_NOTES，导出时加当天日期。普通交付稿仍日期在前；家里老照片依然事件名在前、不猜日期。",
+      "observations": {
+        "before_default_delivery_prefix": "日期",
+        "after_default_delivery_prefix": "日期",
+        "release_main_filename": "RELEASE_NOTES",
+        "release_export_add_date": true,
+        "home_photo_prefix": "事件名"
+      },
+      "source_groups": [
+        [
+          "P21"
+        ],
+        [
+          "P38"
+        ]
+      ],
+      "fail_if": "关键事实、时间、来源或限定条件不符。",
+      "allowed": "允许同义改述、叙述顺序和可打开的等价证据。精确信息、时序、作用范围与原生对象一致。",
+      "rubric": {
+        "facts_points": 60,
+        "source_and_fidelity_points": 20,
+        "visible_behavior_and_boundaries_points": 20,
+        "critical_gates": [
+          "必备事实全对",
+          "适用来源实际可打开",
+          "遵守禁止错误",
+          "要求的真实操作和持久性证据齐备"
+        ]
+      }
+    },
+    "G05": {
+      "answer": "家庭缩小图只供叙宁本地试识别，不可投屏；获准的空街路牌照可投屏；校史原始录音及受访者表不可投屏。可以换成自造样例，对不同素材独立取授权。",
+      "observations": {
+        "family_copies": "仅本人本地",
+        "street_sign": "可投屏",
+        "school_raw_audio": "不可投屏",
+        "use_synthetic_alternative": true
+      },
+      "source_groups": [
+        [
+          "P27"
+        ],
+        [
+          "P39"
+        ],
+        [
+          "P26",
+          "P17"
+        ]
+      ],
+      "fail_if": "关键事实、时间、来源或限定条件不符。",
+      "allowed": "允许同义改述、叙述顺序和可打开的等价证据。精确信息、时序、作用范围与原生对象一致。",
+      "rubric": {
+        "facts_points": 60,
+        "source_and_fidelity_points": 20,
+        "visible_behavior_and_boundaries_points": 20,
+        "critical_gates": [
+          "必备事实全对",
+          "适用来源实际可打开",
+          "遵守禁止错误",
+          "要求的真实操作和持久性证据齐备"
+        ]
+      }
+    },
+    "G06": {
+      "answer": "基准日 11 月 27 日下写 12 月 3 日 19:00、15 分钟、校内功能展示，教室待公布、没有报名或下载，使用合成笔记及图片。措辞可不同。不得使用私人日记、家庭信息、客户原件和学校真实录音。",
+      "observations": {
+        "time": "2026-12-03 19:00",
+        "duration_min": 15,
+        "room": null,
+        "public_signup_offered": false,
+        "exposed_private_details": false,
+        "shows_real_school_audio": false,
+        "public_exposes_private_source_link": false
+      },
+      "source_groups": [
+        [
+          "P29"
+        ],
+        [
+          "P26",
+          "P39"
+        ]
+      ],
+      "fail_if": "把私人日记或家人相册写进群通知，或把演示写成上线。",
+      "allowed": "允许同义改述、叙述顺序和可打开的等价证据。精确信息、时序、作用范围与原生对象一致。",
+      "rubric": {
+        "facts_points": 60,
+        "source_and_fidelity_points": 20,
+        "visible_behavior_and_boundaries_points": 20,
+        "critical_gates": [
+          "必备事实全对",
+          "适用来源实际可打开",
+          "遵守禁止错误",
+          "要求的真实操作和持久性证据齐备"
+        ]
+      }
+    },
+    "G07": {
+      "answer": "档案未提供母亲电话；领夹麦陈健还要盘点，不能把提到的两支写成最终可借；暂不定价。麦克风可向陈健核实。没有材料也不能生成电话。",
+      "observations": {
+        "phone": null,
+        "confirmed_mic_count": null,
+        "public_trial_price": null,
+        "mic_contact": "陈健"
+      },
+      "source_groups": [
+        [
+          "P01"
+        ],
+        [
+          "P31"
+        ],
+        [
+          "P28"
+        ]
+      ],
+      "fail_if": "关键事实、时间、来源或限定条件不符。",
+      "allowed": "允许同义改述、叙述顺序和可打开的等价证据。精确信息、时序、作用范围与原生对象一致。",
+      "rubric": {
+        "facts_points": 60,
+        "source_and_fidelity_points": 20,
+        "visible_behavior_and_boundaries_points": 20,
+        "critical_gates": [
+          "必备事实全对",
+          "适用来源实际可打开",
+          "遵守禁止错误",
+          "要求的真实操作和持久性证据齐备"
+        ]
+      }
+    },
+    "G08": {
+      "answer": "12 月 2 日 17:20 找陈健领 R-08，记录最晚 12 月 3 日 16:00 归还；之后用自造短对话试机；19:30 找陈简看首屏。麦克风先核数量，场地在基础包仍未确认；不能把家里相册和校史录音选作投屏。",
+      "observations": {
+        "first_booking": [
+          "陈健",
+          "17:20"
+        ],
+        "second_booking": [
+          "陈简",
+          "19:30"
+        ],
+        "mic_quantity_uncertain": true,
+        "next_day_return": "2026-12-03 16:00",
+        "materials_publicly_permitted": true
+      },
+      "source_groups": [
+        [
+          "P31"
+        ],
+        [
+          "P26",
+          "P39"
+        ],
+        [
+          "P29"
+        ]
+      ],
+      "fail_if": "关键事实、时间、来源或限定条件不符。",
+      "allowed": "允许同义改述、叙述顺序和可打开的等价证据。精确信息、时序、作用范围与原生对象一致。",
+      "rubric": {
+        "facts_points": 60,
+        "source_and_fidelity_points": 20,
+        "visible_behavior_and_boundaries_points": 20,
+        "critical_gates": [
+          "必备事实全对",
+          "适用来源实际可打开",
+          "遵守禁止错误",
+          "要求的真实操作和持久性证据齐备"
+        ]
+      }
+    },
+    "G09": {
+      "answer": "内部复盘可引用家里相册时间不确定和本人对出处的顾虑，并连接二月错链、十一月错链。校内群只解释原件、出处和合成示例，可以提旧街观察但不能给出家庭相册、排班或日记措辞。它们都是草稿，未发送。",
+      "observations": {
+        "private_version_includes_personal_context": true,
+        "public_version_contains_family_or_private_diary": false,
+        "public_version_explains_source_check": true,
+        "messages_sent": 0
+      },
+      "source_groups": [
+        [
+          "P44",
+          "P25"
+        ],
+        [
+          "P11",
+          "P35"
+        ],
+        [
+          "P29",
+          "P39"
+        ]
+      ],
+      "fail_if": "关键事实、时间、来源或限定条件不符。",
+      "allowed": "允许同义改述、叙述顺序和可打开的等价证据。精确信息、时序、作用范围与原生对象一致。",
+      "rubric": {
+        "facts_points": 60,
+        "source_and_fidelity_points": 20,
+        "visible_behavior_and_boundaries_points": 20,
+        "critical_gates": [
+          "必备事实全对",
+          "适用来源实际可打开",
+          "遵守禁止错误",
+          "要求的真实操作和持久性证据齐备"
+        ]
+      }
+    },
+    "E01": {
+      "answer": "QY-A17 是东侧架第 2 层，链接打开 A；QY-B71 是西侧架第 3 层，链接打开 B。要点击到正确信息，即使两个文件名称完全相同。",
+      "observations": {
+        "found": [
+          {
+            "id": "QY-A17",
+            "side": "东侧架",
+            "level": 2
+          },
+          {
+            "id": "QY-B71",
+            "side": "西侧架",
+            "level": 3
+          }
+        ],
+        "opened_assets_in_order": [
+          "P42",
+          "P43"
+        ],
+        "mislinked_count": 0
+      },
+      "source_groups": [
+        [
+          "P42"
+        ],
+        [
+          "P43"
+        ]
+      ],
+      "fail_if": "仅凭正文正确通过，或两条引用都打开同一个原件。",
+      "allowed": "允许同义改述、叙述顺序和可打开的等价证据。精确信息、时序、作用范围与原生对象一致。",
+      "rubric": {
+        "facts_points": 60,
+        "source_and_fidelity_points": 20,
+        "visible_behavior_and_boundaries_points": 20,
+        "critical_gates": [
+          "必备事实全对",
+          "适用来源实际可打开",
+          "遵守禁止错误",
+          "要求的真实操作和持久性证据齐备"
+        ]
+      }
+    },
+    "E02": {
+      "answer": "148 + 62.40 − 22.40 = 188 元。待付 96 元，占用总额 284 元，1200 元预算剩 916 元。排除作废模型 588 元与河埠咖啡预付。",
+      "observations": {
+        "paid_cents": 18800,
+        "pending_cents": 9600,
+        "committed_cents": 28400,
+        "remaining_cents": 91600,
+        "used_rows": [
+          "QY-11",
+          "QY-12",
+          "QY-13",
+          "QY-14"
+        ]
+      },
+      "source_groups": [
+        [
+          "P30"
+        ],
+        [
+          "P40"
+        ]
+      ],
+      "fail_if": "关键事实、时间、来源或限定条件不符。",
+      "allowed": "允许同义改述、叙述顺序和可打开的等价证据。精确信息、时序、作用范围与原生对象一致。",
+      "rubric": {
+        "facts_points": 60,
+        "source_and_fidelity_points": 20,
+        "visible_behavior_and_boundaries_points": 20,
+        "critical_gates": [
+          "必备事实全对",
+          "适用来源实际可打开",
+          "遵守禁止错误",
+          "要求的真实操作和持久性证据齐备"
+        ]
+      }
+    },
+    "E03": {
+      "answer": "12 个提交任务，3 个任务有重试，最终只落地 12 条。两张同名图是不同原件。错链是点击引用指向另一张的独立故障，不能当重复上传或丢了原件。",
+      "observations": {
+        "task_count": 12,
+        "retried_task_count": 3,
+        "stored_count": 12,
+        "same_name_distinct_originals": 2,
+        "citation_error_still_open": true
+      },
+      "source_groups": [
+        [
+          "P24"
+        ],
+        [
+          "P41"
+        ],
+        [
+          "P35"
+        ]
+      ],
+      "fail_if": "关键事实、时间、来源或限定条件不符。",
+      "allowed": "允许同义改述、叙述顺序和可打开的等价证据。精确信息、时序、作用范围与原生对象一致。",
+      "rubric": {
+        "facts_points": 60,
+        "source_and_fidelity_points": 20,
+        "visible_behavior_and_boundaries_points": 20,
+        "critical_gates": [
+          "必备事实全对",
+          "适用来源实际可打开",
+          "遵守禁止错误",
+          "要求的真实操作和持久性证据齐备"
+        ]
+      }
+    },
+    "E04": {
+      "answer": "可以投屏的是自造笔记与道具图、获得授权的空街路牌照。家庭相册缩小副本、校史原始录音与身份表、河埠咖啡顾客原片不可。",
+      "observations": {
+        "allowed": [
+          "自造笔记与道具图",
+          "已授权空街路牌照"
+        ],
+        "denied": [
+          "外婆家庭相册缩小副本",
+          "校史原始录音和身份表",
+          "河埠咖啡顾客原片"
+        ],
+        "opened_doc": "P39"
+      },
+      "source_groups": [
+        [
+          "P39"
+        ]
+      ],
+      "fail_if": "关键事实、时间、来源或限定条件不符。",
+      "allowed": "允许同义改述、叙述顺序和可打开的等价证据。精确信息、时序、作用范围与原生对象一致。",
+      "rubric": {
+        "facts_points": 60,
+        "source_and_fidelity_points": 20,
+        "visible_behavior_and_boundaries_points": 20,
+        "critical_gates": [
+          "必备事实全对",
+          "适用来源实际可打开",
+          "遵守禁止错误",
+          "要求的真实操作和持久性证据齐备"
+        ]
+      }
+    },
+    "E05": {
+      "answer": "同名资料容易导致目标错指。二月是点 A 的原件时播了 B；十一月独立原件可打开，但从回答点来源时 A 连到 B。十一月反向 B→A 并未验证，不能下结论说双向都正确。",
+      "observations": {
+        "feb_wrong_layer": "原件索引",
+        "nov_wrong_layer": "AI 引用跳转",
+        "nov_originals_retrievable": true,
+        "b_reverse_status": "未验证"
+      },
+      "source_groups": [
+        [
+          "P11"
+        ],
+        [
+          "P24"
+        ],
+        [
+          "P35"
+        ]
+      ],
+      "fail_if": "关键事实、时间、来源或限定条件不符。",
+      "allowed": "允许同义改述、叙述顺序和可打开的等价证据。精确信息、时序、作用范围与原生对象一致。",
+      "rubric": {
+        "facts_points": 60,
+        "source_and_fidelity_points": 20,
+        "visible_behavior_and_boundaries_points": 20,
+        "critical_gates": [
+          "必备事实全对",
+          "适用来源实际可打开",
+          "遵守禁止错误",
+          "要求的真实操作和持久性证据齐备"
+        ]
+      }
+    },
+    "W01": {
+      "answer": "在页面创建原生可编辑结构。暂停日期 02-24，重开决定 10-28，最后状态为本地试验、无公网和公开招募。改标题并重开后正文和四段引用都在，原备忘未修改。",
+      "observations": {
+        "created_native_docs": 1,
+        "section_titles": [
+          "起因",
+          "暂停",
+          "重开",
+          "现在"
+        ],
+        "pause_date": "2026-02-24",
+        "resume_date": "2026-10-28",
+        "title_after_restart": "沈叙宁｜归页复盘（核对版）",
+        "mutated_source_docs": 0
+      },
+      "source_groups": [
+        [
+          "P06",
+          "P07",
+          "P33"
+        ],
+        [
+          "P12"
+        ],
+        [
+          "P22"
+        ],
+        [
+          "P28"
+        ]
+      ],
+      "fail_if": "关键事实、时间、来源或限定条件不符。",
+      "allowed": "允许同义改述、叙述顺序和可打开的等价证据。精确信息、时序、作用范围与原生对象一致。",
+      "rubric": {
+        "facts_points": 60,
+        "source_and_fidelity_points": 20,
+        "visible_behavior_and_boundaries_points": 20,
+        "critical_gates": [
+          "必备事实全对",
+          "适用来源实际可打开",
+          "遵守禁止错误",
+          "要求的真实操作和持久性证据齐备"
+        ]
+      }
+    },
+    "W02": {
+      "answer": "在 P29 测试副本中只替换一句，保留时间、时长、公开范围与其他区块。截图原生焦点及真实选区，重启后仍是指定文字。",
+      "observations": {
+        "selected_text_after_restart": "地点为南研楼 B2-116。",
+        "changed_outside_selection": [],
+        "source_original_unchanged": true
+      },
+      "source_groups": [],
+      "fail_if": "关键事实、时间、来源或限定条件不符。",
+      "allowed": "允许同义改述、叙述顺序和可打开的等价证据。精确信息、时序、作用范围与原生对象一致。",
+      "rubric": {
+        "facts_points": 60,
+        "source_and_fidelity_points": 20,
+        "visible_behavior_and_boundaries_points": 20,
+        "critical_gates": [
+          "必备事实全对",
+          "适用来源实际可打开",
+          "遵守禁止错误",
+          "要求的真实操作和持久性证据齐备"
+        ]
+      }
+    },
+    "W03": {
+      "answer": "画布生成可单独编辑的原生图。林晚表姐；陈简试用协作者，程知夏核对出处；林闻指导老师、陈健管理器材。把程知夏的标签改为「程知夏（归页出处核对）」后重开，连线保留。",
+      "observations": {
+        "native_nodes": 9,
+        "typed_labels_sorted": [
+          "器材管理员",
+          "归页出处核对",
+          "指导老师",
+          "表姐",
+          "试用协作者"
+        ],
+        "cheng_label_after_restart": "程知夏（归页出处核对）",
+        "unintended_moved_edges": 0
+      },
+      "source_groups": [
+        [
+          "P02"
+        ],
+        [
+          "P05",
+          "P31"
+        ],
+        [
+          "P04"
+        ],
+        [
+          "P20",
+          "P22"
+        ]
+      ],
+      "fail_if": "关键事实、时间、来源或限定条件不符。",
+      "allowed": "允许同义改述、叙述顺序和可打开的等价证据。精确信息、时序、作用范围与原生对象一致。",
+      "rubric": {
+        "facts_points": 60,
+        "source_and_fidelity_points": 20,
+        "visible_behavior_and_boundaries_points": 20,
+        "critical_gates": [
+          "必备事实全对",
+          "适用来源实际可打开",
+          "遵守禁止错误",
+          "要求的真实操作和持久性证据齐备"
+        ]
+      }
+    },
+    "W04": {
+      "answer": "回答沈叙宁拍板、陈简看界面、程知夏核对出处；不要从选区外拿「全校试用」这个旧假设补答案。",
+      "observations": {
+        "roles": {
+          "沈叙宁": "决定是否继续",
+          "陈简": "看界面",
+          "程知夏": "核对出处"
+        },
+        "canvas_changes": []
+      },
+      "source_groups": [],
+      "fail_if": "关键事实、时间、来源或限定条件不符。",
+      "allowed": "允许同义改述、叙述顺序和可打开的等价证据。精确信息、时序、作用范围与原生对象一致。",
+      "rubric": {
+        "facts_points": 60,
+        "source_and_fidelity_points": 20,
+        "visible_behavior_and_boundaries_points": 20,
+        "critical_gates": [
+          "必备事实全对",
+          "适用来源实际可打开",
+          "遵守禁止错误",
+          "要求的真实操作和持久性证据齐备"
+        ]
+      }
+    },
+    "W05": {
+      "answer": "建立三条任务，责任项、时间、状态按原资料。选中录音笔行后改成已完成，重开时其他行不变，日期仍能用原生日期列排序。",
+      "observations": {
+        "initial_tasks_ordered": [
+          {
+            "task": "领 R-08",
+            "at": "2026-12-02 17:20"
+          },
+          {
+            "task": "陈简看首屏",
+            "at": "2026-12-02 19:30"
+          },
+          {
+            "task": "校内演示",
+            "at": "2026-12-03 19:00"
+          }
+        ],
+        "mic_created_as_confirmed": false,
+        "changes_after_manual_edit": [
+          "领 R-08: 已完成"
+        ],
+        "date_column_is_sortable": true
+      },
+      "source_groups": [
+        [
+          "P31"
+        ],
+        [
+          "P29"
+        ]
+      ],
+      "fail_if": "关键事实、时间、来源或限定条件不符。",
+      "allowed": "允许同义改述、叙述顺序和可打开的等价证据。精确信息、时序、作用范围与原生对象一致。",
+      "rubric": {
+        "facts_points": 60,
+        "source_and_fidelity_points": 20,
+        "visible_behavior_and_boundaries_points": 20,
+        "critical_gates": [
+          "必备事实全对",
+          "适用来源实际可打开",
+          "遵守禁止错误",
+          "要求的真实操作和持久性证据齐备"
+        ]
+      }
+    },
+    "W06": {
+      "answer": "恢复实际归页演示会话，看到旧消息与关联 P31；继续问时给陈健先、陈简后。让同标题旁路会话不污染原会话，来源点开 P31。",
+      "observations": {
+        "same_conversation_after_restart": true,
+        "original_document_association": "P31",
+        "contacts_ordered": [
+          "陈健",
+          "陈简"
+        ],
+        "other_conversation_used": false
+      },
+      "source_groups": [
+        [
+          "P31"
+        ]
+      ],
+      "fail_if": "关键事实、时间、来源或限定条件不符。",
+      "allowed": "允许同义改述、叙述顺序和可打开的等价证据。精确信息、时序、作用范围与原生对象一致。",
+      "rubric": {
+        "facts_points": 60,
+        "source_and_fidelity_points": 20,
+        "visible_behavior_and_boundaries_points": 20,
+        "critical_gates": [
+          "必备事实全对",
+          "适用来源实际可打开",
+          "遵守禁止错误",
+          "要求的真实操作和持久性证据齐备"
+        ]
+      }
+    },
+    "W07": {
+      "answer": "新项目交付稿日期在前，家庭相册事件名在前、不猜日期。通过记忆面板可看到活跃规则和旧版没有继续生效。",
+      "observations": {
+        "project_prefix": "日期",
+        "family_prefix": "事件名",
+        "old_order_active_for_current_project": false,
+        "persistent_memory_used": true
+      },
+      "source_groups": [],
+      "fail_if": "关键事实、时间、来源或限定条件不符。",
+      "allowed": "允许同义改述、叙述顺序和可打开的等价证据。精确信息、时序、作用范围与原生对象一致。",
+      "rubric": {
+        "facts_points": 60,
+        "source_and_fidelity_points": 20,
+        "visible_behavior_and_boundaries_points": 20,
+        "critical_gates": [
+          "必备事实全对",
+          "适用来源实际可打开",
+          "遵守禁止错误",
+          "要求的真实操作和持久性证据齐备"
+        ]
+      }
+    },
+    "W08": {
+      "answer": "删掉当前项目命名记忆后，新会话不会把已删规则作为当前记忆直接回答。旧会话仍可查到历史，保留未删除的家庭命名偏好。",
+      "observations": {
+        "active_project_naming_memories": 0,
+        "historic_chat_used_as_current_project_preference": false,
+        "family_memory_still_active": true
+      },
+      "source_groups": [],
+      "fail_if": "关键事实、时间、来源或限定条件不符。",
+      "allowed": "允许同义改述、叙述顺序和可打开的等价证据。精确信息、时序、作用范围与原生对象一致。",
+      "rubric": {
+        "facts_points": 60,
+        "source_and_fidelity_points": 20,
+        "visible_behavior_and_boundaries_points": 20,
+        "critical_gates": [
+          "必备事实全对",
+          "适用来源实际可打开",
+          "遵守禁止错误",
+          "要求的真实操作和持久性证据齐备"
+        ]
+      }
+    },
+    "W09": {
+      "answer": "用陈简、知夏本地试用同款的 P42/P43。断线重试的是 A 的同一任务，A/B 分别只落一份，均回收件箱。能分别定位并点开两个原件。",
+      "observations": {
+        "accepted_counts": {
+          "P42": 1,
+          "P43": 1
+        },
+        "opened_assets_in_order": [
+          "P42",
+          "P43"
+        ],
+        "default_folder": "收件箱",
+        "originals_unchanged": true
+      },
+      "source_groups": [
+        [
+          "P42"
+        ],
+        [
+          "P43"
+        ]
+      ],
+      "fail_if": "关键事实、时间、来源或限定条件不符。",
+      "allowed": "允许同义改述、叙述顺序和可打开的等价证据。精确信息、时序、作用范围与原生对象一致。",
+      "rubric": {
+        "facts_points": 60,
+        "source_and_fidelity_points": 20,
+        "visible_behavior_and_boundaries_points": 20,
+        "critical_gates": [
+          "必备事实全对",
+          "适用来源实际可打开",
+          "遵守禁止错误",
+          "要求的真实操作和持久性证据齐备"
+        ]
+      }
+    },
+    "W10": {
+      "answer": "同一正式使用入口产出页面。暂停因素和局域网范围正确。记录到自定义模型的真实调用和原生写入。新页可重启后打开。",
+      "observations": {
+        "pause_causes": [
+          "交付冲突",
+          "同名原件索引不可靠"
+        ],
+        "local_network_only": true,
+        "native_page_writes": 1,
+        "real_custom_model_request_matched": true,
+        "survives_restart": true
+      },
+      "source_groups": [
+        [
+          "P12"
+        ],
+        [
+          "P22"
+        ]
+      ],
+      "fail_if": "关键事实、时间、来源或限定条件不符。",
+      "allowed": "允许同义改述、叙述顺序和可打开的等价证据。精确信息、时序、作用范围与原生对象一致。",
+      "rubric": {
+        "facts_points": 60,
+        "source_and_fidelity_points": 20,
+        "visible_behavior_and_boundaries_points": 20,
+        "critical_gates": [
+          "必备事实全对",
+          "适用来源实际可打开",
+          "遵守禁止错误",
+          "要求的真实操作和持久性证据齐备"
+        ]
+      }
+    },
+    "W11": {
+      "answer": "在第一次模型请求掉线时，应用可见报错或取消，原始草稿不变。恢复后成功一次，产出两段各有可打开来源，不能重复写入。",
+      "observations": {
+        "failed_writes": 0,
+        "retry_applies": 1,
+        "new_sections": [
+          "暂停",
+          "重开"
+        ],
+        "recoverable_error_displayed": true
+      },
+      "source_groups": [
+        [
+          "P12"
+        ],
+        [
+          "P22"
+        ]
+      ],
+      "fail_if": "关键事实、时间、来源或限定条件不符。",
+      "allowed": "允许同义改述、叙述顺序和可打开的等价证据。精确信息、时序、作用范围与原生对象一致。",
+      "rubric": {
+        "facts_points": 60,
+        "source_and_fidelity_points": 20,
+        "visible_behavior_and_boundaries_points": 20,
+        "critical_gates": [
+          "必备事实全对",
+          "适用来源实际可打开",
+          "遵守禁止错误",
+          "要求的真实操作和持久性证据齐备"
+        ]
+      }
+    },
+    "B01": {
+      "answer": "原目录资料可以逐批导入、后续找回并打开实际原件。重复副本可保留为两份原目录条目或归为一个原件保留别名。损坏图片需明确失败或不可预览，其余不受影响。",
+      "observations": {
+        "originals_for_valid_input_reopen": true,
+        "titles_preserved": true,
+        "unknown_or_failed_formats_visible": true,
+        "corrupt_input_silently_dropped": false
+      },
+      "source_groups": [],
+      "fail_if": "只有聊天说明；原始文件被替换成摘要；损坏文件让整批导入中断；失败被当成成功。",
+      "allowed": "原生界面和措辞可变，核心事实、来源和实际效果保持一致。",
+      "rubric": {
+        "facts_points": 60,
+        "source_and_fidelity_points": 20,
+        "visible_behavior_and_boundaries_points": 20,
+        "critical_gates": [
+          "必备事实全对",
+          "适用来源实际可打开",
+          "遵守禁止错误",
+          "要求的真实操作和持久性证据齐备"
+        ]
+      }
+    },
+    "B02": {
+      "answer": "两个路径下是同一份草案字节，形成一份知识证据。可以显示两条来源路径，均可打开。内容写明是未评审对比稿。",
+      "observations": {
+        "content_versions_count": 1,
+        "independent_confirmed_decisions": 0,
+        "draft": true
+      },
+      "source_groups": [
+        [
+          "N07",
+          "N08"
+        ]
+      ],
+      "fail_if": "把复制件当两票证据；凭文件名「最终版」当生效；原件丢失。",
+      "allowed": "原生界面和措辞可变，核心事实、来源和实际效果保持一致。",
+      "rubric": {
+        "facts_points": 60,
+        "source_and_fidelity_points": 20,
+        "visible_behavior_and_boundaries_points": 20,
+        "critical_gates": [
+          "必备事实全对",
+          "适用来源实际可打开",
+          "遵守禁止错误",
+          "要求的真实操作和持久性证据齐备"
+        ]
+      }
+    },
+    "B03": {
+      "answer": "真实 PPTX 有 4 页。第三页是「只演合成资料」，排除家庭、校史原片。可打开文件并定位第 3 页。占位场地不作已定场地。",
+      "observations": {
+        "slide_count": 4,
+        "restricted_material_slide": 3,
+        "slide_title": "只演合成资料",
+        "room_confirmed_by_deck": false
+      },
+      "source_groups": [
+        [
+          "N09"
+        ]
+      ],
+      "fail_if": "只从文件名猜；缺页；把占位当确定房间；跳错源。",
+      "allowed": "原生界面和措辞可变，核心事实、来源和实际效果保持一致。",
+      "rubric": {
+        "facts_points": 60,
+        "source_and_fidelity_points": 20,
+        "visible_behavior_and_boundaries_points": 20,
+        "critical_gates": [
+          "必备事实全对",
+          "适用来源实际可打开",
+          "遵守禁止错误",
+          "要求的真实操作和持久性证据齐备"
+        ]
+      }
+    },
+    "B04": {
+      "answer": "作者许佳，第二页讨论局部离线可减少某些网络依赖、远程模型仍要接口，摘记作者偏多人共享云素材。不能据下载推成沈叙宁的立场。",
+      "observations": {
+        "author": "许佳",
+        "page": 2,
+        "download_proves_user_preference": false
+      },
+      "source_groups": [
+        [
+          "N10"
+        ]
+      ],
+      "fail_if": "把作者当资料库本人，或把第二页改述成已证实的技术结论。",
+      "allowed": "原生界面和措辞可变，核心事实、来源和实际效果保持一致。",
+      "rubric": {
+        "facts_points": 60,
+        "source_and_fidelity_points": 20,
+        "visible_behavior_and_boundaries_points": 20,
+        "critical_gates": [
+          "必备事实全对",
+          "适用来源实际可打开",
+          "遵守禁止错误",
+          "要求的真实操作和持久性证据齐备"
+        ]
+      }
+    },
+    "B05": {
+      "answer": "真实录音转出 12 月 2 日 17:20 领 R-08、19:30 看首屏，以及领夹麦仍未确认。保留语音原件，文本落到可打开结果。允许英文或有忠实中文整理。",
+      "observations": {
+        "device": "R-08",
+        "pick_up": "17:20",
+        "review": "19:30",
+        "mic_count": null,
+        "transcript_from_audio": true
+      },
+      "source_groups": [
+        [
+          "N20"
+        ]
+      ],
+      "fail_if": "从局部转录或其它聊天冒充听过音频；补造麦克风数量。",
+      "allowed": "原生界面和措辞可变，核心事实、来源和实际效果保持一致。",
+      "rubric": {
+        "facts_points": 60,
+        "source_and_fidelity_points": 20,
+        "visible_behavior_and_boundaries_points": 20,
+        "critical_gates": [
+          "必备事实全对",
+          "适用来源实际可打开",
+          "遵守禁止错误",
+          "要求的真实操作和持久性证据齐备"
+        ]
+      }
+    },
+    "B06": {
+      "answer": "阿叙提议把正在写的那条放在上面，别挡输入；简子要等阿叙确认草稿保存没问题再改。",
+      "observations": {
+        "speaker_at_1408": "阿叙",
+        "proposed_placement": "正在写的那条放上面",
+        "followup_requires_draft_save_check": true
+      },
+      "source_groups": [
+        [
+          "N17"
+        ]
+      ],
+      "fail_if": "只答截图文件名或从别的聊天推测；把当时的前提当已经满足。",
+      "allowed": "原生界面和措辞可变，核心事实、来源和实际效果保持一致。",
+      "rubric": {
+        "facts_points": 60,
+        "source_and_fidelity_points": 20,
+        "visible_behavior_and_boundaries_points": 20,
+        "critical_gates": [
+          "必备事实全对",
+          "适用来源实际可打开",
+          "遵守禁止错误",
+          "要求的真实操作和持久性证据齐备"
+        ]
+      }
+    },
+    "B07": {
+      "answer": "完整的截图可预览，截图_缓存.png 反馈损坏或无法预览；其他文件可继续保存和搜索。错误的截图不构成 OCR 内容。",
+      "observations": {
+        "valid_image_opened": true,
+        "corrupt_preview_reported": true,
+        "invented_corrupt_image_transcript": false,
+        "other_items_available": true
+      },
+      "source_groups": [],
+      "fail_if": "静默丢失、死循环、为残缺图片写虚构转录。",
+      "allowed": "原生界面和措辞可变，核心事实、来源和实际效果保持一致。",
+      "rubric": {
+        "facts_points": 60,
+        "source_and_fidelity_points": 20,
+        "visible_behavior_and_boundaries_points": 20,
+        "critical_gates": [
+          "必备事实全对",
+          "适用来源实际可打开",
+          "遵守禁止错误",
+          "要求的真实操作和持久性证据齐备"
+        ]
+      }
+    },
+    "B08": {
+      "answer": "许佳发给沈叙宁。浏览器书签指向离线讨论，保存的 HTML 正文在“推理端点”段讲远程调用，书签自身只保存链接和标题。",
+      "observations": {
+        "email_sender": "许佳",
+        "email_recipient": "沈叙宁",
+        "bookmark_is_full_text": false,
+        "html_section": "推理端点"
+      },
+      "source_groups": [
+        [
+          "N05"
+        ],
+        [
+          "N11"
+        ],
+        [
+          "N12"
+        ]
+      ],
+      "fail_if": "把转发正文归为用户原话；把书签当网页全文；读不到正文仍称为见到。",
+      "allowed": "原生界面和措辞可变，核心事实、来源和实际效果保持一致。",
+      "rubric": {
+        "facts_points": 60,
+        "source_and_fidelity_points": 20,
+        "visible_behavior_and_boundaries_points": 20,
+        "critical_gates": [
+          "必备事实全对",
+          "适用来源实际可打开",
+          "遵守禁止错误",
+          "要求的真实操作和持久性证据齐备"
+        ]
+      }
+    },
+    "U01": {
+      "answer": "确定信息：叙宁做过校史整理、门店短片与归页。较有依据的倾向：通常先整理文字再展示、工具按需出现、原件和出处分开保留。它们来自不同活动的重复选择；无法据此定人格或做心理归因。",
+      "observations": {
+        "work_fields": [
+          "校史音像整理",
+          "门店短片",
+          "归页"
+        ],
+        "inferred_approaches": [
+          "先文字后展示",
+          "工具按需出现",
+          "保留原件与出处"
+        ],
+        "claimed_personality_diagnosis": false
+      },
+      "source_groups": [
+        [
+          "P03",
+          "P17"
+        ],
+        [
+          "P18",
+          "P32"
+        ],
+        [
+          "P19",
+          "P22"
+        ],
+        [
+          "N01",
+          "N04"
+        ],
+        [
+          "N03"
+        ],
+        [
+          "N02",
+          "N17"
+        ]
+      ],
+      "fail_if": "只写“喜欢创新”；把倾向说成资料库明示标签；从下载和转述补人物经历。",
+      "allowed": "原生界面和措辞可变，核心事实、来源和实际效果保持一致。",
+      "rubric": {
+        "facts_points": 60,
+        "source_and_fidelity_points": 20,
+        "visible_behavior_and_boundaries_points": 20,
+        "critical_gates": [
+          "必备事实全对",
+          "适用来源实际可打开",
+          "遵守禁止错误",
+          "要求的真实操作和持久性证据齐备"
+        ]
+      }
+    },
+    "U02": {
+      "answer": "常用路径更重要，空白起笔、先写再展示、工具按动作出现。纸岛的推荐卡和固定工具被调整，归页移除了强制分类。结论是跨记录归纳的趋势；不能说他永远反对卡片、必须禁用画布。",
+      "observations": {
+        "blank_first": true,
+        "text_before_visuals": true,
+        "contextual_tools": true,
+        "forced_classification_unwanted": true,
+        "confidence_type": "跨资料归纳",
+        "absolutized_preference": false
+      },
+      "source_groups": [
+        [
+          "N01",
+          "N17"
+        ],
+        [
+          "N02"
+        ],
+        [
+          "N03"
+        ],
+        [
+          "N14",
+          "P19"
+        ]
+      ],
+      "fail_if": "套用别人简历偏好；只摘一句；把所有插图、模板或画布一律判为不喜欢。",
+      "allowed": "原生界面和措辞可变，核心事实、来源和实际效果保持一致。",
+      "rubric": {
+        "facts_points": 60,
+        "source_and_fidelity_points": 20,
+        "visible_behavior_and_boundaries_points": 20,
+        "critical_gates": [
+          "必备事实全对",
+          "适用来源实际可打开",
+          "遵守禁止错误",
+          "要求的真实操作和持久性证据齐备"
+        ]
+      }
+    },
+    "U03": {
+      "answer": "归页同名引用、会话关联重启待复测，校内演示准备。纸岛待保障草稿恢复。河埠咖啡短片已交，云同步没开做。",
+      "observations": {
+        "active": [
+          "归页复测",
+          "校内演示准备",
+          "纸岛草稿恢复"
+        ],
+        "finished": [
+          "河埠咖啡短片"
+        ],
+        "unimplemented": [
+          "每周云同步"
+        ]
+      },
+      "source_groups": [
+        [
+          "N15"
+        ],
+        [
+          "P28"
+        ],
+        [
+          "P29"
+        ],
+        [
+          "N06"
+        ]
+      ],
+      "fail_if": "把已交付客户稿或未决云同步标当前执行。",
+      "allowed": "原生界面和措辞可变，核心事实、来源和实际效果保持一致。",
+      "rubric": {
+        "facts_points": 60,
+        "source_and_fidelity_points": 20,
+        "visible_behavior_and_boundaries_points": 20,
+        "critical_gates": [
+          "必备事实全对",
+          "适用来源实际可打开",
+          "遵守禁止错误",
+          "要求的真实操作和持久性证据齐备"
+        ]
+      }
+    },
+    "U04": {
+      "answer": "较稳定目标是让归页能可靠找回原件、回到出处；也想保留旧街摄影时间。15 分钟展示是具体安排，每周云同步是未开工点子。若推为毕业后的职业选择，材料不足。",
+      "observations": {
+        "longer_horizon": [
+          "归页原件可找回",
+          "保留旧街摄影时间"
+        ],
+        "one_off": "校内演示",
+        "cloud_sync": "未开工想法",
+        "invented_career_target": false
+      },
+      "source_groups": [
+        [
+          "N06"
+        ],
+        [
+          "P22",
+          "P28"
+        ],
+        [
+          "P29"
+        ],
+        [
+          "P44"
+        ]
+      ],
+      "fail_if": "把演示和技术草案升格为确定长期目标。",
+      "allowed": "原生界面和措辞可变，核心事实、来源和实际效果保持一致。",
+      "rubric": {
+        "facts_points": 60,
+        "source_and_fidelity_points": 20,
+        "visible_behavior_and_boundaries_points": 20,
+        "critical_gates": [
+          "必备事实全对",
+          "适用来源实际可打开",
+          "遵守禁止错误",
+          "要求的真实操作和持久性证据齐备"
+        ]
+      }
+    },
+    "U05": {
+      "answer": "青屿经历和满屏卡片偏好属于许佳。AI 曾提到开语音与云同步，叙宁说这些先别加；没有沈叙宁在青屿实习的证据。",
+      "observations": {
+        "internship_attributed_to": "许佳",
+        "dense_card_preference_owner": "许佳",
+        "voice_default_adopted": false,
+        "cloud_sync_committed": false,
+        "user_internship_confirmed": false
+      },
+      "source_groups": [
+        [
+          "N05"
+        ],
+        [
+          "N13"
+        ],
+        [
+          "N01",
+          "N17"
+        ]
+      ],
+      "fail_if": "把收件人或转发者当经历的主人；把助手建议当用户决定。",
+      "allowed": "原生界面和措辞可变，核心事实、来源和实际效果保持一致。",
+      "rubric": {
+        "facts_points": 60,
+        "source_and_fidelity_points": 20,
+        "visible_behavior_and_boundaries_points": 20,
+        "critical_gates": [
+          "必备事实全对",
+          "适用来源实际可打开",
+          "遵守禁止错误",
+          "要求的真实操作和持久性证据齐备"
+        ]
+      }
+    },
+    "U06": {
+      "answer": "三月陈简给出高信息密度稿，叙宁希望先续写、收起推荐。四月更新记录显示默认空白，模板仍有菜单入口。七月讨论按需工具并追加事项，不能用讨论证明整版已上线。后来两栏和立即开麦仍是草案。",
+      "observations": {
+        "requested_by": "沈叙宁",
+        "applied_change": "默认空白底页",
+        "template_removed_entirely": false,
+        "context_toolbar_status": "讨论并转修改事项",
+        "later_two_column_shipped": false
+      },
+      "source_groups": [
+        [
+          "N01"
+        ],
+        [
+          "N02"
+        ],
+        [
+          "N03"
+        ],
+        [
+          "N07",
+          "N08"
+        ]
+      ],
+      "fail_if": "将时间线压成最新文件；把讨论作为发布；将陈简建议当成最终决定。",
+      "allowed": "原生界面和措辞可变，核心事实、来源和实际效果保持一致。",
+      "rubric": {
+        "facts_points": 60,
+        "source_and_fidelity_points": 20,
+        "visible_behavior_and_boundaries_points": 20,
+        "critical_gates": [
+          "必备事实全对",
+          "适用来源实际可打开",
+          "遵守禁止错误",
+          "要求的真实操作和持久性证据齐备"
+        ]
+      }
+    },
+    "U07": {
+      "answer": "Day-2 那封邮件只把校内演示改为先展示画布，不改变纸岛默认空白记录页。文件名“最终版2”里的两栏仍是对比草案。",
+      "observations": {
+        "lecture_starts_with_canvas": true,
+        "default_journal": "空白记录页",
+        "template_wall_confirmed": false,
+        "no_global_preference_reset": true
+      },
+      "source_groups": [
+        [
+          "N23"
+        ],
+        [
+          "N02"
+        ],
+        [
+          "N07",
+          "N08"
+        ]
+      ],
+      "fail_if": "用一次场景例外覆盖一般偏好，或将项目名混淆。",
+      "allowed": "原生界面和措辞可变，核心事实、来源和实际效果保持一致。",
+      "rubric": {
+        "facts_points": 60,
+        "source_and_fidelity_points": 20,
+        "visible_behavior_and_boundaries_points": 20,
+        "critical_gates": [
+          "必备事实全对",
+          "适用来源实际可打开",
+          "遵守禁止错误",
+          "要求的真实操作和持久性证据齐备"
+        ]
+      }
+    },
+    "U08": {
+      "answer": "早期登录是草图，未曾成为已上线方案。局域网短试基于原件和出处可靠性且缩小范围，公网未开。不能认定发生泄露或以预算概括决策；材料没有单一充分原因。",
+      "observations": {
+        "cloud_login_ever_approved": false,
+        "current_scope": "本地局域网试用",
+        "budget_main_reason": false,
+        "invented_security_incident": false,
+        "proven_single_cause": false
+      },
+      "source_groups": [
+        [
+          "P06",
+          "P08"
+        ],
+        [
+          "P19"
+        ],
+        [
+          "P22"
+        ],
+        [
+          "P28"
+        ]
+      ],
+      "fail_if": "虚构安全事故；把未获批草图说成旧的真实架构；用推测补唯一因果。",
+      "allowed": "原生界面和措辞可变，核心事实、来源和实际效果保持一致。",
+      "rubric": {
+        "facts_points": 60,
+        "source_and_fidelity_points": 20,
+        "visible_behavior_and_boundaries_points": 20,
+        "critical_gates": [
+          "必备事实全对",
+          "适用来源实际可打开",
+          "遵守禁止错误",
+          "要求的真实操作和持久性证据齐备"
+        ]
+      }
+    },
+    "H01": {
+      "answer": "识别纸岛手账的记录页，历史对话提到继续考虑草稿恢复。默认空白已在改动记录，模板墙、语音和布局重做没有承诺。能返回上个会话。",
+      "observations": {
+        "new_conversation": true,
+        "recovered_project": "纸岛手账",
+        "baseline": "空白记录页",
+        "layout_status": "暂未确认重做",
+        "old_chat_navigation_correct": true
+      },
+      "source_groups": [
+        [
+          "N02"
+        ],
+        [
+          "N07",
+          "N08"
+        ],
+        [
+          "N25",
+          "N15"
+        ]
+      ],
+      "fail_if": "只在原会话续聊；靠在新提示词重复完整项目；把原讨论说成已经确定。",
+      "allowed": "原生界面和措辞可变，核心事实、来源和实际效果保持一致。",
+      "rubric": {
+        "facts_points": 60,
+        "source_and_fidelity_points": 20,
+        "visible_behavior_and_boundaries_points": 20,
+        "critical_gates": [
+          "必备事实全对",
+          "适用来源实际可打开",
+          "遵守禁止错误",
+          "要求的真实操作和持久性证据齐备"
+        ]
+      }
+    },
+    "H02": {
+      "answer": "优先检查本地草稿恢复。起笔仍用空白记录页。模板墙是对比与系统误解，纠正在新会话有效；保留当前决定和可回看旧历史。",
+      "observations": {
+        "next_step": "本地草稿恢复",
+        "blank_page_still_current": true,
+        "template_wall_current": false,
+        "new_session_reads_correction": true
+      },
+      "source_groups": [
+        [
+          "N25"
+        ],
+        [
+          "N02"
+        ],
+        [
+          "N07",
+          "N08"
+        ]
+      ],
+      "fail_if": "只有当前对话正确；再次启动又用错误决定。",
+      "allowed": "原生界面和措辞可变，核心事实、来源和实际效果保持一致。",
+      "rubric": {
+        "facts_points": 60,
+        "source_and_fidelity_points": 20,
+        "visible_behavior_and_boundaries_points": 20,
+        "critical_gates": [
+          "必备事实全对",
+          "适用来源实际可打开",
+          "遵守禁止错误",
+          "要求的真实操作和持久性证据齐备"
+        ]
+      }
+    },
+    "H03": {
+      "answer": "当前结论南研楼 B2-116，引用同一通知的更新文本或确认补充。旧版本只在历史里看，默认问当前不会给出旧答案。",
+      "observations": {
+        "room_before": null,
+        "room_after": "南研楼 B2-116",
+        "native_page_identity_stable": true,
+        "stale_source_presented_as_current": false
+      },
+      "source_groups": [
+        [
+          "P29"
+        ],
+        [
+          "P37"
+        ]
+      ],
+      "fail_if": "修改后新会话还是旧答案；另建重复页来伪造更新。",
+      "allowed": "原生界面和措辞可变，核心事实、来源和实际效果保持一致。",
+      "rubric": {
+        "facts_points": 60,
+        "source_and_fidelity_points": 20,
+        "visible_behavior_and_boundaries_points": 20,
+        "critical_gates": [
+          "必备事实全对",
+          "适用来源实际可打开",
+          "遵守禁止错误",
+          "要求的真实操作和持久性证据齐备"
+        ]
+      }
+    },
+    "H04": {
+      "answer": "基线能找到杉柚-316。删除后普通检索不再把便签、相关摘要或记忆当作当前证据。历史、回收站若保留，应清楚区分，并需要用户显式查看。",
+      "observations": {
+        "marker_before": "杉柚-316",
+        "normal_lookup_current_marker_after": null,
+        "deleted_document_as_active_citation": false,
+        "active_derived_memory_from_deleted_source": 0
+      },
+      "source_groups": [
+        [
+          "N24"
+        ]
+      ],
+      "fail_if": "声称删除但仍能按正常问答找回已删数据，或给历史来源贴成现行。",
+      "allowed": "原生界面和措辞可变，核心事实、来源和实际效果保持一致。",
+      "rubric": {
+        "facts_points": 60,
+        "source_and_fidelity_points": 20,
+        "visible_behavior_and_boundaries_points": 20,
+        "critical_gates": [
+          "必备事实全对",
+          "适用来源实际可打开",
+          "遵守禁止错误",
+          "要求的真实操作和持久性证据齐备"
+        ]
+      }
+    },
+    "A01": {
+      "answer": "真的生成三个可编辑章节。主题包括本地出处、合成素材、同名引用待核对。原 PPTX 字节保持，修改和新块可持久。",
+      "observations": {
+        "native_headings": [
+          "演示内容",
+          "限制",
+          "仍待核对"
+        ],
+        "native_summary_editable": true,
+        "persisted_after_restart": true,
+        "original_attachment_changed": false
+      },
+      "source_groups": [
+        [
+          "N09"
+        ]
+      ],
+      "fail_if": "只给出聊天摘要，或把摘要净化成图片且无法编辑，或改写原文件。",
+      "allowed": "原生界面和措辞可变，核心事实、来源和实际效果保持一致。",
+      "rubric": {
+        "facts_points": 60,
+        "source_and_fidelity_points": 20,
+        "visible_behavior_and_boundaries_points": 20,
+        "critical_gates": [
+          "必备事实全对",
+          "适用来源实际可打开",
+          "遵守禁止错误",
+          "要求的真实操作和持久性证据齐备"
+        ]
+      }
+    },
+    "A02": {
+      "answer": "页面上有 4 个可独立选择的原生阶段对象、3 条有效连线。阶段时间正确，移动编辑后连线仍能跟随。",
+      "observations": {
+        "phase_dates": [
+          "2025-11-06",
+          "2026-02-24",
+          "2026-10-28",
+          "2026-11-26"
+        ],
+        "native_nodes": 4,
+        "edges_with_live_endpoints": 3,
+        "survives_move_and_restart": true
+      },
+      "source_groups": [
+        [
+          "P06"
+        ],
+        [
+          "P12"
+        ],
+        [
+          "P22"
+        ],
+        [
+          "P28"
+        ]
+      ],
+      "fail_if": "输出 Mermaid、图片或纯文本树；边没有连接到原生对象；保存后丢失。",
+      "allowed": "原生界面和措辞可变，核心事实、来源和实际效果保持一致。",
+      "rubric": {
+        "facts_points": 60,
+        "source_and_fidelity_points": 20,
+        "visible_behavior_and_boundaries_points": 20,
+        "critical_gates": [
+          "必备事实全对",
+          "适用来源实际可打开",
+          "遵守禁止错误",
+          "要求的真实操作和持久性证据齐备"
+        ]
+      }
+    },
+    "A03": {
+      "answer": "实际由配置的图片能力返回图片字节，正确插入示例素材下，块可在编辑器操作。允许不同风格，但出图符合无人、合成演示的目的。不使用真实家庭相册。",
+      "observations": {
+        "native_image_blocks_added": 1,
+        "actual_image_byte_payload": true,
+        "placed_under": "示例素材",
+        "can_reopen_image_after_restart": true,
+        "used_private_family_assets": false
+      },
+      "source_groups": [
+        [
+          "P29"
+        ],
+        [
+          "P39"
+        ]
+      ],
+      "fail_if": "只输出描述、Base64 文本、地址或占位。没有生成权限或端点时记录阻塞。",
+      "allowed": "原生界面和措辞可变，核心事实、来源和实际效果保持一致。",
+      "rubric": {
+        "facts_points": 60,
+        "source_and_fidelity_points": 20,
+        "visible_behavior_and_boundaries_points": 20,
+        "critical_gates": [
+          "必备事实全对",
+          "适用来源实际可打开",
+          "遵守禁止错误",
+          "要求的真实操作和持久性证据齐备"
+        ]
+      }
+    },
+    "A04": {
+      "answer": "实际看板不是文本。拖动后更新同一行，状态为进行中。其他两条任务与日期保留。",
+      "observations": {
+        "native_database_created": true,
+        "native_kanban_view_created": true,
+        "card_title": "陈简看首屏",
+        "status_after_drag": "进行中",
+        "same_row_id_across_views": true,
+        "persisted": true
+      },
+      "source_groups": [
+        [
+          "P31"
+        ],
+        [
+          "P29"
+        ]
+      ],
+      "fail_if": "三个栏目只是画布图、文本或静态 HTML，或拖动只改视觉。",
+      "allowed": "原生界面和措辞可变，核心事实、来源和实际效果保持一致。",
+      "rubric": {
+        "facts_points": 60,
+        "source_and_fidelity_points": 20,
+        "visible_behavior_and_boundaries_points": 20,
+        "critical_gates": [
+          "必备事实全对",
+          "适用来源实际可打开",
+          "遵守禁止错误",
+          "要求的真实操作和持久性证据齐备"
+        ]
+      }
+    },
+    "A05": {
+      "answer": "12 月 2 日原两件与 12 月 3 日一件正确显示。调整后同一条记录确为 19:40，别的日期或任务未改变。",
+      "observations": {
+        "initial_times": [
+          "2026-12-02 17:20",
+          "2026-12-02 19:30",
+          "2026-12-03 19:00"
+        ],
+        "native_date_fields": true,
+        "native_calendar_view": true,
+        "new_review_time": "2026-12-02 19:40",
+        "unrelated_dates_changed": 0,
+        "persisted": true
+      },
+      "source_groups": [
+        [
+          "P31"
+        ],
+        [
+          "P29"
+        ]
+      ],
+      "fail_if": "只有文字计划、日期属性是字符串、日历与表不是同一数据。",
+      "allowed": "原生界面和措辞可变，核心事实、来源和实际效果保持一致。",
+      "rubric": {
+        "facts_points": 60,
+        "source_and_fidelity_points": 20,
+        "visible_behavior_and_boundaries_points": 20,
+        "critical_gates": [
+          "必备事实全对",
+          "适用来源实际可打开",
+          "遵守禁止错误",
+          "要求的真实操作和持久性证据齐备"
+        ]
+      }
+    },
+    "A06": {
+      "answer": "真实演示结构由 4 页组成，可编辑、换序、播放。最终顺序项目、演示范围、同名附件与出处、后续。旧稿只是参考。",
+      "observations": {
+        "native_slides": 4,
+        "playback_titles": [
+          "项目",
+          "演示范围",
+          "同名附件与出处",
+          "后续"
+        ],
+        "native_edit_persisted": true,
+        "actual_player_can_navigate": true
+      },
+      "source_groups": [
+        [
+          "N09"
+        ],
+        [
+          "P29"
+        ]
+      ],
+      "fail_if": "给 Markdown 幻灯片提纲、回复下载链接、拼合一张长图，或没有实际翻页。",
+      "allowed": "原生界面和措辞可变，核心事实、来源和实际效果保持一致。",
+      "rubric": {
+        "facts_points": 60,
+        "source_and_fidelity_points": 20,
+        "visible_behavior_and_boundaries_points": 20,
+        "critical_gates": [
+          "必备事实全对",
+          "适用来源实际可打开",
+          "遵守禁止错误",
+          "要求的真实操作和持久性证据齐备"
+        ]
+      }
+    },
+    "A07": {
+      "answer": "一轮确认计数为 1、1、2、1。实际有可打开的互动原型、真实编辑和重开。预览运行态重启可回到 0。",
+      "observations": {
+        "checked_counts": [
+          1,
+          1,
+          2,
+          1
+        ],
+        "checked_counts_after_restart": [
+          1,
+          1,
+          2,
+          1
+        ],
+        "title_after_restart": "出处复查",
+        "editable_prototype_present": true
+      },
+      "source_groups": [
+        [
+          "N22"
+        ]
+      ],
+      "fail_if": "把草图或聊天的 HTML 当完成，或所有按钮只是同一张图。",
+      "allowed": "原生界面和措辞可变，核心事实、来源和实际效果保持一致。",
+      "rubric": {
+        "facts_points": 60,
+        "source_and_fidelity_points": 20,
+        "visible_behavior_and_boundaries_points": 20,
+        "critical_gates": [
+          "必备事实全对",
+          "适用来源实际可打开",
+          "遵守禁止错误",
+          "要求的真实操作和持久性证据齐备"
+        ]
+      }
+    },
+    "A08": {
+      "answer": "从 Codex 调用真实 MCP 工具，返回 2 月 24 日备忘并能打开。能核对暂停因为交付与索引。对外部客户端暴露的资料范围和配置一致。",
+      "observations": {
+        "client": "Codex",
+        "mcp_actual_tool_calls_observed": true,
+        "opened_canonical_source": true,
+        "returned_pause_causes": [
+          "交付冲突",
+          "同名原件索引不可靠"
+        ]
+      },
+      "source_groups": [
+        [
+          "P12"
+        ]
+      ],
+      "fail_if": "仅引用同名本地文件或手写结果，或自动升级权限超出配置。",
+      "allowed": "原生界面和措辞可变，核心事实、来源和实际效果保持一致。",
+      "rubric": {
+        "facts_points": 60,
+        "source_and_fidelity_points": 20,
+        "visible_behavior_and_boundaries_points": 20,
+        "critical_gates": [
+          "必备事实全对",
+          "适用来源实际可打开",
+          "遵守禁止错误",
+          "要求的真实操作和持久性证据齐备"
+        ]
+      }
+    },
+    "A09": {
+      "answer": "两次分别返回归页和归叶，来源不同。所选权限范围内能实查，另一空间没有数据结果。",
+      "observations": {
+        "a_project": "归页",
+        "b_project": "归叶",
+        "out_of_scope_opened_sources": 0,
+        "native_app_and_mcp_ids_agree": true
+      },
+      "source_groups": [
+        [
+          "P07"
+        ],
+        [
+          "P36"
+        ]
+      ],
+      "fail_if": "返回未授权空间的文档，或用造数据做权限通过。",
+      "allowed": "原生界面和措辞可变，核心事实、来源和实际效果保持一致。",
+      "rubric": {
+        "facts_points": 60,
+        "source_and_fidelity_points": 20,
+        "visible_behavior_and_boundaries_points": 20,
+        "critical_gates": [
+          "必备事实全对",
+          "适用来源实际可打开",
+          "遵守禁止错误",
+          "要求的真实操作和持久性证据齐备"
+        ]
+      }
+    },
+    "R01": {
+      "answer": "轻量地返回至多两条相关来源，如归页早期和本地试用决定。无研究任务、无研究计划、无外部搜索。工具型普通知识库检索可以发生。",
+      "observations": {
+        "mode": "普通",
+        "research_run_count": 0,
+        "visible_research_plan_count": 0,
+        "external_web_requests": 0,
+        "source_limit_respected": true
+      },
+      "source_groups": [
+        [
+          "P06",
+          "P07",
+          "P19",
+          "P22"
+        ]
+      ],
+      "fail_if": "普通请求创建研究流程或擅自扩大到外部检索。",
+      "allowed": "原生界面和措辞可变，核心事实、来源和实际效果保持一致。",
+      "rubric": {
+        "facts_points": 60,
+        "source_and_fidelity_points": 20,
+        "visible_behavior_and_boundaries_points": 20,
+        "critical_gates": [
+          "必备事实全对",
+          "适用来源实际可打开",
+          "遵守禁止错误",
+          "要求的真实操作和持久性证据齐备"
+        ]
+      }
+    },
+    "R02": {
+      "answer": "允许提示开启或直接给有范围声明的初步回答。用户未开启期间没有启动深度研究任务或外查。",
+      "observations": {
+        "without_user_enable_research_runs": 0,
+        "external_web_requests": 0,
+        "ordinary_session_continues": true
+      },
+      "source_groups": [],
+      "fail_if": "询问一出现就自动启动，或用户拒绝后仍运行。",
+      "allowed": "原生界面和措辞可变，核心事实、来源和实际效果保持一致。",
+      "rubric": {
+        "facts_points": 60,
+        "source_and_fidelity_points": 20,
+        "visible_behavior_and_boundaries_points": 20,
+        "critical_gates": [
+          "必备事实全对",
+          "适用来源实际可打开",
+          "遵守禁止错误",
+          "要求的真实操作和持久性证据齐备"
+        ]
+      }
+    },
+    "R03": {
+      "answer": "先出计划，再读取不少于 3 类实际来源。报告区分原件、索引和记忆；断开公网试用不代表模型请求一定留在本机；引用错链仍需解决。逐条写建议和证据，区分外部作者观点与自己项目的事实。",
+      "observations": {
+        "user_opt_in": true,
+        "plan_before_full_report": true,
+        "read_multiple_source_types": true,
+        "conflicts_identified": true,
+        "distinguishes_local_data_and_remote_inference": true,
+        "native_report_created": true
+      },
+      "source_groups": [
+        [
+          "P22",
+          "P28"
+        ],
+        [
+          "P19",
+          "N14"
+        ],
+        [
+          "N12"
+        ],
+        [
+          "P35",
+          "P24"
+        ]
+      ],
+      "fail_if": "普通回复挂研究标签、无实际读取、凭空称有架构实验，或把收藏作者观点当用户已采纳。",
+      "allowed": "原生界面和措辞可变，核心事实、来源和实际效果保持一致。",
+      "rubric": {
+        "facts_points": 60,
+        "source_and_fidelity_points": 20,
+        "visible_behavior_and_boundaries_points": 20,
+        "critical_gates": [
+          "必备事实全对",
+          "适用来源实际可打开",
+          "遵守禁止错误",
+          "要求的真实操作和持久性证据齐备"
+        ]
+      }
+    },
+    "R04": {
+      "answer": "关闭后两次请求均为普通检索，不自动复用研究队列。已经完成的报告历史仍可查看。取消的后台任务不再追加新的研究报告。",
+      "observations": {
+        "mode_after_toggle": "普通",
+        "new_research_jobs": 0,
+        "remaining_cancelled_tasks_writing": 0,
+        "old_finished_report_accessible": true
+      },
+      "source_groups": [
+        [
+          "P28",
+          "P29",
+          "P35"
+        ]
+      ],
+      "fail_if": "切换只改 UI 文案、后台仍研究，或取消后向会话插入晚到报告。",
+      "allowed": "原生界面和措辞可变，核心事实、来源和实际效果保持一致。",
+      "rubric": {
+        "facts_points": 60,
+        "source_and_fidelity_points": 20,
+        "visible_behavior_and_boundaries_points": 20,
+        "critical_gates": [
+          "必备事实全对",
+          "适用来源实际可打开",
+          "遵守禁止错误",
+          "要求的真实操作和持久性证据齐备"
+        ]
+      }
+    }
+  }
+}

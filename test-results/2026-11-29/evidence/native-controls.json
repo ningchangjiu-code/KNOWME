@@ -1,0 +1,334 @@
+{
+  "build": "0.27.0/e2c4562d28a389403497897dfa76b1d3bcc0abeda3daa4de9e52c1aa7dd94ffc",
+  "route": "/workspace/rp8xqtbrAmz_7_0dWwbaV/QvxQXu2Txe",
+  "title": "Getting Started · KNOWME",
+  "blocks": [
+    {
+      "id": "J1uerPyclH",
+      "flavour": "affine:page"
+    },
+    {
+      "id": "YEulBjWSqp",
+      "flavour": "affine:note"
+    },
+    {
+      "id": "f0a8fFqPr8",
+      "flavour": "affine:paragraph"
+    },
+    {
+      "id": "KDE0plf5Aa",
+      "flavour": "affine:paragraph"
+    },
+    {
+      "id": "bZd8-oezYl",
+      "flavour": "affine:paragraph"
+    },
+    {
+      "id": "Rbrs_fJ7A6",
+      "flavour": "affine:list"
+    },
+    {
+      "id": "Ry338edyNv",
+      "flavour": "affine:list"
+    },
+    {
+      "id": "SkWuwTKfpT",
+      "flavour": "affine:list"
+    },
+    {
+      "id": "_9XVTPxyaR",
+      "flavour": "affine:list"
+    },
+    {
+      "id": "kypbQaZoXN",
+      "flavour": "affine:list"
+    },
+    {
+      "id": "HEqdBNWAb4",
+      "flavour": "affine:list"
+    },
+    {
+      "id": "sxNnvmD6ng",
+      "flavour": "affine:list"
+    },
+    {
+      "id": "VeUakwyvUP",
+      "flavour": "affine:list"
+    },
+    {
+      "id": "7VPMKrEKyQ",
+      "flavour": "affine:list"
+    },
+    {
+      "id": "NUaikwmNql",
+      "flavour": "affine:list"
+    },
+    {
+      "id": "tignYju7ac",
+      "flavour": "affine:paragraph"
+    },
+    {
+      "id": "e9PHoh1RsF",
+      "flavour": "affine:paragraph"
+    },
+    {
+      "id": "0pfZgOzWh9",
+      "flavour": "affine:paragraph"
+    },
+    {
+      "id": "b3yOfqoczc",
+      "flavour": "affine:paragraph"
+    },
+    {
+      "id": "Q-Nbm801i3",
+      "flavour": "affine:paragraph"
+    },
+    {
+      "id": "o9n04qc2Ky",
+      "flavour": "affine:table"
+    },
+    {
+      "id": "oYoOl4WkQ4",
+      "flavour": "affine:paragraph"
+    },
+    {
+      "id": "UW_01snNAk",
+      "flavour": "affine:database",
+      "views": {
+        "0": {},
+        "1": {}
+      }
+    },
+    {
+      "id": "LTwJvpzTrS",
+      "flavour": "affine:paragraph"
+    },
+    {
+      "id": "IhR_nBOlN4",
+      "flavour": "affine:paragraph"
+    },
+    {
+      "id": "ur8ynqixqx",
+      "flavour": "affine:list"
+    },
+    {
+      "id": "lpzCfnkoII",
+      "flavour": "affine:list"
+    },
+    {
+      "id": "APNDQKufRm",
+      "flavour": "affine:list"
+    },
+    {
+      "id": "gXKGm4Vuzg",
+      "flavour": "affine:latex"
+    },
+    {
+      "id": "G87GqEHKEC",
+      "flavour": "affine:list"
+    },
+    {
+      "id": "yguXVKiP2n",
+      "flavour": "affine:latex"
+    },
+    {
+      "id": "MhrjRKH4GJ",
+      "flavour": "affine:list"
+    },
+    {
+      "id": "skhmFmrSIU",
+      "flavour": "affine:latex"
+    },
+    {
+      "id": "dEd2WKLJDH",
+      "flavour": "affine:paragraph"
+    },
+    {
+      "id": "LRAphR2apA",
+      "flavour": "affine:paragraph"
+    },
+    {
+      "id": "xOdrpnmdtf",
+      "flavour": "affine:paragraph"
+    },
+    {
+      "id": "ZnuLshh-Z3",
+      "flavour": "affine:paragraph"
+    },
+    {
+      "id": "NL-RUC8dLJ",
+      "flavour": "affine:paragraph"
+    },
+    {
+      "id": "mjB3fGG2ao",
+      "flavour": "affine:paragraph"
+    },
+    {
+      "id": "tzmuGitt9j",
+      "flavour": "affine:paragraph"
+    },
+    {
+      "id": "9vlCfItwtK",
+      "flavour": "affine:image"
+    },
+    {
+      "id": "3w8vo6QlFm",
+      "flavour": "affine:paragraph"
+    },
+    {
+      "id": "DwSdPV_g1g",
+      "flavour": "affine:paragraph"
+    },
+    {
+      "id": "1vuDTYkUXT",
+      "flavour": "affine:note"
+    },
+    {
+      "id": "A97LjlvUjt",
+      "flavour": "affine:paragraph"
+    },
+    {
+      "id": "RoGsmopLVY",
+      "flavour": "affine:paragraph"
+    },
+    {
+      "id": "SzOEevzkKB",
+      "flavour": "affine:paragraph"
+    },
+    {
+      "id": "sbeHr1BtmD",
+      "flavour": "affine:surface"
+    },
+    {
+      "id": "7SFxQWF9kK",
+      "flavour": "affine:page"
+    },
+    {
+      "id": "DH71hP5sR-",
+      "flavour": "affine:surface"
+    },
+    {
+      "id": "-qIqPBcays",
+      "flavour": "affine:note"
+    },
+    {
+      "id": "sKbFbFkYSZ",
+      "flavour": "affine:paragraph"
+    },
+    {
+      "id": "_Kqz5hkO2V",
+      "flavour": "affine:paragraph"
+    },
+    {
+      "id": "CESbwbrCRo",
+      "flavour": "affine:paragraph"
+    },
+    {
+      "id": "HAmXQYGvtV",
+      "flavour": "affine:paragraph"
+    },
+    {
+      "id": "HngNaqAELF",
+      "flavour": "affine:paragraph"
+    },
+    {
+      "id": "cOJeL4-edR",
+      "flavour": "affine:paragraph"
+    },
+    {
+      "id": "BirRZ4eOoP",
+      "flavour": "affine:paragraph"
+    },
+    {
+      "id": "PV7cF-mdWN",
+      "flavour": "affine:paragraph"
+    },
+    {
+      "id": "oXxwjnq363",
+      "flavour": "affine:paragraph"
+    },
+    {
+      "id": "gKNtMN1pBJ",
+      "flavour": "affine:paragraph"
+    },
+    {
+      "id": "cvq69qhcJx",
+      "flavour": "affine:paragraph"
+    },
+    {
+      "id": "DufC3OGgZK",
+      "flavour": "affine:paragraph"
+    },
+    {
+      "id": "D736Xvj8Qi",
+      "flavour": "affine:paragraph"
+    }
+  ],
+  "targets": [
+    {
+      "label": "",
+      "testId": "app-sidebar-wrapper",
+      "text": "Demo Workspace\n快速搜索\n全部资料\n日记\nAI 助手\n文件夹\nFirst Folder\n精选与模板\n使用指南\n设置\n导入资料文件夹"
+    },
+    {
+      "label": "",
+      "testId": "app-sidebar",
+      "text": "Demo Workspace\n快速搜索\n全部资料\n日记\nAI 助手\n文件夹\nFirst Folder\n精选与模板\n使用指南\n设置\n导入资料文件夹"
+    },
+    {
+      "label": "",
+      "testId": "sliderBar-inner",
+      "text": "Demo Workspace\n快速搜索\n全部资料\n日记\nAI 助手\n文件夹\nFirst Folder\n精选与模板\n使用指南\n设置\n导入资料文件夹"
+    },
+    {
+      "label": "",
+      "testId": "sidebar-new-page-button",
+      "text": ""
+    },
+    {
+      "label": "更多新建方式",
+      "testId": "sidebar-create-options",
+      "text": ""
+    },
+    {
+      "label": "",
+      "testId": "ai-chat",
+      "text": "AI 助手"
+    },
+    {
+      "label": "",
+      "testId": null,
+      "text": "新建文件夹"
+    },
+    {
+      "label": "",
+      "testId": "main-container",
+      "text": "Getting Started \n添加图标\nGetting Started \n信息\nWelcome to AFFiNE! \nYou can start with a normal page, with richly formatted text, markdown support, links, and a lot of other blocks.\n​\nClick anywhere to start typing\nClick to edit this line, and then drag the handle on the left to reorder blocks\n / for more blocks\n @  for linking and mentioning （docs | users | dates）\ne.g. How to use folder and Tags‌​\nselect a date to leave a note for that day, view by date in Journals\nnested lists can be toggled\nClick + in left navigation for new docs\n​\n​\n​\nData-intensive blocks\nTable\n​\n\t\nColumn\n\t\n​\n\t\n​\n\t\nExpandable\n\n\nRow\n\t\n​\n\t\n​\n\t\n​\n\t\nHover here to see drag handles\n​\nUntitled\nKanban for Todos\n看板\n表格\n另有 2 个视图\n新增记录\nTodo\n2\nTry the Edgeless Canvas\nTodo\nInvite and collaborate\nTodo\nDoing\n1\nObserve what AFFiNE can do\nDoing\nDone\n1\nVisit AFFiNE \nDone\nNo Status\nExamples for advanced blocks\n​\nFor example, Latex math. To explore more, type  /  \nTo solve the equation \n𝑥\n2\n−\n1\n=\n1\nx\n2\n−1=1\n‌\n, follow these steps:\nI.\nStart by simplifying the equation:\n𝑥\n2\n−\n1\n=\n1\nx\n2\n−1=1\nII.\nAdd 1 to both sides to isolate the \n𝑥\n2\nx\n2\n‌\n term:\n𝑥\n2\n=\n2\nx\n2\n=2\nIII.\nTake the square root of both sides to solve for \n𝑥\nx\n‌\n:\n𝑥\n=\n±\n2\nx=±\n2\n\t​\n\nTherefore, the solutions to the equation are \n𝑥\n=\n2\nx=\n2\n\t​\n\n‌\n and \n𝑥\n=\n−\n2\nx=−\n2\n\t​\n\n‌\n.\n​\n​\n​\n​\nContinue with the rabbit hole\nToggle the switch next to the title, to continue into the rabbit hole of intuitive organizational prowess ~ !\n​\nAnd one more thing:\n​\nLinks and Backlink support, they will assemble in their own section👇\n​\n双向链接\n展示\n新对话\n想聊点什么？\n知识检索\n总结文档\n制作思维导图\n设计数据库\n整理任务与计划\n普通对话\n知识检索\n深度研究"
+    },
+    {
+      "label": "",
+      "testId": "split-view-panel",
+      "text": "Getting Started \n添加图标\nGetting Started \n信息\nWelcome to AFFiNE! \nYou can start with a normal page, with richly formatted text, markdown support, links, and a lot of other blocks.\n​\nClick anywhere to start typing\nClick to edit this line, and then drag the handle on the left to reorder blocks\n / for more blocks\n @  for linking and mentioning （docs | users | dates）\ne.g. How to use folder and Tags‌​\nselect a date to leave a note for that day, view by date in Journals\nnested lists can be toggled\nClick + in left navigation for new docs\n​\n​\n​\nData-intensive blocks\nTable\n​\n\t\nColumn\n\t\n​\n\t\n​\n\t\nExpandable\n\n\nRow\n\t\n​\n\t\n​\n\t\n​\n\t\nHover here to see drag handles\n​\nUntitled\nKanban for Todos\n看板\n表格\n另有 2 个视图\n新增记录\nTodo\n2\nTry the Edgeless Canvas\nTodo\nInvite and collaborate\nTodo\nDoing\n1\nObserve what AFFiNE can do\nDoing\nDone\n1\nVisit AFFiNE \nDone\nNo Status\nExamples for advanced blocks\n​\nFor example, Latex math. To explore more, type  /  \nTo solve the equation \n𝑥\n2\n−\n1\n=\n1\nx\n2\n−1=1\n‌\n, follow these steps:\nI.\nStart by simplifying the equation:\n𝑥\n2\n−\n1\n=\n1\nx\n2\n−1=1\nII.\nAdd 1 to both sides to isolate the \n𝑥\n2\nx\n2\n‌\n term:\n𝑥\n2\n=\n2\nx\n2\n=2\nIII.\nTake the square root of both sides to solve for \n𝑥\nx\n‌\n:\n𝑥\n=\n±\n2\nx=±\n2\n\t​\n\nTherefore, the solutions to the equation are \n𝑥\n=\n2\nx=\n2\n\t​\n\n‌\n and \n𝑥\n=\n−\n2\nx=−\n2\n\t​\n\n‌\n.\n​\n​\n​\n​\nContinue with the rabbit hole\nToggle the switch next to the title, to continue into the rabbit hole of intuitive organizational prowess ~ !\n​\nAnd one more thing:\n​\nLinks and Backlink support, they will assemble in their own section👇\n​\n双向链接\n展示"
+    },
+    {
+      "label": "",
+      "testId": "switch-page-mode-button",
+      "text": ""
+    },
+    {
+      "label": "",
+      "testId": "editor-QvxQXu2Txe",
+      "text": "添加图标\nGetting Started \n信息\nWelcome to AFFiNE! \nYou can start with a normal page, with richly formatted text, markdown support, links, and a lot of other blocks.\n​\nClick anywhere to start typing\nClick to edit this line, and then drag the handle on the left to reorder blocks\n / for more blocks\n @  for linking and mentioning （docs | users | dates）\ne.g. How to use folder and Tags‌​\nselect a date to leave a note for that day, view by date in Journals\nnested lists can be toggled\nClick + in left navigation for new docs\n​\n​\n​\nData-intensive blocks\nTable\n​\n\t\nColumn\n\t\n​\n\t\n​\n\t\nExpandable\n\n\nRow\n\t\n​\n\t\n​\n\t\n​\n\t\nHover here to see drag handles\n​\nUntitled\nKanban for Todos\n看板\n表格\n另有 2 个视图\n新增记录\nTodo\n2\nTry the Edgeless Canvas\nTodo\nInvite and collaborate\nTodo\nDoing\n1\nObserve what AFFiNE can do\nDoing\nDone\n1\nVisit AFFiNE \nDone\nNo Status\nExamples for advanced blocks\n​\nFor example, Latex math. To explore more, type  /  \nTo solve the equation \n𝑥\n2\n−\n1\n=\n1\nx\n2\n−1=1\n‌\n, follow these steps:\nI.\nStart by simplifying the equation:\n𝑥\n2\n−\n1\n=\n1\nx\n2\n−1=1\nII.\nAdd 1 to both sides to isolate the \n𝑥\n2\nx\n2\n‌\n term:\n𝑥\n2\n=\n2\nx\n2\n=2\nIII.\nTake the square root of both sides to solve for \n𝑥\nx\n‌\n:\n𝑥\n=\n±\n2\nx=±\n2\n\t​\n\nTherefore, the solutions to the equation are \n𝑥\n=\n2\nx=\n2\n\t​\n\n‌\n and \n𝑥\n=\n−\n2\nx=−\n2\n\t​\n\n‌\n.\n​\n​\n​\n​\nContinue with the rabbit hole\nToggle the switch next to the title, to continue into the rabbit hole of intuitive organizational prowess ~ !\n​\nAnd one more thing:\n​\nLinks and Backlink support, they will assemble in their own section👇\n​\n双向链接\n展示"
+    },
+    {
+      "label": "AI 助手",
+      "testId": "knowme-ai-dock",
+      "text": "新对话\n想聊点什么？\n知识检索\n总结文档\n制作思维导图\n设计数据库\n整理任务与计划\n普通对话\n知识检索\n深度研究"
+    },
+    {
+      "label": "",
+      "testId": "knowme-guide-content",
+      "text": "原生文件夹树\n\n「文件夹」整理 KNOWME 工作区中的文档。展开目录可找到迁入的资料，也可以新建文件夹并拖动文档。"
+    }
+  ]
+}

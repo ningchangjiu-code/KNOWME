@@ -1,0 +1,32 @@
+{
+  "build": "0.27.0/e2c4562d28a389403497897dfa76b1d3bcc0abeda3daa4de9e52c1aa7dd94ffc",
+  "cases": 75,
+  "actual_answers": 54,
+  "counts": {
+    "通过": 0,
+    "失败": 18,
+    "阻塞": 9,
+    "未运行": 8,
+    "证据不全": 39,
+    "待人工复核": 1
+  },
+  "confirmed_pass_rate": 0.0,
+  "blocked_fraction_of_suite": 0.12,
+  "main_workspace_files": 73,
+  "isolated_workspace_files": 1,
+  "file_status_by_stage": {
+    "Day-1": {
+      "ready": 62,
+      "unsupported": 4,
+      "analysis-error": 1,
+      "duplicate": 1
+    },
+    "Day-2": {
+      "ready": 1,
+      "unsupported": 2
+    },
+    "Day-3": {
+      "ready": 2
+    }
+  }
+}

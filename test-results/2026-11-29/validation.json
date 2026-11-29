@@ -1,0 +1,54 @@
+{
+  "suite_cases": 75,
+  "actual_answer_cases": 54,
+  "raw_import_files": 74,
+  "main_workspace_files": 73,
+  "isolated_workspace_files": 1,
+  "ledger_rows": 75,
+  "csv_rows": 75,
+  "html_base_rows": 75,
+  "extension_rows": 13,
+  "statuses": {
+    "失败": 18,
+    "证据不全": 39,
+    "待人工复核": 1,
+    "未运行": 8,
+    "阻塞": 9
+  },
+  "all_hashes_match": true,
+  "all_recorded_evidence_files_exist": true,
+  "html_links_resolve": 158,
+  "scores_within_60_20_20_bounds": true,
+  "xlsx_integrity": true,
+  "xlsx_sheets": [
+    "Summary",
+    "Case Ledger",
+    "Raw Responses",
+    "Source Audit",
+    "Extensions"
+  ],
+  "xlsx_data_rows": {
+    "Summary": 21,
+    "Case Ledger": 75,
+    "Raw Responses": 63,
+    "Source Audit": 74,
+    "Extensions": 13
+  },
+  "xlsx_summary_counts": {
+    "cases": 75,
+    "actual_answers": 54,
+    "passed": 0,
+    "failed": 18,
+    "blocked": 9,
+    "not_run": 8,
+    "incomplete_evidence": 39,
+    "manual_review": 1
+  },
+  "regression_tests": {
+    "passed": 12,
+    "failed": 0,
+    "status": "passed"
+  },
+  "regression_log": "regression-test-output.txt",
+  "validation": "passed"
+}

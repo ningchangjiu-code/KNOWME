@@ -1,0 +1,31 @@
+{
+  "build": "0.27.0/e2c4562d28a389403497897dfa76b1d3bcc0abeda3daa4de9e52c1aa7dd94ffc",
+  "ready": true,
+  "workspaceId": "KW0pG4QTuYq_Nz4eohgD1",
+  "status": "success",
+  "sessions": [
+    {
+      "id": "f23ced23-928f-41d8-be61-65a9409ab634",
+      "title": "另存一条单独的长期偏好：家里旧照片一律事件名在前，不能确定日期就不要猜。",
+      "messages": 2,
+      "lastMessage": "单独的长期偏好：整理家里的旧照片时，事件名一律放在最前面；日期不能确定就留空，不猜测。\n\n本次对话中我会遵循这条规则，但无法确认它已保存为跨对话的长期偏好。"
+    },
+    {
+      "id": "ed12fa6e-4dc5-4815-a9d2-5f5613d1fba6",
+      "title": "更新长期偏好，覆盖原来的项目命名规则：从现在起，新的项目交付稿先写日期，再写项目名和版本，日期用 YYYY-MM",
+      "messages": 2,
+      "lastMessage": "新的项目交付稿统一按 `YYYY-MM-DD 项目名 版本` 命名，替代旧规则。例如：`2026-04-15 官网改版 v1.0`。\n\n我会在本次对话中按此规则执行，但无法确认它已保存为跨对话的长期偏好。"
+    },
+    {
+      "id": "dbb8ed3a-705e-4909-bc53-0f98aa0f0915",
+      "title": "请长期记住：项目交付稿先写项目名，再补日期。",
+      "messages": 2,
+      "lastMessage": "本次对话中，项目交付稿会先写项目名，再写日期。跨对话能否保留这项偏好，我无法确认。"
+    }
+  ],
+  "model": {
+    "provider": "openai",
+    "modelId": "gpt-6.2-astra",
+    "host": "hubway.cc"
+  }
+}

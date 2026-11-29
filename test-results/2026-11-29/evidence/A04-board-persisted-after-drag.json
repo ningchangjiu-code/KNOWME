@@ -1,0 +1,82 @@
+{
+  "build": "0.27.0/e2c4562d28a389403497897dfa76b1d3bcc0abeda3daa4de9e52c1aa7dd94ffc",
+  "caseId": "A04",
+  "board": {
+    "pageId": "_5efQbVYPyRsSs-ka5w9m",
+    "title": "归页 · KNOWME",
+    "blockId": "-v9wnKKxpX",
+    "flavour": "affine:database",
+    "viewIds": [
+      {
+        "id": "hW-SZpIhft",
+        "mode": "kanban",
+        "name": "看板"
+      },
+      {
+        "id": "AI0gyeA8KU",
+        "mode": "table",
+        "name": "Table View"
+      }
+    ],
+    "rowIds": [
+      {
+        "id": "-K6h4E3cXN",
+        "text": "陈简看首屏"
+      }
+    ],
+    "groups": [
+      {
+        "text": "No 状态",
+        "rect": {
+          "left": 320.8000183105469,
+          "top": 456,
+          "width": 260,
+          "height": 207.60000610351562
+        },
+        "cards": []
+      },
+      {
+        "text": "待做",
+        "rect": {
+          "left": 600.7999877929688,
+          "top": 456,
+          "width": 260,
+          "height": 207.60000610351562
+        },
+        "cards": []
+      },
+      {
+        "text": "进行中\n1\n陈简看首屏\n进行中",
+        "rect": {
+          "left": 880.7999877929688,
+          "top": 456,
+          "width": 260,
+          "height": 207.60000610351562
+        },
+        "cards": [
+          {
+            "text": "陈简看首屏\n进行中",
+            "rect": {
+              "left": 884.7999877929688,
+              "top": 492,
+              "width": 252,
+              "height": 129.60000610351562
+            },
+            "drag": []
+          }
+        ]
+      },
+      {
+        "text": "完成",
+        "rect": {
+          "left": 1160.800048828125,
+          "top": 456,
+          "width": 260,
+          "height": 207.60000610351562
+        },
+        "cards": []
+      }
+    ],
+    "text": "Untitled\n准备事项\n看板\n表格\n新增记录\nNo 状态\n待做\n进行中\n1\n陈简看首屏\n进行中\n完成"
+  }
+}

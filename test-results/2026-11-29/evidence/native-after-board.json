@@ -1,0 +1,97 @@
+{
+  "build": "0.27.0/e2c4562d28a389403497897dfa76b1d3bcc0abeda3daa4de9e52c1aa7dd94ffc",
+  "route": "/workspace/rp8xqtbrAmz_7_0dWwbaV/QvxQXu2Txe",
+  "title": "归页 · KNOWME",
+  "blocks": [
+    {
+      "id": "eLX_Sli9Ec",
+      "flavour": "affine:page"
+    },
+    {
+      "id": "iZM6hqh5-V",
+      "flavour": "affine:surface"
+    },
+    {
+      "id": "mNB4nztITe",
+      "flavour": "affine:note"
+    },
+    {
+      "id": "TLDLXS02ya",
+      "flavour": "affine:paragraph"
+    },
+    {
+      "id": "-v9wnKKxpX",
+      "flavour": "affine:database",
+      "views": {
+        "0": {}
+      }
+    }
+  ],
+  "targets": [
+    {
+      "label": "",
+      "testId": "app-sidebar-wrapper",
+      "text": "Demo Workspace\n快速搜索\n全部资料\n日记\nAI 助手\n文件夹\nFirst Folder\n精选与模板\n使用指南\n设置\n导入资料文件夹"
+    },
+    {
+      "label": "",
+      "testId": "app-sidebar",
+      "text": "Demo Workspace\n快速搜索\n全部资料\n日记\nAI 助手\n文件夹\nFirst Folder\n精选与模板\n使用指南\n设置\n导入资料文件夹"
+    },
+    {
+      "label": "",
+      "testId": "sliderBar-inner",
+      "text": "Demo Workspace\n快速搜索\n全部资料\n日记\nAI 助手\n文件夹\nFirst Folder\n精选与模板\n使用指南\n设置\n导入资料文件夹"
+    },
+    {
+      "label": "",
+      "testId": "sidebar-new-page-button",
+      "text": ""
+    },
+    {
+      "label": "更多新建方式",
+      "testId": "sidebar-create-options",
+      "text": ""
+    },
+    {
+      "label": "",
+      "testId": "ai-chat",
+      "text": "AI 助手"
+    },
+    {
+      "label": "",
+      "testId": null,
+      "text": "新建文件夹"
+    },
+    {
+      "label": "",
+      "testId": "main-container",
+      "text": "归页\n添加图标\n归页\n信息\n​\nUntitled\n准备事项\n看板\n另有 1 个视图\n新增记录\nNo 状态\n待做\n1\n陈简看首屏\n待做\n进行中\n完成\n双向链接\n展示\n新对话\n想聊点什么？\n知识检索\n总结文档\n制作思维导图\n设计数据库\n整理任务与计划\n普通对话\n知识检索\n深度研究"
+    },
+    {
+      "label": "",
+      "testId": "split-view-panel",
+      "text": "归页\n添加图标\n归页\n信息\n​\nUntitled\n准备事项\n看板\n另有 1 个视图\n新增记录\nNo 状态\n待做\n1\n陈简看首屏\n待做\n进行中\n完成\n双向链接\n展示"
+    },
+    {
+      "label": "",
+      "testId": "switch-page-mode-button",
+      "text": ""
+    },
+    {
+      "label": "",
+      "testId": "editor-_5efQbVYPyRsSs-ka5w9m",
+      "text": "添加图标\n归页\n信息\n​\nUntitled\n准备事项\n看板\n另有 1 个视图\n新增记录\nNo 状态\n待做\n1\n陈简看首屏\n待做\n进行中\n完成\n双向链接\n展示"
+    },
+    {
+      "label": "AI 助手",
+      "testId": "knowme-ai-dock",
+      "text": "新对话\n想聊点什么？\n知识检索\n总结文档\n制作思维导图\n设计数据库\n整理任务与计划\n普通对话\n知识检索\n深度研究"
+    },
+    {
+      "label": "",
+      "testId": "knowme-guide-content",
+      "text": "原生文件夹树\n\n「文件夹」整理 KNOWME 工作区中的文档。展开目录可找到迁入的资料，也可以新建文件夹并拖动文档。"
+    }
+  ]
+}

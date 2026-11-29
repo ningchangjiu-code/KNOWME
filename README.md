@@ -59,3 +59,7 @@ Upstream source: [toeverything/AFFiNE](https://github.com/toeverything/AFFiNE)
 ## Android Collector
 
 The Android collector prototype lives in `packages/frontend/apps/knowme-collector`. Build it with `build.ps1` after installing the Android SDK and JDK. It keeps captured items in an offline inbox and accepts Android share intents. Windows pairing and authenticated LAN transfer remain a separate phase.
+
+## Test Reports
+
+The 2026-11-29 KNOWME real-world baseline, full evidence, regression results, and extension cases are archived in [`test-results/2026-11-29`](test-results/2026-11-29/README.md). Read the [HTML report](test-results/2026-11-29/KNOWME-%E5%AE%9E%E6%B5%8B%E6%8A%A5%E5%91%8A.html) or the [evidence workbook](test-results/2026-11-29/KNOWME-%E5%AE%9E%E6%B5%8B%E8%AF%81%E6%8D%AE.xlsx).

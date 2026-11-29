@@ -1,0 +1,22 @@
+{
+  "build": "0.27.0/e2c4562d28a389403497897dfa76b1d3bcc0abeda3daa4de9e52c1aa7dd94ffc",
+  "caseId": "A04",
+  "question": "用归页的准备事项建一个原生看板，分待做、进行中、完成。把「陈简看首屏」放待做。",
+  "before": {
+    "path": "/workspace/rp8xqtbrAmz_7_0dWwbaV/QvxQXu2Txe",
+    "title": "Getting Started · KNOWME"
+  },
+  "composerContexts": [
+    {
+      "available": true
+    },
+    {
+      "available": true,
+      "actions": [
+        "ai-visualization-trigger",
+        "personal-ai-create-trigger"
+      ]
+    }
+  ],
+  "blockedReason": "AI creation control was not visible."
+}

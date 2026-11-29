@@ -1,0 +1,26 @@
+{
+  "route": "/workspace/r3DMQBDuFv7xIwYcphk3o/RtZu-MF33G",
+  "label": "Getting Started · KNOWME",
+  "model": {
+    "provider": "openai",
+    "modelId": "gpt-6.2-astra",
+    "timeoutMs": 60000,
+    "hasApiKey": false,
+    "host": "hubway.cc"
+  },
+  "library": {
+    "enabled": false,
+    "folders": [],
+    "ignorePatterns": [],
+    "indexedCount": 0,
+    "queuedCount": 0,
+    "problemCount": 0,
+    "files": []
+  },
+  "build": "0.27.0/e2c4562d28a389403497897dfa76b1d3bcc0abeda3daa4de9e52c1aa7dd94ffc",
+  "browser": "Chrome/142.0.7444.265",
+  "profile": "D:\\AFFiNE\\TestData\\knowme-suite-20261129\\baseline\\profile-b",
+  "workspaces": [
+    "local\\r3DMQBDuFv7xIwYcphk3o\\storage.db"
+  ]
+}

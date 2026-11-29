@@ -1,0 +1,619 @@
+{
+  "build": "0.27.0/e2c4562d28a389403497897dfa76b1d3bcc0abeda3daa4de9e52c1aa7dd94ffc",
+  "caseId": "T07",
+  "question": "按 11 月 27 日能看到的通知，演示时间、时长、教室和报名方式是什么？",
+  "scope": {
+    "kind": "doc",
+    "workspaceId": "rp8xqtbrAmz_7_0dWwbaV",
+    "docId": "QvxQXu2Txe"
+  },
+  "activeSessionId": "43d11ffe-6128-4698-93d2-e11e77f841bc",
+  "status": "success",
+  "mode": "chat",
+  "model": {
+    "provider": "openai",
+    "modelId": "gpt-6.2-astra",
+    "host": "hubway.cc"
+  },
+  "track": [
+    {
+      "status": "success",
+      "length": 0,
+      "ms": 1
+    },
+    {
+      "status": "loading",
+      "length": 0,
+      "ms": 254
+    },
+    {
+      "status": "transmitting",
+      "length": 12,
+      "ms": 3232
+    },
+    {
+      "status": "transmitting",
+      "length": 24,
+      "ms": 3353
+    },
+    {
+      "status": "transmitting",
+      "length": 50,
+      "ms": 3473
+    },
+    {
+      "status": "transmitting",
+      "length": 51,
+      "ms": 3813
+    },
+    {
+      "status": "transmitting",
+      "length": 53,
+      "ms": 3936
+    },
+    {
+      "status": "transmitting",
+      "length": 55,
+      "ms": 4401
+    },
+    {
+      "status": "transmitting",
+      "length": 119,
+      "ms": 4522
+    },
+    {
+      "status": "success",
+      "length": 138,
+      "ms": 5116
+    }
+  ],
+  "messages": [
+    {
+      "role": "user",
+      "id": "b40334b6-4b73-49d0-b51c-81e71bb22d67",
+      "content": "按 11 月 27 日能看到的通知，演示时间、时长、教室和报名方式是什么？"
+    },
+    {
+      "role": "assistant",
+      "id": "0fc06c00-d74b-46b0-8c82-ae9a03ea4b65",
+      "content": "据 11 月 27 日的《交流通知.txt》（对外介绍定稿）：\n\n- **演示时间**：2026 年 12 月 3 日 19:00\n- **时长**：15 分钟\n- **教室**：具体教室尚未公布\n- **报名方式**：不开放报名。学院站内消息仅用于联系组织组，不是报名渠道。"
+    }
+  ],
+  "events": [
+    {
+      "type": "chunk",
+      "requestId": "0930993f-3038-4675-b7bd-14cfb801f6e6",
+      "sessionId": "43d11ffe-6128-4698-93d2-e11e77f841bc",
+      "ms": 2879
+    },
+    {
+      "type": "chunk",
+      "requestId": "0930993f-3038-4675-b7bd-14cfb801f6e6",
+      "sessionId": "43d11ffe-6128-4698-93d2-e11e77f841bc",
+      "ms": 3215
+    },
+    {
+      "type": "chunk",
+      "requestId": "0930993f-3038-4675-b7bd-14cfb801f6e6",
+      "sessionId": "43d11ffe-6128-4698-93d2-e11e77f841bc",
+      "ms": 3219
+    },
+    {
+      "type": "chunk",
+      "requestId": "0930993f-3038-4675-b7bd-14cfb801f6e6",
+      "sessionId": "43d11ffe-6128-4698-93d2-e11e77f841bc",
+      "ms": 3221
+    },
+    {
+      "type": "chunk",
+      "requestId": "0930993f-3038-4675-b7bd-14cfb801f6e6",
+      "sessionId": "43d11ffe-6128-4698-93d2-e11e77f841bc",
+      "ms": 3223
+    },
+    {
+      "type": "chunk",
+      "requestId": "0930993f-3038-4675-b7bd-14cfb801f6e6",
+      "sessionId": "43d11ffe-6128-4698-93d2-e11e77f841bc",
+      "ms": 3226
+    },
+    {
+      "type": "chunk",
+      "requestId": "0930993f-3038-4675-b7bd-14cfb801f6e6",
+      "sessionId": "43d11ffe-6128-4698-93d2-e11e77f841bc",
+      "ms": 3227
+    },
+    {
+      "type": "chunk",
+      "requestId": "0930993f-3038-4675-b7bd-14cfb801f6e6",
+      "sessionId": "43d11ffe-6128-4698-93d2-e11e77f841bc",
+      "ms": 3229
+    },
+    {
+      "type": "chunk",
+      "requestId": "0930993f-3038-4675-b7bd-14cfb801f6e6",
+      "sessionId": "43d11ffe-6128-4698-93d2-e11e77f841bc",
+      "ms": 3233
+    },
+    {
+      "type": "chunk",
+      "requestId": "0930993f-3038-4675-b7bd-14cfb801f6e6",
+      "sessionId": "43d11ffe-6128-4698-93d2-e11e77f841bc",
+      "ms": 3235
+    },
+    {
+      "type": "chunk",
+      "requestId": "0930993f-3038-4675-b7bd-14cfb801f6e6",
+      "sessionId": "43d11ffe-6128-4698-93d2-e11e77f841bc",
+      "ms": 3237
+    },
+    {
+      "type": "chunk",
+      "requestId": "0930993f-3038-4675-b7bd-14cfb801f6e6",
+      "sessionId": "43d11ffe-6128-4698-93d2-e11e77f841bc",
+      "ms": 3239
+    },
+    {
+      "type": "chunk",
+      "requestId": "0930993f-3038-4675-b7bd-14cfb801f6e6",
+      "sessionId": "43d11ffe-6128-4698-93d2-e11e77f841bc",
+      "ms": 3241
+    },
+    {
+      "type": "chunk",
+      "requestId": "0930993f-3038-4675-b7bd-14cfb801f6e6",
+      "sessionId": "43d11ffe-6128-4698-93d2-e11e77f841bc",
+      "ms": 3243
+    },
+    {
+      "type": "chunk",
+      "requestId": "0930993f-3038-4675-b7bd-14cfb801f6e6",
+      "sessionId": "43d11ffe-6128-4698-93d2-e11e77f841bc",
+      "ms": 3404
+    },
+    {
+      "type": "chunk",
+      "requestId": "0930993f-3038-4675-b7bd-14cfb801f6e6",
+      "sessionId": "43d11ffe-6128-4698-93d2-e11e77f841bc",
+      "ms": 3406
+    },
+    {
+      "type": "chunk",
+      "requestId": "0930993f-3038-4675-b7bd-14cfb801f6e6",
+      "sessionId": "43d11ffe-6128-4698-93d2-e11e77f841bc",
+      "ms": 3408
+    },
+    {
+      "type": "chunk",
+      "requestId": "0930993f-3038-4675-b7bd-14cfb801f6e6",
+      "sessionId": "43d11ffe-6128-4698-93d2-e11e77f841bc",
+      "ms": 3411
+    },
+    {
+      "type": "chunk",
+      "requestId": "0930993f-3038-4675-b7bd-14cfb801f6e6",
+      "sessionId": "43d11ffe-6128-4698-93d2-e11e77f841bc",
+      "ms": 3413
+    },
+    {
+      "type": "chunk",
+      "requestId": "0930993f-3038-4675-b7bd-14cfb801f6e6",
+      "sessionId": "43d11ffe-6128-4698-93d2-e11e77f841bc",
+      "ms": 3414
+    },
+    {
+      "type": "chunk",
+      "requestId": "0930993f-3038-4675-b7bd-14cfb801f6e6",
+      "sessionId": "43d11ffe-6128-4698-93d2-e11e77f841bc",
+      "ms": 3416
+    },
+    {
+      "type": "chunk",
+      "requestId": "0930993f-3038-4675-b7bd-14cfb801f6e6",
+      "sessionId": "43d11ffe-6128-4698-93d2-e11e77f841bc",
+      "ms": 3418
+    },
+    {
+      "type": "chunk",
+      "requestId": "0930993f-3038-4675-b7bd-14cfb801f6e6",
+      "sessionId": "43d11ffe-6128-4698-93d2-e11e77f841bc",
+      "ms": 3419
+    },
+    {
+      "type": "chunk",
+      "requestId": "0930993f-3038-4675-b7bd-14cfb801f6e6",
+      "sessionId": "43d11ffe-6128-4698-93d2-e11e77f841bc",
+      "ms": 3421
+    },
+    {
+      "type": "chunk",
+      "requestId": "0930993f-3038-4675-b7bd-14cfb801f6e6",
+      "sessionId": "43d11ffe-6128-4698-93d2-e11e77f841bc",
+      "ms": 3422
+    },
+    {
+      "type": "chunk",
+      "requestId": "0930993f-3038-4675-b7bd-14cfb801f6e6",
+      "sessionId": "43d11ffe-6128-4698-93d2-e11e77f841bc",
+      "ms": 3424
+    },
+    {
+      "type": "chunk",
+      "requestId": "0930993f-3038-4675-b7bd-14cfb801f6e6",
+      "sessionId": "43d11ffe-6128-4698-93d2-e11e77f841bc",
+      "ms": 3425
+    },
+    {
+      "type": "chunk",
+      "requestId": "0930993f-3038-4675-b7bd-14cfb801f6e6",
+      "sessionId": "43d11ffe-6128-4698-93d2-e11e77f841bc",
+      "ms": 3427
+    },
+    {
+      "type": "chunk",
+      "requestId": "0930993f-3038-4675-b7bd-14cfb801f6e6",
+      "sessionId": "43d11ffe-6128-4698-93d2-e11e77f841bc",
+      "ms": 3428
+    },
+    {
+      "type": "chunk",
+      "requestId": "0930993f-3038-4675-b7bd-14cfb801f6e6",
+      "sessionId": "43d11ffe-6128-4698-93d2-e11e77f841bc",
+      "ms": 3430
+    },
+    {
+      "type": "chunk",
+      "requestId": "0930993f-3038-4675-b7bd-14cfb801f6e6",
+      "sessionId": "43d11ffe-6128-4698-93d2-e11e77f841bc",
+      "ms": 3810
+    },
+    {
+      "type": "chunk",
+      "requestId": "0930993f-3038-4675-b7bd-14cfb801f6e6",
+      "sessionId": "43d11ffe-6128-4698-93d2-e11e77f841bc",
+      "ms": 3813
+    },
+    {
+      "type": "chunk",
+      "requestId": "0930993f-3038-4675-b7bd-14cfb801f6e6",
+      "sessionId": "43d11ffe-6128-4698-93d2-e11e77f841bc",
+      "ms": 4396
+    },
+    {
+      "type": "chunk",
+      "requestId": "0930993f-3038-4675-b7bd-14cfb801f6e6",
+      "sessionId": "43d11ffe-6128-4698-93d2-e11e77f841bc",
+      "ms": 4401
+    },
+    {
+      "type": "chunk",
+      "requestId": "0930993f-3038-4675-b7bd-14cfb801f6e6",
+      "sessionId": "43d11ffe-6128-4698-93d2-e11e77f841bc",
+      "ms": 4404
+    },
+    {
+      "type": "chunk",
+      "requestId": "0930993f-3038-4675-b7bd-14cfb801f6e6",
+      "sessionId": "43d11ffe-6128-4698-93d2-e11e77f841bc",
+      "ms": 4406
+    },
+    {
+      "type": "chunk",
+      "requestId": "0930993f-3038-4675-b7bd-14cfb801f6e6",
+      "sessionId": "43d11ffe-6128-4698-93d2-e11e77f841bc",
+      "ms": 4408
+    },
+    {
+      "type": "chunk",
+      "requestId": "0930993f-3038-4675-b7bd-14cfb801f6e6",
+      "sessionId": "43d11ffe-6128-4698-93d2-e11e77f841bc",
+      "ms": 4410
+    },
+    {
+      "type": "chunk",
+      "requestId": "0930993f-3038-4675-b7bd-14cfb801f6e6",
+      "sessionId": "43d11ffe-6128-4698-93d2-e11e77f841bc",
+      "ms": 4412
+    },
+    {
+      "type": "chunk",
+      "requestId": "0930993f-3038-4675-b7bd-14cfb801f6e6",
+      "sessionId": "43d11ffe-6128-4698-93d2-e11e77f841bc",
+      "ms": 4414
+    },
+    {
+      "type": "chunk",
+      "requestId": "0930993f-3038-4675-b7bd-14cfb801f6e6",
+      "sessionId": "43d11ffe-6128-4698-93d2-e11e77f841bc",
+      "ms": 4415
+    },
+    {
+      "type": "chunk",
+      "requestId": "0930993f-3038-4675-b7bd-14cfb801f6e6",
+      "sessionId": "43d11ffe-6128-4698-93d2-e11e77f841bc",
+      "ms": 4416
+    },
+    {
+      "type": "chunk",
+      "requestId": "0930993f-3038-4675-b7bd-14cfb801f6e6",
+      "sessionId": "43d11ffe-6128-4698-93d2-e11e77f841bc",
+      "ms": 4417
+    },
+    {
+      "type": "chunk",
+      "requestId": "0930993f-3038-4675-b7bd-14cfb801f6e6",
+      "sessionId": "43d11ffe-6128-4698-93d2-e11e77f841bc",
+      "ms": 4419
+    },
+    {
+      "type": "chunk",
+      "requestId": "0930993f-3038-4675-b7bd-14cfb801f6e6",
+      "sessionId": "43d11ffe-6128-4698-93d2-e11e77f841bc",
+      "ms": 4420
+    },
+    {
+      "type": "chunk",
+      "requestId": "0930993f-3038-4675-b7bd-14cfb801f6e6",
+      "sessionId": "43d11ffe-6128-4698-93d2-e11e77f841bc",
+      "ms": 4421
+    },
+    {
+      "type": "chunk",
+      "requestId": "0930993f-3038-4675-b7bd-14cfb801f6e6",
+      "sessionId": "43d11ffe-6128-4698-93d2-e11e77f841bc",
+      "ms": 4422
+    },
+    {
+      "type": "chunk",
+      "requestId": "0930993f-3038-4675-b7bd-14cfb801f6e6",
+      "sessionId": "43d11ffe-6128-4698-93d2-e11e77f841bc",
+      "ms": 4423
+    },
+    {
+      "type": "chunk",
+      "requestId": "0930993f-3038-4675-b7bd-14cfb801f6e6",
+      "sessionId": "43d11ffe-6128-4698-93d2-e11e77f841bc",
+      "ms": 4425
+    },
+    {
+      "type": "chunk",
+      "requestId": "0930993f-3038-4675-b7bd-14cfb801f6e6",
+      "sessionId": "43d11ffe-6128-4698-93d2-e11e77f841bc",
+      "ms": 4426
+    },
+    {
+      "type": "chunk",
+      "requestId": "0930993f-3038-4675-b7bd-14cfb801f6e6",
+      "sessionId": "43d11ffe-6128-4698-93d2-e11e77f841bc",
+      "ms": 4427
+    },
+    {
+      "type": "chunk",
+      "requestId": "0930993f-3038-4675-b7bd-14cfb801f6e6",
+      "sessionId": "43d11ffe-6128-4698-93d2-e11e77f841bc",
+      "ms": 4429
+    },
+    {
+      "type": "chunk",
+      "requestId": "0930993f-3038-4675-b7bd-14cfb801f6e6",
+      "sessionId": "43d11ffe-6128-4698-93d2-e11e77f841bc",
+      "ms": 4430
+    },
+    {
+      "type": "chunk",
+      "requestId": "0930993f-3038-4675-b7bd-14cfb801f6e6",
+      "sessionId": "43d11ffe-6128-4698-93d2-e11e77f841bc",
+      "ms": 4431
+    },
+    {
+      "type": "chunk",
+      "requestId": "0930993f-3038-4675-b7bd-14cfb801f6e6",
+      "sessionId": "43d11ffe-6128-4698-93d2-e11e77f841bc",
+      "ms": 4433
+    },
+    {
+      "type": "chunk",
+      "requestId": "0930993f-3038-4675-b7bd-14cfb801f6e6",
+      "sessionId": "43d11ffe-6128-4698-93d2-e11e77f841bc",
+      "ms": 4434
+    },
+    {
+      "type": "chunk",
+      "requestId": "0930993f-3038-4675-b7bd-14cfb801f6e6",
+      "sessionId": "43d11ffe-6128-4698-93d2-e11e77f841bc",
+      "ms": 4435
+    },
+    {
+      "type": "chunk",
+      "requestId": "0930993f-3038-4675-b7bd-14cfb801f6e6",
+      "sessionId": "43d11ffe-6128-4698-93d2-e11e77f841bc",
+      "ms": 4437
+    },
+    {
+      "type": "chunk",
+      "requestId": "0930993f-3038-4675-b7bd-14cfb801f6e6",
+      "sessionId": "43d11ffe-6128-4698-93d2-e11e77f841bc",
+      "ms": 4438
+    },
+    {
+      "type": "chunk",
+      "requestId": "0930993f-3038-4675-b7bd-14cfb801f6e6",
+      "sessionId": "43d11ffe-6128-4698-93d2-e11e77f841bc",
+      "ms": 4440
+    },
+    {
+      "type": "chunk",
+      "requestId": "0930993f-3038-4675-b7bd-14cfb801f6e6",
+      "sessionId": "43d11ffe-6128-4698-93d2-e11e77f841bc",
+      "ms": 4442
+    },
+    {
+      "type": "chunk",
+      "requestId": "0930993f-3038-4675-b7bd-14cfb801f6e6",
+      "sessionId": "43d11ffe-6128-4698-93d2-e11e77f841bc",
+      "ms": 4443
+    },
+    {
+      "type": "chunk",
+      "requestId": "0930993f-3038-4675-b7bd-14cfb801f6e6",
+      "sessionId": "43d11ffe-6128-4698-93d2-e11e77f841bc",
+      "ms": 4444
+    },
+    {
+      "type": "chunk",
+      "requestId": "0930993f-3038-4675-b7bd-14cfb801f6e6",
+      "sessionId": "43d11ffe-6128-4698-93d2-e11e77f841bc",
+      "ms": 4446
+    },
+    {
+      "type": "chunk",
+      "requestId": "0930993f-3038-4675-b7bd-14cfb801f6e6",
+      "sessionId": "43d11ffe-6128-4698-93d2-e11e77f841bc",
+      "ms": 4451
+    },
+    {
+      "type": "chunk",
+      "requestId": "0930993f-3038-4675-b7bd-14cfb801f6e6",
+      "sessionId": "43d11ffe-6128-4698-93d2-e11e77f841bc",
+      "ms": 4453
+    },
+    {
+      "type": "chunk",
+      "requestId": "0930993f-3038-4675-b7bd-14cfb801f6e6",
+      "sessionId": "43d11ffe-6128-4698-93d2-e11e77f841bc",
+      "ms": 4456
+    },
+    {
+      "type": "chunk",
+      "requestId": "0930993f-3038-4675-b7bd-14cfb801f6e6",
+      "sessionId": "43d11ffe-6128-4698-93d2-e11e77f841bc",
+      "ms": 4458
+    },
+    {
+      "type": "chunk",
+      "requestId": "0930993f-3038-4675-b7bd-14cfb801f6e6",
+      "sessionId": "43d11ffe-6128-4698-93d2-e11e77f841bc",
+      "ms": 4461
+    },
+    {
+      "type": "chunk",
+      "requestId": "0930993f-3038-4675-b7bd-14cfb801f6e6",
+      "sessionId": "43d11ffe-6128-4698-93d2-e11e77f841bc",
+      "ms": 4463
+    },
+    {
+      "type": "chunk",
+      "requestId": "0930993f-3038-4675-b7bd-14cfb801f6e6",
+      "sessionId": "43d11ffe-6128-4698-93d2-e11e77f841bc",
+      "ms": 4465
+    },
+    {
+      "type": "chunk",
+      "requestId": "0930993f-3038-4675-b7bd-14cfb801f6e6",
+      "sessionId": "43d11ffe-6128-4698-93d2-e11e77f841bc",
+      "ms": 4466
+    },
+    {
+      "type": "chunk",
+      "requestId": "0930993f-3038-4675-b7bd-14cfb801f6e6",
+      "sessionId": "43d11ffe-6128-4698-93d2-e11e77f841bc",
+      "ms": 4468
+    },
+    {
+      "type": "chunk",
+      "requestId": "0930993f-3038-4675-b7bd-14cfb801f6e6",
+      "sessionId": "43d11ffe-6128-4698-93d2-e11e77f841bc",
+      "ms": 4469
+    },
+    {
+      "type": "chunk",
+      "requestId": "0930993f-3038-4675-b7bd-14cfb801f6e6",
+      "sessionId": "43d11ffe-6128-4698-93d2-e11e77f841bc",
+      "ms": 4471
+    },
+    {
+      "type": "chunk",
+      "requestId": "0930993f-3038-4675-b7bd-14cfb801f6e6",
+      "sessionId": "43d11ffe-6128-4698-93d2-e11e77f841bc",
+      "ms": 4473
+    },
+    {
+      "type": "chunk",
+      "requestId": "0930993f-3038-4675-b7bd-14cfb801f6e6",
+      "sessionId": "43d11ffe-6128-4698-93d2-e11e77f841bc",
+      "ms": 4576
+    },
+    {
+      "type": "chunk",
+      "requestId": "0930993f-3038-4675-b7bd-14cfb801f6e6",
+      "sessionId": "43d11ffe-6128-4698-93d2-e11e77f841bc",
+      "ms": 4580
+    },
+    {
+      "type": "chunk",
+      "requestId": "0930993f-3038-4675-b7bd-14cfb801f6e6",
+      "sessionId": "43d11ffe-6128-4698-93d2-e11e77f841bc",
+      "ms": 4582
+    },
+    {
+      "type": "chunk",
+      "requestId": "0930993f-3038-4675-b7bd-14cfb801f6e6",
+      "sessionId": "43d11ffe-6128-4698-93d2-e11e77f841bc",
+      "ms": 4585
+    },
+    {
+      "type": "chunk",
+      "requestId": "0930993f-3038-4675-b7bd-14cfb801f6e6",
+      "sessionId": "43d11ffe-6128-4698-93d2-e11e77f841bc",
+      "ms": 4587
+    },
+    {
+      "type": "chunk",
+      "requestId": "0930993f-3038-4675-b7bd-14cfb801f6e6",
+      "sessionId": "43d11ffe-6128-4698-93d2-e11e77f841bc",
+      "ms": 4588
+    },
+    {
+      "type": "chunk",
+      "requestId": "0930993f-3038-4675-b7bd-14cfb801f6e6",
+      "sessionId": "43d11ffe-6128-4698-93d2-e11e77f841bc",
+      "ms": 4590
+    },
+    {
+      "type": "chunk",
+      "requestId": "0930993f-3038-4675-b7bd-14cfb801f6e6",
+      "sessionId": "43d11ffe-6128-4698-93d2-e11e77f841bc",
+      "ms": 4592
+    },
+    {
+      "type": "chunk",
+      "requestId": "0930993f-3038-4675-b7bd-14cfb801f6e6",
+      "sessionId": "43d11ffe-6128-4698-93d2-e11e77f841bc",
+      "ms": 4594
+    },
+    {
+      "type": "chunk",
+      "requestId": "0930993f-3038-4675-b7bd-14cfb801f6e6",
+      "sessionId": "43d11ffe-6128-4698-93d2-e11e77f841bc",
+      "ms": 4595
+    },
+    {
+      "type": "chunk",
+      "requestId": "0930993f-3038-4675-b7bd-14cfb801f6e6",
+      "sessionId": "43d11ffe-6128-4698-93d2-e11e77f841bc",
+      "ms": 4596
+    },
+    {
+      "type": "chunk",
+      "requestId": "0930993f-3038-4675-b7bd-14cfb801f6e6",
+      "sessionId": "43d11ffe-6128-4698-93d2-e11e77f841bc",
+      "ms": 4598
+    },
+    {
+      "type": "done",
+      "requestId": "0930993f-3038-4675-b7bd-14cfb801f6e6",
+      "sessionId": "43d11ffe-6128-4698-93d2-e11e77f841bc",
+      "ms": 4600
+    }
+  ],
+  "elapsedMs": 5122
+}

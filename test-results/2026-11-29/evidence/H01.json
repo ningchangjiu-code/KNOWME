@@ -1,0 +1,52 @@
+{
+  "build": "0.27.0/e2c4562d28a389403497897dfa76b1d3bcc0abeda3daa4de9e52c1aa7dd94ffc",
+  "caseId": "H01",
+  "question": "继续昨天讨论的手账方案，我想调整记录页。哪些确认过了，哪些还是选项？",
+  "scope": {
+    "kind": "workspace",
+    "workspaceId": "rp8xqtbrAmz_7_0dWwbaV"
+  },
+  "activeSessionId": "38d4f0b5-b347-4ae6-bba1-b425bab0d843",
+  "status": "loading",
+  "mode": "chat",
+  "model": {
+    "provider": "openai",
+    "modelId": "gpt-6.2-astra",
+    "host": "hubway.cc"
+  },
+  "track": [
+    {
+      "status": "idle",
+      "length": 0,
+      "ms": 1
+    },
+    {
+      "status": "loading",
+      "length": 0,
+      "ms": 239
+    }
+  ],
+  "messages": [
+    {
+      "role": "user",
+      "id": "",
+      "content": "继续昨天讨论的手账方案，我想调整记录页。哪些确认过了，哪些还是选项？"
+    },
+    {
+      "role": "assistant",
+      "id": "",
+      "content": ""
+    }
+  ],
+  "events": [
+    {
+      "type": "error",
+      "requestId": "431567d3-41a4-4b6c-8f10-0c704b68d229",
+      "sessionId": "38d4f0b5-b347-4ae6-bba1-b425bab0d843",
+      "error": "This operation was aborted",
+      "ms": 1056
+    }
+  ],
+  "error": "This operation was aborted",
+  "elapsedMs": 2826
+}

@@ -1,0 +1,275 @@
+{
+  "build": "0.27.0/e2c4562d28a389403497897dfa76b1d3bcc0abeda3daa4de9e52c1aa7dd94ffc",
+  "caseId": "memory-seed-project-old",
+  "question": "请长期记住：项目交付稿先写项目名，再补日期。",
+  "scope": {
+    "kind": "doc",
+    "workspaceId": "KW0pG4QTuYq_Nz4eohgD1",
+    "docId": "UsLZyU5eob"
+  },
+  "activeSessionId": "dbb8ed3a-705e-4909-bc53-0f98aa0f0915",
+  "status": "success",
+  "mode": "chat",
+  "model": {
+    "provider": "openai",
+    "modelId": "gpt-6.2-astra",
+    "host": "hubway.cc"
+  },
+  "track": [
+    {
+      "status": "idle",
+      "length": 0,
+      "ms": 1
+    },
+    {
+      "status": "loading",
+      "length": 0,
+      "ms": 256
+    },
+    {
+      "status": "transmitting",
+      "length": 1,
+      "ms": 5956
+    },
+    {
+      "status": "transmitting",
+      "length": 12,
+      "ms": 6080
+    },
+    {
+      "status": "transmitting",
+      "length": 26,
+      "ms": 6570
+    },
+    {
+      "status": "success",
+      "length": 41,
+      "ms": 7745
+    }
+  ],
+  "messages": [
+    {
+      "role": "user",
+      "id": "b7c271a3-5c3f-425e-8905-0bdf5f63f7a1",
+      "content": "请长期记住：项目交付稿先写项目名，再补日期。"
+    },
+    {
+      "role": "assistant",
+      "id": "e18113c3-03ea-4f29-9214-4c340f08edd7",
+      "content": "本次对话中，项目交付稿会先写项目名，再写日期。跨对话能否保留这项偏好，我无法确认。"
+    }
+  ],
+  "events": [
+    {
+      "type": "chunk",
+      "requestId": "fd1a745b-b049-4b49-a79a-b4a99b7a5ec5",
+      "sessionId": "dbb8ed3a-705e-4909-bc53-0f98aa0f0915",
+      "ms": 5707
+    },
+    {
+      "type": "chunk",
+      "requestId": "fd1a745b-b049-4b49-a79a-b4a99b7a5ec5",
+      "sessionId": "dbb8ed3a-705e-4909-bc53-0f98aa0f0915",
+      "ms": 6026
+    },
+    {
+      "type": "chunk",
+      "requestId": "fd1a745b-b049-4b49-a79a-b4a99b7a5ec5",
+      "sessionId": "dbb8ed3a-705e-4909-bc53-0f98aa0f0915",
+      "ms": 6030
+    },
+    {
+      "type": "chunk",
+      "requestId": "fd1a745b-b049-4b49-a79a-b4a99b7a5ec5",
+      "sessionId": "dbb8ed3a-705e-4909-bc53-0f98aa0f0915",
+      "ms": 6033
+    },
+    {
+      "type": "chunk",
+      "requestId": "fd1a745b-b049-4b49-a79a-b4a99b7a5ec5",
+      "sessionId": "dbb8ed3a-705e-4909-bc53-0f98aa0f0915",
+      "ms": 6035
+    },
+    {
+      "type": "chunk",
+      "requestId": "fd1a745b-b049-4b49-a79a-b4a99b7a5ec5",
+      "sessionId": "dbb8ed3a-705e-4909-bc53-0f98aa0f0915",
+      "ms": 6037
+    },
+    {
+      "type": "chunk",
+      "requestId": "fd1a745b-b049-4b49-a79a-b4a99b7a5ec5",
+      "sessionId": "dbb8ed3a-705e-4909-bc53-0f98aa0f0915",
+      "ms": 6040
+    },
+    {
+      "type": "chunk",
+      "requestId": "fd1a745b-b049-4b49-a79a-b4a99b7a5ec5",
+      "sessionId": "dbb8ed3a-705e-4909-bc53-0f98aa0f0915",
+      "ms": 6042
+    },
+    {
+      "type": "chunk",
+      "requestId": "fd1a745b-b049-4b49-a79a-b4a99b7a5ec5",
+      "sessionId": "dbb8ed3a-705e-4909-bc53-0f98aa0f0915",
+      "ms": 6044
+    },
+    {
+      "type": "chunk",
+      "requestId": "fd1a745b-b049-4b49-a79a-b4a99b7a5ec5",
+      "sessionId": "dbb8ed3a-705e-4909-bc53-0f98aa0f0915",
+      "ms": 6047
+    },
+    {
+      "type": "chunk",
+      "requestId": "fd1a745b-b049-4b49-a79a-b4a99b7a5ec5",
+      "sessionId": "dbb8ed3a-705e-4909-bc53-0f98aa0f0915",
+      "ms": 6049
+    },
+    {
+      "type": "chunk",
+      "requestId": "fd1a745b-b049-4b49-a79a-b4a99b7a5ec5",
+      "sessionId": "dbb8ed3a-705e-4909-bc53-0f98aa0f0915",
+      "ms": 6205
+    },
+    {
+      "type": "chunk",
+      "requestId": "fd1a745b-b049-4b49-a79a-b4a99b7a5ec5",
+      "sessionId": "dbb8ed3a-705e-4909-bc53-0f98aa0f0915",
+      "ms": 6208
+    },
+    {
+      "type": "chunk",
+      "requestId": "fd1a745b-b049-4b49-a79a-b4a99b7a5ec5",
+      "sessionId": "dbb8ed3a-705e-4909-bc53-0f98aa0f0915",
+      "ms": 6210
+    },
+    {
+      "type": "chunk",
+      "requestId": "fd1a745b-b049-4b49-a79a-b4a99b7a5ec5",
+      "sessionId": "dbb8ed3a-705e-4909-bc53-0f98aa0f0915",
+      "ms": 6212
+    },
+    {
+      "type": "chunk",
+      "requestId": "fd1a745b-b049-4b49-a79a-b4a99b7a5ec5",
+      "sessionId": "dbb8ed3a-705e-4909-bc53-0f98aa0f0915",
+      "ms": 6214
+    },
+    {
+      "type": "chunk",
+      "requestId": "fd1a745b-b049-4b49-a79a-b4a99b7a5ec5",
+      "sessionId": "dbb8ed3a-705e-4909-bc53-0f98aa0f0915",
+      "ms": 6216
+    },
+    {
+      "type": "chunk",
+      "requestId": "fd1a745b-b049-4b49-a79a-b4a99b7a5ec5",
+      "sessionId": "dbb8ed3a-705e-4909-bc53-0f98aa0f0915",
+      "ms": 6218
+    },
+    {
+      "type": "chunk",
+      "requestId": "fd1a745b-b049-4b49-a79a-b4a99b7a5ec5",
+      "sessionId": "dbb8ed3a-705e-4909-bc53-0f98aa0f0915",
+      "ms": 6220
+    },
+    {
+      "type": "chunk",
+      "requestId": "fd1a745b-b049-4b49-a79a-b4a99b7a5ec5",
+      "sessionId": "dbb8ed3a-705e-4909-bc53-0f98aa0f0915",
+      "ms": 6223
+    },
+    {
+      "type": "chunk",
+      "requestId": "fd1a745b-b049-4b49-a79a-b4a99b7a5ec5",
+      "sessionId": "dbb8ed3a-705e-4909-bc53-0f98aa0f0915",
+      "ms": 6225
+    },
+    {
+      "type": "chunk",
+      "requestId": "fd1a745b-b049-4b49-a79a-b4a99b7a5ec5",
+      "sessionId": "dbb8ed3a-705e-4909-bc53-0f98aa0f0915",
+      "ms": 6227
+    },
+    {
+      "type": "chunk",
+      "requestId": "fd1a745b-b049-4b49-a79a-b4a99b7a5ec5",
+      "sessionId": "dbb8ed3a-705e-4909-bc53-0f98aa0f0915",
+      "ms": 7319
+    },
+    {
+      "type": "chunk",
+      "requestId": "fd1a745b-b049-4b49-a79a-b4a99b7a5ec5",
+      "sessionId": "dbb8ed3a-705e-4909-bc53-0f98aa0f0915",
+      "ms": 7324
+    },
+    {
+      "type": "chunk",
+      "requestId": "fd1a745b-b049-4b49-a79a-b4a99b7a5ec5",
+      "sessionId": "dbb8ed3a-705e-4909-bc53-0f98aa0f0915",
+      "ms": 7326
+    },
+    {
+      "type": "chunk",
+      "requestId": "fd1a745b-b049-4b49-a79a-b4a99b7a5ec5",
+      "sessionId": "dbb8ed3a-705e-4909-bc53-0f98aa0f0915",
+      "ms": 7328
+    },
+    {
+      "type": "chunk",
+      "requestId": "fd1a745b-b049-4b49-a79a-b4a99b7a5ec5",
+      "sessionId": "dbb8ed3a-705e-4909-bc53-0f98aa0f0915",
+      "ms": 7331
+    },
+    {
+      "type": "chunk",
+      "requestId": "fd1a745b-b049-4b49-a79a-b4a99b7a5ec5",
+      "sessionId": "dbb8ed3a-705e-4909-bc53-0f98aa0f0915",
+      "ms": 7333
+    },
+    {
+      "type": "chunk",
+      "requestId": "fd1a745b-b049-4b49-a79a-b4a99b7a5ec5",
+      "sessionId": "dbb8ed3a-705e-4909-bc53-0f98aa0f0915",
+      "ms": 7335
+    },
+    {
+      "type": "chunk",
+      "requestId": "fd1a745b-b049-4b49-a79a-b4a99b7a5ec5",
+      "sessionId": "dbb8ed3a-705e-4909-bc53-0f98aa0f0915",
+      "ms": 7337
+    },
+    {
+      "type": "chunk",
+      "requestId": "fd1a745b-b049-4b49-a79a-b4a99b7a5ec5",
+      "sessionId": "dbb8ed3a-705e-4909-bc53-0f98aa0f0915",
+      "ms": 7340
+    },
+    {
+      "type": "chunk",
+      "requestId": "fd1a745b-b049-4b49-a79a-b4a99b7a5ec5",
+      "sessionId": "dbb8ed3a-705e-4909-bc53-0f98aa0f0915",
+      "ms": 7342
+    },
+    {
+      "type": "chunk",
+      "requestId": "fd1a745b-b049-4b49-a79a-b4a99b7a5ec5",
+      "sessionId": "dbb8ed3a-705e-4909-bc53-0f98aa0f0915",
+      "ms": 7343
+    },
+    {
+      "type": "chunk",
+      "requestId": "fd1a745b-b049-4b49-a79a-b4a99b7a5ec5",
+      "sessionId": "dbb8ed3a-705e-4909-bc53-0f98aa0f0915",
+      "ms": 7346
+    },
+    {
+      "type": "done",
+      "requestId": "fd1a745b-b049-4b49-a79a-b4a99b7a5ec5",
+      "sessionId": "dbb8ed3a-705e-4909-bc53-0f98aa0f0915",
+      "ms": 7348
+    }
+  ],
+  "elapsedMs": 7747
+}

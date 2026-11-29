@@ -1,0 +1,7 @@
+*.pdf binary
+*.png binary
+*.jpg binary
+*.m4a binary
+*.xlsx binary
+*.zip binary
+KNOWME-实测报告.html whitespace=-blank-at-eol

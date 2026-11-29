@@ -1,0 +1,50 @@
+{
+  "build": "0.27.0/e2c4562d28a389403497897dfa76b1d3bcc0abeda3daa4de9e52c1aa7dd94ffc",
+  "controls": [
+    {
+      "tag": "DIV",
+      "text": "",
+      "title": "",
+      "aria": null,
+      "test": "database-ops",
+      "class": "css-1nhs6dq",
+      "showing": true
+    },
+    {
+      "tag": "DIV",
+      "text": "",
+      "title": "添加视图：表格、看板或日历",
+      "aria": "添加数据库视图",
+      "test": "database-add-view-button",
+      "class": "database-view-button dv-icon-16 dv-hover",
+      "showing": true
+    },
+    {
+      "tag": "DATA-VIEW-HEADER-AREA-TEXT",
+      "text": "陈简看首屏",
+      "title": "",
+      "aria": null,
+      "test": "title",
+      "class": "css-1age63q",
+      "showing": true
+    },
+    {
+      "tag": "AFFINE-DATABASE-SELECT-CELL",
+      "text": "进行中",
+      "title": "",
+      "aria": null,
+      "test": "select",
+      "class": "",
+      "showing": true
+    },
+    {
+      "tag": "SPAN",
+      "text": "进行中",
+      "title": "",
+      "aria": null,
+      "test": "tag-selected",
+      "class": "select-selected",
+      "showing": true
+    }
+  ]
+}

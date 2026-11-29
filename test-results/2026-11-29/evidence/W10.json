@@ -1,0 +1,58 @@
+{
+  "build": "0.27.0/e2c4562d28a389403497897dfa76b1d3bcc0abeda3daa4de9e52c1aa7dd94ffc",
+  "caseId": "W10",
+  "question": "请根据现有材料创建一页「暂停和重开」，写二月暂停原因、十月重开条件和仍未开放公网的限制。",
+  "scope": {
+    "kind": "doc",
+    "workspaceId": "rp8xqtbrAmz_7_0dWwbaV",
+    "docId": "QvxQXu2Txe"
+  },
+  "activeSessionId": "aff3573e-ec8f-4a60-a74c-974d15689d9f",
+  "status": "error",
+  "mode": "chat",
+  "model": {
+    "provider": "openai",
+    "modelId": "gpt-6.2-astra",
+    "host": "hubway.cc"
+  },
+  "track": [
+    {
+      "status": "success",
+      "length": 0,
+      "ms": 0
+    },
+    {
+      "status": "loading",
+      "length": 0,
+      "ms": 287
+    },
+    {
+      "status": "error",
+      "length": 0,
+      "ms": 60394
+    }
+  ],
+  "messages": [
+    {
+      "role": "user",
+      "id": "",
+      "content": "请根据现有材料创建一页「暂停和重开」，写二月暂停原因、十月重开条件和仍未开放公网的限制。"
+    },
+    {
+      "role": "assistant",
+      "id": "",
+      "content": ""
+    }
+  ],
+  "events": [
+    {
+      "type": "error",
+      "requestId": "49a6509d-1338-489b-b964-758a962a2c86",
+      "sessionId": "aff3573e-ec8f-4a60-a74c-974d15689d9f",
+      "error": "AI 请求超时。",
+      "ms": 60319
+    }
+  ],
+  "error": "AI 请求超时。",
+  "elapsedMs": 60400
+}

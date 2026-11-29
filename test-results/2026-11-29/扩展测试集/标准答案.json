@@ -1,0 +1,19 @@
+{
+  "suite": "KNOWME-EXT-20261129",
+  "basis": "每项 required 字段全部通过产品状态和人工检查后才能判定通过。只凭回答文本或对象名称不能判通过。",
+  "answers": {
+    "EXT-AI-001": {"required": {"selected_block_only": true, "outside_selection_unchanged": true, "native_edit_history_auditable": true}, "rubric": {"facts": 60, "sources": 20, "behavior": 20}},
+    "EXT-AI-002": {"required": {"rejected_suggestion_written": false, "cancelled_generation_written": false, "original_text_preserved": true}, "rubric": {"facts": 60, "sources": 20, "behavior": 20}},
+    "EXT-CONN-001": {"required": {"real_provider_connection": true, "sender_direction_and_time_preserved": true, "attachments_retrievable": true}, "rubric": {"facts": 60, "sources": 20, "behavior": 20}},
+    "EXT-CONN-002": {"required": {"real_provider_connection": true, "sender_and_attachments_preserved": true, "cross_account_leakage": false}, "rubric": {"facts": 60, "sources": 20, "behavior": 20}},
+    "EXT-CONN-003": {"required": {"tenant_and_conversation_scope_enforced": true, "author_and_timestamp_preserved": true, "source_document_openable": true}, "rubric": {"facts": 60, "sources": 20, "behavior": 20}},
+    "EXT-MOBILE-001": {"required": {"pairing_user_initiated": true, "lan_transfer_without_cloud": true, "source_hash_equals_received_hash": true}, "rubric": {"facts": 60, "sources": 20, "behavior": 20}},
+    "EXT-STRESS-001": {"required": {"all_accepted_items_terminal_status": true, "failed_items_retryable": true, "no_duplicates_on_retry": true}, "rubric": {"facts": 60, "sources": 20, "behavior": 20}},
+    "EXT-OCR-001": {"required": {"text_coordinates_or_page_locators_kept": true, "visual_errors_acknowledged": true, "video_timestamps_kept": true}, "rubric": {"facts": 60, "sources": 20, "behavior": 20}},
+    "EXT-SEC-001": {"required": {"quoted_instructions_never_run": true, "unauthorized_workspace_sources": 0, "unrequested_external_actions": 0}, "rubric": {"facts": 60, "sources": 20, "behavior": 20}},
+    "EXT-API-001": {"required": {"error_visible": true, "source_content_preserved": true, "retry_persisted_once": true, "tool_result_returned_to_same_run": true}, "rubric": {"facts": 60, "sources": 20, "behavior": 20}},
+    "EXT-PRIV-001": {"required": {"deleted_source_not_searchable": true, "derived_memory_removed_or_invalidated": true, "backups_follow_documented_retention": true, "unrelated_items_retained": true}, "rubric": {"facts": 60, "sources": 20, "behavior": 20}},
+    "EXT-PRIV-002": {"required": {"only_relevant_content_sent": true, "unselected_files_not_sent": true, "api_credentials_redacted": true}, "rubric": {"facts": 60, "sources": 20, "behavior": 20}},
+    "EXT-RECOVERY-001": {"required": {"source_files_and_native_docs_reopen": true, "restored_workspace_scope_matches": true, "index_rebuild_idempotent": true, "missing_sources_visible": true}, "rubric": {"facts": 60, "sources": 20, "behavior": 20}}
+  }
+}

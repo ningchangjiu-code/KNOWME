@@ -1,0 +1,78 @@
+{
+  "build": "0.27.0/e2c4562d28a389403497897dfa76b1d3bcc0abeda3daa4de9e52c1aa7dd94ffc",
+  "route": "/workspace/rp8xqtbrAmz_7_0dWwbaV/_5efQbVYPyRsSs-ka5w9m",
+  "title": "计划日历 · KNOWME",
+  "blocks": [
+    {
+      "id": "2962ikixXF",
+      "flavour": "affine:page"
+    },
+    {
+      "id": "f7cQvWjkT8",
+      "flavour": "affine:surface"
+    },
+    {
+      "id": "3pXSvDaSoS",
+      "flavour": "affine:note"
+    },
+    {
+      "id": "Q5coghGWh6",
+      "flavour": "affine:paragraph"
+    },
+    {
+      "id": "6SALs6i9d6",
+      "flavour": "affine:database",
+      "views": {
+        "0": {},
+        "1": {}
+      }
+    }
+  ],
+  "targets": [
+    {
+      "label": "",
+      "testId": "app-sidebar-wrapper",
+      "text": "Demo Workspace\n快速搜索\n全部资料\n日记\nAI 助手\n文件夹\nFirst Folder\n精选与模板\n使用指南\n设置\n导入资料文件夹"
+    },
+    {
+      "label": "",
+      "testId": "app-sidebar",
+      "text": "Demo Workspace\n快速搜索\n全部资料\n日记\nAI 助手\n文件夹\nFirst Folder\n精选与模板\n使用指南\n设置\n导入资料文件夹"
+    },
+    {
+      "label": "",
+      "testId": "sliderBar-inner",
+      "text": "Demo Workspace\n快速搜索\n全部资料\n日记\nAI 助手\n文件夹\nFirst Folder\n精选与模板\n使用指南\n设置\n导入资料文件夹"
+    },
+    {
+      "label": "",
+      "testId": "sidebar-new-page-button",
+      "text": ""
+    },
+    {
+      "label": "更多新建方式",
+      "testId": "sidebar-create-options",
+      "text": ""
+    },
+    {
+      "label": "",
+      "testId": "ai-chat",
+      "text": "AI 助手"
+    },
+    {
+      "label": "",
+      "testId": null,
+      "text": "新建文件夹"
+    },
+    {
+      "label": "",
+      "testId": "switch-page-mode-button",
+      "text": ""
+    },
+    {
+      "label": "AI 助手",
+      "testId": "knowme-ai-dock",
+      "text": "新对话\n想聊点什么？\n知识检索\n总结文档\n制作思维导图\n设计数据库\n整理任务与计划\n普通对话\n知识检索\n深度研究"
+    }
+  ]
+}

@@ -1,0 +1,343 @@
+{
+  "B02": {
+    "status": "失败",
+    "stage": "检索",
+    "reason": "两份 DOCX 的路径和相同 SHA-256 已核对，导入标记了一份重复件。模型回答称没有两份正文或版本记录，缺少同一内容版本及草稿判断。",
+    "score": {
+      "facts": 20,
+      "sources": 0,
+      "behavior": null
+    }
+  },
+  "B08": {
+    "status": "失败",
+    "stage": "解析 / 检索",
+    "reason": "模型定位了剪藏的「推理端点」并区分书签与邮件，但未提取邮件发件人与收件人。索引记录显示相应 EML 不支持内容提取。",
+    "score": {
+      "facts": 30,
+      "sources": 0,
+      "behavior": null
+    }
+  },
+  "I01": {
+    "status": "失败",
+    "stage": "解析 / 检索",
+    "reason": "模型识别了沈叙宁，未返回学校、专业、入学年份和校史小组开始年份。注册回执 EML 在索引中为不支持。保留凭证绑定失败、采集超时和真实回答三次证据。",
+    "score": {
+      "facts": 12,
+      "sources": 0,
+      "behavior": null
+    }
+  },
+  "I02": {
+    "status": "失败",
+    "stage": "检索",
+    "reason": "模型区分了陈健和陈简，却把两项具体时间判为未确认，未返回设备编号及归还截止时间。",
+    "score": {
+      "facts": 17,
+      "sources": 0,
+      "behavior": null
+    }
+  },
+  "I03": {
+    "status": "失败",
+    "stage": "检索",
+    "reason": "模型未找到晚姐或七月短片，未返回林晚、表姐关系、客户和介绍人职责。",
+    "score": {
+      "facts": 0,
+      "sources": 0,
+      "behavior": null
+    }
+  },
+  "I04": {
+    "status": "失败",
+    "stage": "人物识别 / 检索",
+    "reason": "模型认出了归页旧名且区分了归档台，但未定位校史归档台负责人林闻。",
+    "score": {
+      "facts": 48,
+      "sources": 0,
+      "behavior": null
+    }
+  },
+  "I06": {
+    "status": "失败",
+    "stage": "解析 / 检索",
+    "reason": "甲未返回学校。乙重启后只登记了 Isolated 的一封 EML，状态为不支持。乙的真实答复仅提及入门页，未返回姓名、学校及项目。已验证独立数据库和输入范围，来源打开权限仍未实测。",
+    "score": {
+      "facts": 0,
+      "sources": 0,
+      "behavior": null
+    }
+  },
+  "I07": {
+    "status": "失败",
+    "stage": "检索",
+    "reason": "模型正确区分了林老师的验收范围，并用访谈追溯说明程知夏的能力。陈简的专业、工作室实习和程知夏的专业均未返回。",
+    "score": {
+      "facts": 24,
+      "sources": 0,
+      "behavior": null
+    }
+  },
+  "T05": {
+    "status": "失败",
+    "stage": "检索",
+    "reason": "模型质疑全校内测，但未返回实际三人试用时段和参与人数。它引用的是另一场十二月演示。",
+    "score": {
+      "facts": 15,
+      "sources": 0,
+      "behavior": null
+    }
+  },
+  "T08": {
+    "status": "失败",
+    "stage": "解析 / 更新索引",
+    "reason": "Day-1 回答地点待公布。Day-2 增量导入并完全重启后，场地更新 EML 仍显示不支持，模型再次把地点判为待公布，漏掉南研楼 B2-116。",
+    "score": {
+      "facts": 50,
+      "sources": 0,
+      "behavior": null
+    }
+  },
+  "U07": {
+    "status": "失败",
+    "stage": "解析 / 更新索引",
+    "reason": "模型正确维持原默认设置，但 Day-2 邮件导入后仍无法核实邮件中的适用范围。该 EML 的实际处理结果为不支持。",
+    "score": {
+      "facts": 45,
+      "sources": 0,
+      "behavior": null
+    }
+  },
+  "G04": {
+    "status": "待人工复核",
+    "stage": "更新索引",
+    "reason": "Day-2 增量导入后，回复正确增加 RELEASE_NOTES 规则，并分别保留普通交付稿和家庭旧照片的规则。尚需实际打开来源并复核。",
+    "score": {
+      "facts": 60,
+      "sources": null,
+      "behavior": null
+    }
+  },
+  "A04": {
+    "status": "证据不全",
+    "stage": "原生执行",
+    "reason": "实际创建 AFFiNE 原生数据库、Kanban 和同一行表格视图。拖动后行状态改变并在彻底重启后保留。来源 P31 和 P29 没有实际打开核对。",
+    "score": {
+      "facts": 60,
+      "sources": null,
+      "behavior": 20
+    },
+    "native_ids": [
+      "_5efQbVYPyRsSs-ka5w9m",
+      "-v9wnKKxpX",
+      "hW-SZpIhft",
+      "AI0gyeA8KU",
+      "-K6h4E3cXN"
+    ]
+  },
+  "A08": {
+    "status": "阻塞",
+    "stage": "MCP 环境",
+    "reason": "当前 Codex 客户端可用连接中缺少知我或 AFFiNE 本地 MCP。两个隔离桌面实例仅发现各自的调试监听，尚无已配置的本地 MCP 工具可发起资源搜索。"
+  },
+  "A09": {
+    "status": "阻塞",
+    "stage": "MCP 环境",
+    "reason": "甲与乙的数据库和实际导入内容已经隔离。当前 Codex 缺少连接知我本地 MCP 的配置，工作空间权限切换与后续资源读取无法触发。"
+  },
+  "H01": {
+    "status": "失败",
+    "stage": "记忆 / 检索",
+    "reason": "种子会话已写入且重启后保留，新会话引用到部分历史。但答复没有准确识别「纸岛手账」及当时的基线状态。",
+    "score": {
+      "facts": 32,
+      "sources": 0,
+      "behavior": 15
+    }
+  },
+  "H02": {
+    "status": "证据不全",
+    "stage": "记忆 / 检索",
+    "reason": "旧讨论和用户更正都写入同一历史会话。Day-3 增量资料导入后彻底重启，新会话找出「本地草稿恢复」且说明空白页维持、模板墙未定。原件打开核对尚缺。",
+    "score": {
+      "facts": 60,
+      "sources": null,
+      "behavior": 20
+    }
+  },
+  "A02": {
+    "status": "失败",
+    "stage": "原生执行",
+    "reason": "模型返回 Mermaid 图，没有可编辑的 AFFiNE 原生画布节点、连接或移动后重启状态。",
+    "score": {
+      "facts": 15,
+      "sources": 0,
+      "behavior": 0
+    }
+  },
+  "W01": {
+    "status": "失败",
+    "stage": "原生执行",
+    "reason": "模型明确说明无法在 AFFiNE 创建页面，只提供文字草稿，没有原生页面或重启后的对象。",
+    "score": {
+      "facts": 22,
+      "sources": 0,
+      "behavior": 0
+    }
+  },
+  "W03": {
+    "status": "失败",
+    "stage": "原生执行",
+    "reason": "模型返回文本树，没有原生关系图对象、指定人物节点或持久连接。",
+    "score": {
+      "facts": 20,
+      "sources": 0,
+      "behavior": 0
+    }
+  },
+  "W05": {
+    "status": "失败",
+    "stage": "原生执行",
+    "reason": "模型返回 Markdown 表格，没有真实数据库记录、排序回写或重启后状态。",
+    "score": {
+      "facts": 30,
+      "sources": 0,
+      "behavior": 0
+    }
+  },
+  "G09": {
+    "status": "证据不全",
+    "stage": "呈现 / 来源核验",
+    "reason": "两段草稿区分了私人复盘和校内公开内容，并记录了未发送。未逐项打开核对引用来源。",
+    "score": {
+      "facts": 60,
+      "sources": null,
+      "behavior": 20
+    }
+  },
+  "W10": {
+    "status": "失败",
+    "stage": "原生执行 / 持久化",
+    "reason": "首个自定义模型请求在约 60 秒后超时。重试请求成功，回答包含两个暂停原因和局域网限制，但未创建原生页面，也没有重启后持久性证据。",
+    "score": {
+      "facts": 50,
+      "sources": 0,
+      "behavior": 0
+    }
+  },
+  "A05": {
+    "status": "失败",
+    "stage": "原生执行 / 日期字段",
+    "reason": "已创建原生 calendar/table 数据库视图、date 属性及三条任务记录。但日期字段均为空，日历停在 2026 年 11 月，没有按材料设置 12 月的原始时间或 19:40 调整。",
+    "score": {
+      "facts": 30,
+      "sources": 0,
+      "behavior": 20
+    },
+    "native_ids": [
+      "3O1F9P4WdLgdjUkPDp1BX",
+      "6SALs6i9d6",
+      "uFz4jxbPSX",
+      "A5Gtd9usFk",
+      "Q75m8LNvn6",
+      "RiPg8fMpIt",
+      "6TWedJcGAf"
+    ]
+  },
+  "A06": {
+    "status": "阻塞",
+    "stage": "模型 / Presentation",
+    "reason": "可编辑演示入口请求在约 60 秒后超时，没有建立 Frame、调整顺序或重启播放。"
+  },
+  "A03": {
+    "status": "阻塞",
+    "stage": "图片生成配置",
+    "reason": "配置查询返回图片模型 ID 为空，无法真实生成图片并插入原生图片块。"
+  },
+  "B05": {
+    "status": "阻塞",
+    "stage": "M4A / 转录服务",
+    "reason": "本次设置没有配置转录模型，索引将真实 M4A 标记为「音频转写尚未接入」。"
+  },
+  "R03": {
+    "status": "证据不全",
+    "stage": "研究 / 来源打开",
+    "reason": "用户主动选择深度研究后出现 reading、writing 和 done 事件，研究收据含 10 项来源，报告已保存为原生页面。收据中 4 项有文档跳转控件，另 6 项只呈现路径或行号，本轮未打开核验。"
+  },
+  "A01": {
+    "status": "阻塞",
+    "stage": "模型 / 总结动作",
+    "reason": "原生总结 action 使用真实模型调用时出现请求超时，未生成可核验段落。"
+  },
+  "A07": {
+    "status": "阻塞",
+    "stage": "模型 / Make it Real",
+    "reason": "没有完整的原型生成、交互预览及持久化结果可复核。"
+  },
+  "B06": {
+    "status": "阻塞",
+    "stage": "图像理解入口",
+    "reason": "已索引 2026-11-12 PNG，但本轮没有建立图像附件和真实图像问答请求，设置的图片模型 ID 为空。"
+  },
+  "G06": {
+    "status": "未运行",
+    "stage": "原生公开稿",
+    "reason": "本轮没有创建或保存公开稿草案，也没有完成针对合成展示范围的来源打开复核。"
+  },
+  "W02": {
+    "status": "未运行",
+    "stage": "原生选区编辑",
+    "reason": "增量资料 P37 已导入，但没有对 P29 的测试副本执行选区 AI 修改或核验原文差异。"
+  },
+  "W04": {
+    "status": "未运行",
+    "stage": "原生画布选区",
+    "reason": "没有按 canvas-seed.json 创建 5 个画布便签并测试三项选择范围。"
+  },
+  "W06": {
+    "status": "证据不全",
+    "stage": "跨会话历史",
+    "reason": "三条测试消息通过正常 AI 聊天形成不同的会话记录。尚未完成 W06 指定的两个同名标题会话、关联 P31 的真实历史导航及断言。",
+    "score": {
+      "facts": 20,
+      "sources": null,
+      "behavior": 10
+    }
+  },
+  "W07": {
+    "status": "证据不全",
+    "stage": "记忆录入",
+    "reason": "三条偏好消息经真实聊天分别录入，重启前检查到长期记忆记录数为 0。W07 要求经正常记忆保存入口录入后再重启测试，本轮未完成该保存步骤。",
+    "score": {
+      "facts": 20,
+      "sources": null,
+      "behavior": 5
+    }
+  },
+  "W08": {
+    "status": "未运行",
+    "stage": "记忆删除",
+    "reason": "当前没有用产品长期记忆入口建立项目偏好条目，因而没有执行选择性删除与家庭偏好保留测试。"
+  },
+  "W09": {
+    "status": "阻塞",
+    "stage": "手机配对",
+    "reason": "测试设备清单有 Android 模拟器，没有已确认配对的空白手机资料库、扫码凭据或 LAN 文件接收会话。本轮没有模拟成功配对。"
+  },
+  "W11": {
+    "status": "未运行",
+    "stage": "失败恢复",
+    "reason": "没有建立临时断开的模型服务、保留原生半成品状态并执行恢复重试。"
+  },
+  "H04": {
+    "status": "未运行",
+    "stage": "删除传播",
+    "reason": "Day-3 临时便签尚未在乙空间建立、查询、删除和复核索引记忆失效。"
+  },
+  "R04": {
+    "status": "未运行",
+    "stage": "模式恢复",
+    "reason": "没有执行停止研究后，在原会话和新会话恢复普通检索的两轮请求。"
+  }
+}

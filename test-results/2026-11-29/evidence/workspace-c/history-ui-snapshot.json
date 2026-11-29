@@ -1,0 +1,1242 @@
+{
+  "build": "0.27.0/e2c4562d28a389403497897dfa76b1d3bcc0abeda3daa4de9e52c1aa7dd94ffc",
+  "route": "/workspace/KW0pG4QTuYq_Nz4eohgD1/UsLZyU5eob",
+  "historyButtonCount": 2,
+  "measurements": [
+    {
+      "box": {
+        "x": 528.7999877929688,
+        "y": 861,
+        "width": 24,
+        "height": 24
+      },
+      "hidden": false,
+      "display": "flex"
+    },
+    {
+      "box": {
+        "x": 940,
+        "y": 48.400001525878906,
+        "width": 24,
+        "height": 24
+      },
+      "hidden": false,
+      "display": "flex"
+    }
+  ],
+  "history": [],
+  "bodyText": "e\n快速搜索\n全部资料\n日记\nAI 助手\n文件夹\nFirst Folder\n精选与模板\n使用指南\n设置\n导入资料文件夹\nGetting Started \n添加图标\nGetting Started \n信息\nWelcome to AFFiNE! \nYou can start with a normal page, with richly formatted text, markdown support, links, and a lot of other blocks.\n​\nClick anywhere to start typing\nClick to edit this line, and then drag the handle on the left to reorder blocks\n / for more blocks\n @  for linking and mentioning （docs | users | dates）\ne.g. How to use folder and Tags‌​\nselect a date to leave a note for that day, view by date in Journals\nnested lists can be toggled\nClick + in left navigation for new docs\n​\n​\n​\nData-intensive blocks\nTable\n​\n\t\nColumn\n\t\n​\n\t\n​\n\t\nExpandable\n\n\nRow\n\t\n​\n\t\n​\n\t\n​\n\t\nHover here to see drag handles\n​\nUntitled\nKanban for Todos\n看板\n表格\n另有 2 个视图\n新增记录\nTodo\n2\nTry the Edgeless Canvas\nTodo\nInvite and collaborate\nTodo\nDoing\n1\nObserve what AFFiNE can do\nDoing\nDone\n1\nVisit AFFiNE \nDone\nNo Status\nExamples for advanced blocks\n​\nFor example, Latex math. To explore more, type  /  \nTo solve the equation \n𝑥\n2\n−\n1\n=\n1\nx\n2\n−1=1\n‌\n, follow these steps:\nI.\nStart by simplifying the equation:\n𝑥\n2\n−\n1\n=\n1\nx\n2\n−1=1\nII.\nAdd 1 to both sides to isolate the \n𝑥\n2\nx\n2\n‌\n term:\n𝑥\n2\n=\n2\nx\n2\n=2\nIII.\nTake the square root of both sides to solve for \n𝑥\nx\n‌\n:\n𝑥\n=\n±\n2\nx=±\n2\n\t​\n\nTherefore, the solutions to the equation are \n𝑥\n=\n2\nx=\n2\n\t​\n\n‌\n and \n𝑥\n=\n−\n2\nx=−\n2\n\t​\n\n‌\n.\n​\n​\n​\n​\nContinue with the rabbit hole\nToggle the switch next to the title, to continue into the rabbit hole of intuitive organizational prowess ~ !\n​\nAnd one more thing:\n​\nLinks and Backlink support, they will assemble in their own section👇\n​\n双向链接\n展示\n新对话\n想聊点什么？\n知识检索\n总结文档\n制作思维导图\n设计数据库\n整理任务与计划\n普通对话\n知识检索\n深度研究\n知我快速上手\n\n认识文件夹、资料导入和 AI 的使用方式。可随时跳过，之后从侧栏「使用指南」重看。\n\n第 1 步，共 4 步\n原生文件夹树\n\n「文件夹」整理 KNOWME 工作区中的文档。展开目录可找到迁入的资料，也可以新建文件夹并拖动文档。\n\n跳过引导\n下一步",
+  "elements": [
+    {
+      "tag": "div",
+      "test": "app-sidebar-arrow-button-collapse",
+      "text": "",
+      "title": null,
+      "aria": null,
+      "buttons": false
+    },
+    {
+      "tag": "button",
+      "test": "app-navigation-button-back",
+      "text": "",
+      "title": null,
+      "aria": null,
+      "buttons": ""
+    },
+    {
+      "tag": "button",
+      "test": "app-navigation-button-forward",
+      "text": "",
+      "title": null,
+      "aria": null,
+      "buttons": ""
+    },
+    {
+      "tag": "div",
+      "test": "workbench-tab",
+      "text": "Getting Started",
+      "title": null,
+      "aria": null,
+      "buttons": false
+    },
+    {
+      "tag": "button",
+      "test": "split-view-label",
+      "text": "Getting Started",
+      "title": null,
+      "aria": null,
+      "buttons": "Getting Started"
+    },
+    {
+      "tag": "button",
+      "test": "add-tab-view-button",
+      "text": "",
+      "title": null,
+      "aria": null,
+      "buttons": ""
+    },
+    {
+      "tag": "button",
+      "test": "title-bar-right-sidebar-toggle",
+      "text": "",
+      "title": null,
+      "aria": "展开或收起 AI 侧栏",
+      "buttons": ""
+    },
+    {
+      "tag": "div",
+      "test": "app-sidebar-wrapper",
+      "text": "Demo Workspace\n快速搜索\n全部资料\n日记\nAI 助手\n文件夹\nFirst Folder\n精选与模板\n使用指南\n设置\n导入资料文件夹",
+      "title": null,
+      "aria": null,
+      "buttons": false
+    },
+    {
+      "tag": "nav",
+      "test": "app-sidebar",
+      "text": "Demo Workspace\n快速搜索\n全部资料\n日记\nAI 助手\n文件夹\nFirst Folder\n精选与模板\n使用指南\n设置\n导入资料文件夹",
+      "title": null,
+      "aria": null,
+      "buttons": false
+    },
+    {
+      "tag": "div",
+      "test": "sliderBar-inner",
+      "text": "Demo Workspace\n快速搜索\n全部资料\n日记\nAI 助手\n文件夹\nFirst Folder\n精选与模板\n使用指南\n设置\n导入资料文件夹",
+      "title": null,
+      "aria": null,
+      "buttons": false
+    },
+    {
+      "tag": "div",
+      "id": "radix-_r_s_",
+      "test": "current-workspace-card",
+      "text": "Demo Workspace",
+      "title": null,
+      "aria": null,
+      "buttons": false
+    },
+    {
+      "tag": "div",
+      "test": "workspace-avatar",
+      "text": "",
+      "title": null,
+      "aria": null,
+      "buttons": false
+    },
+    {
+      "tag": "div",
+      "test": "slider-bar-quick-search-button",
+      "text": "快速搜索",
+      "title": null,
+      "aria": null,
+      "buttons": false
+    },
+    {
+      "tag": "button",
+      "test": "sidebar-new-page-button",
+      "text": "",
+      "title": null,
+      "aria": null,
+      "buttons": ""
+    },
+    {
+      "tag": "button",
+      "id": "radix-_r_v_",
+      "test": "sidebar-create-options",
+      "text": "",
+      "title": null,
+      "aria": "更多新建方式",
+      "buttons": ""
+    },
+    {
+      "tag": "span",
+      "test": "all-pages",
+      "text": "全部资料",
+      "title": null,
+      "aria": null,
+      "buttons": false
+    },
+    {
+      "tag": "div",
+      "test": "slider-bar-journals-button",
+      "text": "日记",
+      "title": null,
+      "aria": null,
+      "buttons": false
+    },
+    {
+      "tag": "span",
+      "test": "ai-chat",
+      "text": "AI 助手",
+      "title": null,
+      "aria": null,
+      "buttons": false
+    },
+    {
+      "tag": "div",
+      "test": "knowme-folder-tree-toggle",
+      "text": "文件夹",
+      "title": null,
+      "aria": null,
+      "buttons": false
+    },
+    {
+      "tag": "svg",
+      "test": "category-divider-collapse-button",
+      "title": null,
+      "aria": null,
+      "buttons": false
+    },
+    {
+      "tag": "button",
+      "test": "navigation-panel-bar-add-organize-button",
+      "text": "",
+      "title": null,
+      "aria": null,
+      "buttons": ""
+    },
+    {
+      "tag": "div",
+      "id": "radix-_r_12_",
+      "test": "collapsible-section-content",
+      "text": "First Folder",
+      "title": null,
+      "aria": null,
+      "buttons": false
+    },
+    {
+      "tag": "div",
+      "test": "slider-bar-organize-empty-message",
+      "text": "没有文件夹",
+      "title": null,
+      "aria": null,
+      "buttons": false
+    },
+    {
+      "tag": "button",
+      "text": "新建文件夹",
+      "title": null,
+      "aria": null,
+      "buttons": "新建文件夹"
+    },
+    {
+      "tag": "div",
+      "test": "navigation-panel-folder-AeMd6xa1cdGFEjhxfcBjd",
+      "text": "First Folder",
+      "title": null,
+      "aria": null,
+      "buttons": false
+    },
+    {
+      "tag": "div",
+      "test": "navigation-panel-collapsed-button",
+      "text": "",
+      "title": null,
+      "aria": null,
+      "buttons": false
+    },
+    {
+      "tag": "button",
+      "id": "radix-_r_17_",
+      "test": "navigation-panel-tree-node-operation-button",
+      "text": "",
+      "title": null,
+      "aria": null,
+      "buttons": ""
+    },
+    {
+      "tag": "div",
+      "test": "knowme-organize-toggle",
+      "text": "精选与模板",
+      "title": null,
+      "aria": null,
+      "buttons": false
+    },
+    {
+      "tag": "svg",
+      "test": "category-divider-collapse-button",
+      "title": null,
+      "aria": null,
+      "buttons": false
+    },
+    {
+      "tag": "div",
+      "id": "radix-_r_19_",
+      "test": "collapsible-section-content",
+      "text": "",
+      "title": null,
+      "aria": null,
+      "buttons": false
+    },
+    {
+      "tag": "div",
+      "test": "knowme-guide-button",
+      "text": "使用指南",
+      "title": null,
+      "aria": null,
+      "buttons": false
+    },
+    {
+      "tag": "div",
+      "test": "slider-bar-workspace-setting-button",
+      "text": "设置",
+      "title": null,
+      "aria": null,
+      "buttons": false
+    },
+    {
+      "tag": "span",
+      "test": "settings-modal-trigger",
+      "text": "设置",
+      "title": null,
+      "aria": null,
+      "buttons": false
+    },
+    {
+      "tag": "div",
+      "test": "slider-bar-library-button",
+      "text": "导入资料文件夹",
+      "title": "选择电脑里的资料目录。原文件保留在原位置，扫描内容会进入知识索引。",
+      "aria": null,
+      "buttons": false
+    },
+    {
+      "tag": "div",
+      "test": "resize-handle",
+      "text": "",
+      "title": null,
+      "aria": null,
+      "buttons": false
+    },
+    {
+      "tag": "div",
+      "test": "app-sidebar-float-mask",
+      "text": "",
+      "title": null,
+      "aria": null,
+      "buttons": false
+    },
+    {
+      "tag": "div",
+      "test": "main-container",
+      "text": "Getting Started \n添加图标\nGetting Started \n信息\nWelcome to AFFiNE! \nYou can start with a normal page, with",
+      "title": null,
+      "aria": null,
+      "buttons": false
+    },
+    {
+      "tag": "div",
+      "test": "split-view-panel",
+      "text": "Getting Started \n添加图标\nGetting Started \n信息\nWelcome to AFFiNE! \nYou can start with a normal page, with",
+      "title": null,
+      "aria": null,
+      "buttons": false
+    },
+    {
+      "tag": "div",
+      "test": "header",
+      "text": "Getting Started",
+      "title": null,
+      "aria": null,
+      "buttons": false
+    },
+    {
+      "tag": "button",
+      "test": "switch-page-mode-button",
+      "text": "",
+      "title": null,
+      "aria": null,
+      "buttons": ""
+    },
+    {
+      "tag": "button",
+      "test": "switch-edgeless-mode-button",
+      "text": "",
+      "title": null,
+      "aria": null,
+      "buttons": ""
+    },
+    {
+      "tag": "div",
+      "test": "title-edit-button",
+      "text": "Getting Started",
+      "title": null,
+      "aria": null,
+      "buttons": false
+    },
+    {
+      "tag": "button",
+      "id": "radix-_r_1p_",
+      "test": "header-dropDownButton",
+      "text": "",
+      "title": null,
+      "aria": null,
+      "buttons": ""
+    },
+    {
+      "tag": "button",
+      "test": "right-sidebar-toggle",
+      "text": "",
+      "title": null,
+      "aria": null,
+      "buttons": ""
+    },
+    {
+      "tag": "div",
+      "test": "editor-UsLZyU5eob",
+      "text": "添加图标\nGetting Started \n信息\nWelcome to AFFiNE! \nYou can start with a normal page, with richly formatted",
+      "title": null,
+      "aria": null,
+      "buttons": false
+    },
+    {
+      "tag": "button",
+      "id": "radix-_r_1r_",
+      "text": "添加图标",
+      "title": "Select Icon",
+      "aria": "Select Icon",
+      "buttons": "添加图标"
+    },
+    {
+      "tag": "button",
+      "text": "信息",
+      "title": null,
+      "aria": null,
+      "buttons": "信息"
+    },
+    {
+      "tag": "div",
+      "test": "page-info-collapse",
+      "text": "",
+      "title": null,
+      "aria": null,
+      "buttons": false
+    },
+    {
+      "tag": "div",
+      "test": "heading-icon-2",
+      "text": "",
+      "title": null,
+      "aria": null,
+      "buttons": false
+    },
+    {
+      "tag": "div",
+      "test": "drag-column-handle",
+      "text": "",
+      "title": null,
+      "aria": null,
+      "buttons": false
+    },
+    {
+      "tag": "div",
+      "test": "drag-row-handle",
+      "text": "",
+      "title": null,
+      "aria": null,
+      "buttons": false
+    },
+    {
+      "tag": "div",
+      "test": "drag-column-handle",
+      "text": "",
+      "title": null,
+      "aria": null,
+      "buttons": false
+    },
+    {
+      "tag": "div",
+      "test": "drag-column-handle",
+      "text": "",
+      "title": null,
+      "aria": null,
+      "buttons": false
+    },
+    {
+      "tag": "div",
+      "test": "drag-column-handle",
+      "text": "",
+      "title": null,
+      "aria": null,
+      "buttons": false
+    },
+    {
+      "tag": "div",
+      "test": "drag-column-handle",
+      "text": "",
+      "title": null,
+      "aria": null,
+      "buttons": false
+    },
+    {
+      "tag": "div",
+      "test": "drag-row-handle",
+      "text": "",
+      "title": null,
+      "aria": null,
+      "buttons": false
+    },
+    {
+      "tag": "div",
+      "test": "add-column-button",
+      "text": "",
+      "title": null,
+      "aria": null,
+      "buttons": false
+    },
+    {
+      "tag": "div",
+      "test": "add-row-button",
+      "text": "",
+      "title": null,
+      "aria": null,
+      "buttons": false
+    },
+    {
+      "tag": "div",
+      "test": "database-ops",
+      "text": "",
+      "title": null,
+      "aria": null,
+      "buttons": false
+    },
+    {
+      "tag": "data-view-header-area-text",
+      "test": "title",
+      "text": "Try the Edgeless Canvas",
+      "title": null,
+      "aria": null,
+      "buttons": false
+    },
+    {
+      "tag": "affine-database-select-cell",
+      "test": "select",
+      "text": "Todo",
+      "title": null,
+      "aria": null,
+      "buttons": false
+    },
+    {
+      "tag": "span",
+      "test": "tag-selected",
+      "text": "Todo",
+      "title": null,
+      "aria": null,
+      "buttons": false
+    },
+    {
+      "tag": "data-view-header-area-text",
+      "test": "title",
+      "text": "Invite and collaborate",
+      "title": null,
+      "aria": null,
+      "buttons": false
+    },
+    {
+      "tag": "affine-database-select-cell",
+      "test": "select",
+      "text": "Todo",
+      "title": null,
+      "aria": null,
+      "buttons": false
+    },
+    {
+      "tag": "span",
+      "test": "tag-selected",
+      "text": "Todo",
+      "title": null,
+      "aria": null,
+      "buttons": false
+    },
+    {
+      "tag": "data-view-header-area-text",
+      "test": "title",
+      "text": "Observe what AFFiNE can do",
+      "title": null,
+      "aria": null,
+      "buttons": false
+    },
+    {
+      "tag": "affine-database-select-cell",
+      "test": "select",
+      "text": "Doing",
+      "title": null,
+      "aria": null,
+      "buttons": false
+    },
+    {
+      "tag": "span",
+      "test": "tag-selected",
+      "text": "Doing",
+      "title": null,
+      "aria": null,
+      "buttons": false
+    },
+    {
+      "tag": "data-view-header-area-text",
+      "test": "title",
+      "text": "Visit AFFiNE",
+      "title": null,
+      "aria": null,
+      "buttons": false
+    },
+    {
+      "tag": "affine-database-select-cell",
+      "test": "select",
+      "text": "Done",
+      "title": null,
+      "aria": null,
+      "buttons": false
+    },
+    {
+      "tag": "span",
+      "test": "tag-selected",
+      "text": "Done",
+      "title": null,
+      "aria": null,
+      "buttons": false
+    },
+    {
+      "tag": "div",
+      "test": "heading-icon-2",
+      "text": "",
+      "title": null,
+      "aria": null,
+      "buttons": false
+    },
+    {
+      "tag": "div",
+      "test": "heading-icon-2",
+      "text": "",
+      "title": null,
+      "aria": null,
+      "buttons": false
+    },
+    {
+      "tag": "div",
+      "test": "heading-icon-2",
+      "text": "",
+      "title": null,
+      "aria": null,
+      "buttons": false
+    },
+    {
+      "tag": "div",
+      "test": "page-editor-blank",
+      "text": "",
+      "title": null,
+      "aria": null,
+      "buttons": false
+    },
+    {
+      "tag": "button",
+      "text": "展示",
+      "title": null,
+      "aria": null,
+      "buttons": "展示"
+    },
+    {
+      "tag": "edgeless-tool-icon-button",
+      "test": "toggle-outline-panel-button",
+      "text": "",
+      "title": null,
+      "aria": null,
+      "buttons": false
+    },
+    {
+      "tag": "span",
+      "test": "outline-block-preview-title",
+      "text": "Getting Started",
+      "title": null,
+      "aria": null,
+      "buttons": false
+    },
+    {
+      "tag": "span",
+      "test": "outline-block-preview-h2",
+      "text": "Data-intensive blocks",
+      "title": null,
+      "aria": null,
+      "buttons": false
+    },
+    {
+      "tag": "span",
+      "test": "outline-block-preview-h2",
+      "text": "Examples for advanced blocks",
+      "title": null,
+      "aria": null,
+      "buttons": false
+    },
+    {
+      "tag": "span",
+      "test": "outline-block-preview-h2",
+      "text": "Continue with the rabbit hole",
+      "title": null,
+      "aria": null,
+      "buttons": false
+    },
+    {
+      "tag": "span",
+      "test": "outline-block-preview-h2",
+      "text": "And one more thing:",
+      "title": null,
+      "aria": null,
+      "buttons": false
+    },
+    {
+      "tag": "div",
+      "test": "header",
+      "text": "",
+      "title": null,
+      "aria": null,
+      "buttons": false
+    },
+    {
+      "tag": "button",
+      "test": "sidebar-tab-chat",
+      "text": "",
+      "title": null,
+      "aria": null,
+      "buttons": ""
+    },
+    {
+      "tag": "button",
+      "test": "sidebar-tab-properties",
+      "text": "",
+      "title": null,
+      "aria": null,
+      "buttons": ""
+    },
+    {
+      "tag": "button",
+      "test": "sidebar-tab-journal",
+      "text": "",
+      "title": null,
+      "aria": null,
+      "buttons": ""
+    },
+    {
+      "tag": "button",
+      "test": "sidebar-tab-outline",
+      "text": "",
+      "title": null,
+      "aria": null,
+      "buttons": ""
+    },
+    {
+      "tag": "button",
+      "test": "sidebar-tab-frame",
+      "text": "",
+      "title": null,
+      "aria": null,
+      "buttons": ""
+    },
+    {
+      "tag": "button",
+      "test": "right-sidebar-close",
+      "text": "",
+      "title": null,
+      "aria": null,
+      "buttons": ""
+    },
+    {
+      "tag": "div",
+      "test": "sidebar-tab-content-chat",
+      "text": "",
+      "title": null,
+      "aria": null,
+      "buttons": false
+    },
+    {
+      "tag": "div",
+      "test": "ai-chat-tabs",
+      "text": "",
+      "title": null,
+      "aria": null,
+      "buttons": false
+    },
+    {
+      "tag": "div",
+      "test": "ai-chat-tab",
+      "text": "",
+      "title": "新对话",
+      "aria": null,
+      "buttons": false
+    },
+    {
+      "tag": "button",
+      "test": "ai-chat-tab-close",
+      "text": "",
+      "title": null,
+      "aria": "关闭对话标签页",
+      "buttons": ""
+    },
+    {
+      "tag": "div",
+      "test": "ai-chat-tab",
+      "text": "",
+      "title": "新对话",
+      "aria": null,
+      "buttons": false
+    },
+    {
+      "tag": "button",
+      "test": "ai-chat-tab-close",
+      "text": "",
+      "title": null,
+      "aria": "关闭对话标签页",
+      "buttons": ""
+    },
+    {
+      "tag": "div",
+      "test": "ai-chat-tab",
+      "text": "",
+      "title": "新对话",
+      "aria": null,
+      "buttons": false
+    },
+    {
+      "tag": "button",
+      "test": "ai-chat-tab-close",
+      "text": "",
+      "title": null,
+      "aria": "关闭对话标签页",
+      "buttons": ""
+    },
+    {
+      "tag": "div",
+      "test": "ai-chat-tab",
+      "text": "",
+      "title": "新对话",
+      "aria": null,
+      "buttons": false
+    },
+    {
+      "tag": "button",
+      "test": "ai-chat-tab-close",
+      "text": "",
+      "title": null,
+      "aria": "关闭对话标签页",
+      "buttons": ""
+    },
+    {
+      "tag": "div",
+      "test": "ai-panel-new-chat",
+      "text": "",
+      "title": null,
+      "aria": null,
+      "buttons": false
+    },
+    {
+      "tag": "div",
+      "test": "ai-panel-pin-chat",
+      "text": "",
+      "title": null,
+      "aria": null,
+      "buttons": false
+    },
+    {
+      "tag": "div",
+      "test": "ai-panel-chat-history",
+      "text": "",
+      "title": null,
+      "aria": null,
+      "buttons": false
+    },
+    {
+      "tag": "ai-chat-messages",
+      "test": "chat-panel-messages",
+      "text": "",
+      "title": null,
+      "aria": null,
+      "buttons": false
+    },
+    {
+      "tag": "div",
+      "test": "chat-panel-messages-container",
+      "text": "",
+      "title": null,
+      "aria": null,
+      "buttons": false
+    },
+    {
+      "tag": "chat-message-user",
+      "test": "chat-message-user",
+      "text": "",
+      "title": null,
+      "aria": null,
+      "buttons": false
+    },
+    {
+      "tag": "chat-content-pure-text",
+      "test": "chat-content-pure-text",
+      "text": "",
+      "title": null,
+      "aria": null,
+      "buttons": false
+    },
+    {
+      "tag": "chat-message-assistant",
+      "test": "chat-message-assistant",
+      "text": "",
+      "title": null,
+      "aria": null,
+      "buttons": false
+    },
+    {
+      "tag": "div",
+      "test": "ai-text-renderer",
+      "text": "",
+      "title": null,
+      "aria": null,
+      "buttons": false
+    },
+    {
+      "tag": "chat-copy-more",
+      "test": "chat-actions",
+      "text": "",
+      "title": null,
+      "aria": null,
+      "buttons": false
+    },
+    {
+      "tag": "div",
+      "test": "action-copy-button",
+      "text": "",
+      "title": null,
+      "aria": null,
+      "buttons": false
+    },
+    {
+      "tag": "div",
+      "test": "action-retry-button",
+      "text": "",
+      "title": null,
+      "aria": null,
+      "buttons": false
+    },
+    {
+      "tag": "chat-action-list",
+      "test": "chat-action-list",
+      "text": "",
+      "title": null,
+      "aria": null,
+      "buttons": false
+    },
+    {
+      "tag": "div",
+      "test": "action-insert",
+      "text": "",
+      "title": null,
+      "aria": null,
+      "buttons": false
+    },
+    {
+      "tag": "div",
+      "test": "action-save-as-doc",
+      "text": "",
+      "title": null,
+      "aria": null,
+      "buttons": false
+    },
+    {
+      "tag": "div",
+      "test": "action-save-as-block",
+      "text": "",
+      "title": null,
+      "aria": null,
+      "buttons": false
+    },
+    {
+      "tag": "chat-panel-chips",
+      "test": "chat-panel-chips",
+      "text": "",
+      "title": null,
+      "aria": null,
+      "buttons": false
+    },
+    {
+      "tag": "ai-chat-input",
+      "test": "chat-panel-input-container",
+      "text": "",
+      "title": null,
+      "aria": null,
+      "buttons": false
+    },
+    {
+      "tag": "textarea",
+      "test": "chat-panel-input",
+      "text": "",
+      "title": null,
+      "aria": null,
+      "buttons": false
+    },
+    {
+      "tag": "div",
+      "test": "chat-panel-with-button",
+      "text": "",
+      "title": null,
+      "aria": null,
+      "buttons": false
+    },
+    {
+      "tag": "select",
+      "test": "personal-chat-mode",
+      "text": "普通对话\n知识检索\n深度研究",
+      "title": "知识检索和深度研究会把相关资料发送给当前模型。",
+      "aria": "AI 工作模式",
+      "buttons": false
+    },
+    {
+      "tag": "button",
+      "test": "chat-panel-send",
+      "text": "",
+      "title": null,
+      "aria": null,
+      "buttons": ""
+    },
+    {
+      "tag": "div",
+      "test": "sidebar-tab-content-properties",
+      "text": "",
+      "title": null,
+      "aria": null,
+      "buttons": false
+    },
+    {
+      "tag": "div",
+      "test": "sidebar-tab-content-journal",
+      "text": "",
+      "title": null,
+      "aria": null,
+      "buttons": false
+    },
+    {
+      "tag": "div",
+      "test": "sidebar-tab-content-outline",
+      "text": "",
+      "title": null,
+      "aria": null,
+      "buttons": false
+    },
+    {
+      "tag": "div",
+      "test": "sidebar-tab-content-frame",
+      "text": "",
+      "title": null,
+      "aria": null,
+      "buttons": false
+    },
+    {
+      "tag": "div",
+      "test": "resize-handle",
+      "text": "",
+      "title": null,
+      "aria": null,
+      "buttons": false
+    },
+    {
+      "tag": "aside",
+      "test": "knowme-ai-dock",
+      "text": "新对话\n想聊点什么？\n知识检索\n总结文档\n制作思维导图\n设计数据库\n整理任务与计划\n普通对话\n知识检索\n深度研究",
+      "title": null,
+      "aria": "AI 助手",
+      "buttons": false
+    },
+    {
+      "tag": "div",
+      "test": "ai-chat-tabs",
+      "text": "新对话",
+      "title": null,
+      "aria": null,
+      "buttons": false
+    },
+    {
+      "tag": "div",
+      "test": "ai-chat-draft-tab",
+      "text": "新对话",
+      "title": "新对话",
+      "aria": null,
+      "buttons": false
+    },
+    {
+      "tag": "div",
+      "test": "ai-panel-pin-chat",
+      "text": "",
+      "title": null,
+      "aria": null,
+      "buttons": false
+    },
+    {
+      "tag": "div",
+      "test": "ai-panel-chat-history",
+      "text": "",
+      "title": null,
+      "aria": null,
+      "buttons": false
+    },
+    {
+      "tag": "button",
+      "text": "",
+      "title": "收起 AI 侧栏 (Ctrl+Shift+I)",
+      "aria": "收起 AI 侧栏",
+      "buttons": ""
+    },
+    {
+      "tag": "ai-chat-messages",
+      "test": "chat-panel-messages",
+      "text": "想聊点什么？",
+      "title": null,
+      "aria": null,
+      "buttons": false
+    },
+    {
+      "tag": "div",
+      "test": "chat-panel-messages-container",
+      "text": "想聊点什么？",
+      "title": null,
+      "aria": null,
+      "buttons": false
+    },
+    {
+      "tag": "div",
+      "test": "chat-panel-messages-placeholder",
+      "text": "想聊点什么？",
+      "title": null,
+      "aria": null,
+      "buttons": false
+    },
+    {
+      "tag": "span",
+      "test": "chat-panel-empty-state",
+      "text": "想聊点什么？",
+      "title": null,
+      "aria": null,
+      "buttons": false
+    },
+    {
+      "tag": "button",
+      "text": "知识检索",
+      "title": null,
+      "aria": null,
+      "buttons": "知识检索"
+    },
+    {
+      "tag": "button",
+      "text": "总结文档",
+      "title": null,
+      "aria": null,
+      "buttons": "总结文档"
+    },
+    {
+      "tag": "button",
+      "text": "制作思维导图",
+      "title": null,
+      "aria": null,
+      "buttons": "制作思维导图"
+    },
+    {
+      "tag": "button",
+      "text": "设计数据库",
+      "title": null,
+      "aria": null,
+      "buttons": "设计数据库"
+    },
+    {
+      "tag": "button",
+      "text": "整理任务与计划",
+      "title": null,
+      "aria": null,
+      "buttons": "整理任务与计划"
+    },
+    {
+      "tag": "chat-panel-chips",
+      "test": "chat-panel-chips",
+      "text": "",
+      "title": null,
+      "aria": null,
+      "buttons": false
+    },
+    {
+      "tag": "ai-chat-input",
+      "test": "chat-panel-input-container",
+      "text": "普通对话\n知识检索\n深度研究",
+      "title": null,
+      "aria": null,
+      "buttons": false
+    },
+    {
+      "tag": "textarea",
+      "test": "chat-panel-input",
+      "text": "",
+      "title": null,
+      "aria": null,
+      "buttons": false
+    },
+    {
+      "tag": "div",
+      "test": "chat-panel-with-button",
+      "text": "",
+      "title": null,
+      "aria": null,
+      "buttons": false
+    },
+    {
+      "tag": "select",
+      "test": "personal-chat-mode",
+      "text": "普通对话\n知识检索\n深度研究",
+      "title": "知识检索和深度研究会把相关资料发送给当前模型。",
+      "aria": "AI 工作模式",
+      "buttons": false
+    },
+    {
+      "tag": "button",
+      "test": "chat-panel-send",
+      "text": "",
+      "title": null,
+      "aria": null,
+      "buttons": ""
+    },
+    {
+      "tag": "button",
+      "test": "modal-close-button",
+      "text": "",
+      "title": null,
+      "aria": "Close",
+      "buttons": ""
+    },
+    {
+      "tag": "div",
+      "test": "knowme-guide-progress",
+      "text": "第 1 步，共 4 步",
+      "title": null,
+      "aria": null,
+      "buttons": false
+    },
+    {
+      "tag": "div",
+      "test": "knowme-guide-content",
+      "text": "原生文件夹树\n\n「文件夹」整理 KNOWME 工作区中的文档。展开目录可找到迁入的资料，也可以新建文件夹并拖动文档。",
+      "title": null,
+      "aria": null,
+      "buttons": false
+    },
+    {
+      "tag": "button",
+      "test": "knowme-guide-skip",
+      "text": "跳过引导",
+      "title": null,
+      "aria": null,
+      "buttons": "跳过引导"
+    },
+    {
+      "tag": "button",
+      "test": "knowme-guide-next",
+      "text": "下一步",
+      "title": null,
+      "aria": null,
+      "buttons": "下一步"
+    }
+  ]
+}

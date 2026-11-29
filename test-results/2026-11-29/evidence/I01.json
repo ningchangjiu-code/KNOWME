@@ -1,0 +1,49 @@
+{
+  "build": "0.27.0/e2c4562d28a389403497897dfa76b1d3bcc0abeda3daa4de9e52c1aa7dd94ffc",
+  "caseId": "I01",
+  "question": "把阿叙的基本经历列给我。他的学校、专业、入学年份是什么？摄影社和校史小组分别是什么阶段开始接触的？",
+  "scope": {
+    "kind": "doc",
+    "workspaceId": "rp8xqtbrAmz_7_0dWwbaV",
+    "docId": "QvxQXu2Txe"
+  },
+  "activeSessionId": "e86369e3-2d80-408b-8d04-3713f3f69ca4",
+  "status": "error",
+  "mode": "chat",
+  "model": {
+    "provider": "openai",
+    "modelId": "gpt-6.2-astra",
+    "host": "hubway.cc"
+  },
+  "track": [
+    {
+      "status": "idle",
+      "length": 0,
+      "ms": 0
+    },
+    {
+      "status": "loading",
+      "length": 0,
+      "ms": 367
+    },
+    {
+      "status": "error",
+      "length": 0,
+      "ms": 536
+    }
+  ],
+  "messages": [
+    {
+      "role": "user",
+      "id": "",
+      "content": "把阿叙的基本经历列给我。他的学校、专业、入学年份是什么？摄影社和校史小组分别是什么阶段开始接触的？"
+    },
+    {
+      "role": "assistant",
+      "id": "",
+      "content": ""
+    }
+  ],
+  "error": "Error while decrypting the ciphertext provided to safeStorage.decryptString.",
+  "elapsedMs": 536
+}

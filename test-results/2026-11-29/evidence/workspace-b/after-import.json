@@ -1,0 +1,47 @@
+{
+  "route": "/workspace/r3DMQBDuFv7xIwYcphk3o/RtZu-MF33G",
+  "label": "Getting Started · KNOWME",
+  "model": {
+    "provider": "openai",
+    "modelId": "gpt-6.2-astra",
+    "timeoutMs": 60000,
+    "hasApiKey": false,
+    "host": "hubway.cc"
+  },
+  "library": {
+    "enabled": false,
+    "folders": [
+      {
+        "path": "D:\\AFFiNE\\TestData\\knowme-suite-20261129\\baseline\\import-b\\Isolated",
+        "name": "Isolated",
+        "status": "active",
+        "fileCount": 1,
+        "indexedCount": 0,
+        "failedCount": 0,
+        "lastSyncedAt": "2026-11-29T11:21:45.349Z"
+      }
+    ],
+    "ignorePatterns": [],
+    "indexedCount": 0,
+    "queuedCount": 0,
+    "problemCount": 1,
+    "files": [
+      {
+        "path": "D:\\AFFiNE\\TestData\\knowme-suite-20261129\\baseline\\import-b\\Isolated\\Email\\Re_社团摊位.eml",
+        "name": "Re_社团摊位.eml",
+        "extension": ".eml",
+        "size": 477,
+        "status": "unsupported",
+        "error": "当前格式暂不支持内容提取。",
+        "relativePath": "Email\\Re_社团摊位.eml",
+        "sha256": "82d806722e40907778972861e474591a293e5d05dab9b5b346d295dcf04e2dc6"
+      }
+    ]
+  },
+  "build": "0.27.0/e2c4562d28a389403497897dfa76b1d3bcc0abeda3daa4de9e52c1aa7dd94ffc",
+  "browser": "Chrome/142.0.7444.265",
+  "profile": "D:\\AFFiNE\\TestData\\knowme-suite-20261129\\baseline\\profile-b",
+  "workspaces": [
+    "local\\r3DMQBDuFv7xIwYcphk3o\\storage.db"
+  ]
+}

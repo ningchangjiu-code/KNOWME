@@ -1,0 +1,11 @@
+{
+  "build": "0.27.0/e2c4562d28a389403497897dfa76b1d3bcc0abeda3daa4de9e52c1aa7dd94ffc",
+  "caseId": "A04",
+  "question": "用归页的准备事项建一个原生看板，分待做、进行中、完成。把「陈简看首屏」放待做。",
+  "before": {
+    "path": "/workspace/rp8xqtbrAmz_7_0dWwbaV/QvxQXu2Txe",
+    "title": "Getting Started · KNOWME"
+  },
+  "planPreview": "创建到\n当前工作区中的新数据库文档\n全新的本地工作区\n需求\n归页\n准备事项\n视图 · 看板\n字段 · 标题 · 状态 (单选: 待做 / 进行中 / 完成)\n1 条记录\n重新生成方案\n创建数据库",
+  "pastSelection": "database"
+}

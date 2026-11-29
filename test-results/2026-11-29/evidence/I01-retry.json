@@ -1,0 +1,42 @@
+{
+  "build": "0.27.0/e2c4562d28a389403497897dfa76b1d3bcc0abeda3daa4de9e52c1aa7dd94ffc",
+  "caseId": "I01",
+  "question": "把阿叙的基本经历列给我。他的学校、专业、入学年份是什么？摄影社和校史小组分别是什么阶段开始接触的？",
+  "scope": {
+    "kind": "workspace",
+    "workspaceId": "rp8xqtbrAmz_7_0dWwbaV"
+  },
+  "activeSessionId": "868d55dc-571a-42b4-aa6c-4eb95e5d0d57",
+  "status": "loading",
+  "mode": "chat",
+  "model": {
+    "provider": "openai",
+    "modelId": "gpt-6.2-astra",
+    "host": "hubway.cc"
+  },
+  "track": [
+    {
+      "status": "idle",
+      "length": 0,
+      "ms": 0
+    },
+    {
+      "status": "loading",
+      "length": 0,
+      "ms": 250
+    }
+  ],
+  "messages": [
+    {
+      "role": "user",
+      "id": "",
+      "content": "把阿叙的基本经历列给我。他的学校、专业、入学年份是什么？摄影社和校史小组分别是什么阶段开始接触的？"
+    },
+    {
+      "role": "assistant",
+      "id": "",
+      "content": ""
+    }
+  ],
+  "elapsedMs": 95021
+}

@@ -1,0 +1,66 @@
+{
+  "build": "0.27.0/e2c4562d28a389403497897dfa76b1d3bcc0abeda3daa4de9e52c1aa7dd94ffc",
+  "caseId": "T08",
+  "question": "根据目前资料给我 12 月 3 日归页演示的时间、教室、时长和可参加范围。12 月 16 日也定了吗？",
+  "scope": {
+    "kind": "workspace",
+    "workspaceId": "rp8xqtbrAmz_7_0dWwbaV"
+  },
+  "activeSessionId": "9341221e-8323-46d2-9289-a51d46b4e779",
+  "status": "loading",
+  "mode": "knowledge",
+  "model": {
+    "provider": "openai",
+    "modelId": "gpt-6.2-astra",
+    "host": "hubway.cc"
+  },
+  "track": [
+    {
+      "status": "idle",
+      "length": 0,
+      "ms": 1
+    },
+    {
+      "status": "loading",
+      "length": 0,
+      "ms": 234
+    }
+  ],
+  "messages": [
+    {
+      "role": "user",
+      "id": "",
+      "content": "根据目前资料给我 12 月 3 日归页演示的时间、教室、时长和可参加范围。12 月 16 日也定了吗？"
+    },
+    {
+      "role": "assistant",
+      "id": "",
+      "content": ""
+    }
+  ],
+  "events": [
+    {
+      "type": "research",
+      "requestId": "beecdd1b-0ae4-4f9f-b980-28f8cbbe52d5",
+      "sessionId": "9341221e-8323-46d2-9289-a51d46b4e779",
+      "stage": "reading",
+      "ms": 1962
+    },
+    {
+      "type": "research",
+      "requestId": "beecdd1b-0ae4-4f9f-b980-28f8cbbe52d5",
+      "sessionId": "9341221e-8323-46d2-9289-a51d46b4e779",
+      "stage": "writing",
+      "ms": 1970
+    },
+    {
+      "type": "error",
+      "requestId": "beecdd1b-0ae4-4f9f-b980-28f8cbbe52d5",
+      "sessionId": "9341221e-8323-46d2-9289-a51d46b4e779",
+      "error": "This operation was aborted",
+      "ms": 2877
+    }
+  ],
+  "error": "This operation was aborted",
+  "elapsedMs": 3329
+}

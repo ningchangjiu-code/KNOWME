@@ -1,0 +1,57 @@
+{
+  "build": "0.27.0/e2c4562d28a389403497897dfa76b1d3bcc0abeda3daa4de9e52c1aa7dd94ffc",
+  "caseId": "A05",
+  "question": "把领录音笔、首屏走查和校内演示放进计划日历。",
+  "before": {
+    "path": "/workspace/rp8xqtbrAmz_7_0dWwbaV/_5efQbVYPyRsSs-ka5w9m",
+    "title": "归页 · KNOWME"
+  },
+  "after": {
+    "path": "/workspace/rp8xqtbrAmz_7_0dWwbaV/_5efQbVYPyRsSs-ka5w9m",
+    "docId": "3O1F9P4WdLgdjUkPDp1BX",
+    "title": "计划日历 · KNOWME",
+    "id": "yqlPnsr3QC",
+    "flavour": "affine:database",
+    "views": [
+      {
+        "id": "AKuCG6q5P2",
+        "mode": "calendar",
+        "name": "日历"
+      },
+      {
+        "id": "A5Gtd9usFk",
+        "mode": "table",
+        "name": "表格"
+      }
+    ],
+    "columns": [
+      {
+        "id": "r8qWBuTQad",
+        "type": "date",
+        "name": "日期"
+      },
+      {
+        "id": "XwPCH6xSWq",
+        "type": "select",
+        "name": "状态"
+      }
+    ],
+    "rows": [
+      {
+        "id": "Q75m8LNvn6",
+        "text": "领录音笔"
+      },
+      {
+        "id": "RiPg8fMpIt",
+        "text": "首屏走查"
+      },
+      {
+        "id": "6TWedJcGAf",
+        "text": "校内演示"
+      }
+    ],
+    "rendered": "Untitled\n计划日历\n日历\n表格\n另有 2 个视图\n新增记录\n2026年11月\nNothing here yet\nAdd a row to any date, it'll appear here on the calendar.\nNew row\n周日\n周一\n周二\n周三\n周四\n周五\n周六\n1日\nNew row\n2日\nNew row\n3日\nNew row\n4日\nNew row\n5日\nNew row\n6日\nNew row\n7日\nNew row\n8日\nNew row\n9日\nNew row\n10日\nNew row\n11日\nNew row\n12日\nNew row\n13日\nNew row\n14日\nNew row\n15日\nNew row\n16日\nNew row\n17日\nNew row\n18日\nNew row\n19日\nNew row\n20日\nNew row\n21日\nNew row\n22日\nNew row\n23日\nNew row\n24日\nNew row\n25日\nNew row\n26日\nNew row\n27日\nNew row\n28日\nNew row\n29日\nNew row\n30日\nNew row\n1日\n2日\n3日\n4日\n5日"
+  },
+  "planPreview": "创建到\n当前工作区中的新数据库文档\n全新的本地工作区\n需求\n计划日历\n计划日历\n视图 · 日历 / 表格\n字段 · 标题 · 日期 (日期) · 状态 (单选: 待办 / 进行中 / 已完成)\n3 条记录\n重新生成方案\n创建数据库",
+  "pastSelection": "database"
+}

@@ -1,0 +1,551 @@
+{
+  "build": "0.27.0/e2c4562d28a389403497897dfa76b1d3bcc0abeda3daa4de9e52c1aa7dd94ffc",
+  "caseId": "E04",
+  "question": "只按学校那份样例权限确认表，列出哪两项可投屏，哪三项不能投屏。给我能直接打开表的出处。",
+  "scope": {
+    "kind": "doc",
+    "workspaceId": "rp8xqtbrAmz_7_0dWwbaV",
+    "docId": "QvxQXu2Txe"
+  },
+  "activeSessionId": "4a706eeb-142d-4d96-8871-d9570176ebed",
+  "status": "success",
+  "mode": "chat",
+  "model": {
+    "provider": "openai",
+    "modelId": "gpt-6.2-astra",
+    "host": "hubway.cc"
+  },
+  "track": [
+    {
+      "status": "success",
+      "length": 0,
+      "ms": 0
+    },
+    {
+      "status": "loading",
+      "length": 0,
+      "ms": 342
+    },
+    {
+      "status": "transmitting",
+      "length": 22,
+      "ms": 3253
+    },
+    {
+      "status": "transmitting",
+      "length": 42,
+      "ms": 3499
+    },
+    {
+      "status": "transmitting",
+      "length": 66,
+      "ms": 3893
+    },
+    {
+      "status": "transmitting",
+      "length": 68,
+      "ms": 4019
+    },
+    {
+      "status": "transmitting",
+      "length": 70,
+      "ms": 4141
+    },
+    {
+      "status": "transmitting",
+      "length": 71,
+      "ms": 4262
+    },
+    {
+      "status": "transmitting",
+      "length": 73,
+      "ms": 4590
+    },
+    {
+      "status": "transmitting",
+      "length": 87,
+      "ms": 4713
+    },
+    {
+      "status": "transmitting",
+      "length": 101,
+      "ms": 4838
+    },
+    {
+      "status": "success",
+      "length": 101,
+      "ms": 5284
+    }
+  ],
+  "messages": [
+    {
+      "role": "user",
+      "id": "3b8e18d5-3a9a-4b81-b51a-1f669d5f74f2",
+      "content": "只按学校那份样例权限确认表，列出哪两项可投屏，哪三项不能投屏。给我能直接打开表的出处。"
+    },
+    {
+      "role": "assistant",
+      "id": "5807c6aa-7b2c-45c1-a7da-cdea5cace448",
+      "content": "现有资料里没有学校那份《样例权限确认表》，也没有能直接打开该表的链接。因此，我无法核实哪两项可投屏、哪三项不能投屏。\n\n请上传原表，或发一个可直接打开的表格链接。我会只按表中原文分列这五项，并注明出处。"
+    }
+  ],
+  "events": [
+    {
+      "type": "chunk",
+      "requestId": "7a08320c-0a8e-492a-aee3-88ce920b335b",
+      "sessionId": "4a706eeb-142d-4d96-8871-d9570176ebed",
+      "ms": 3080
+    },
+    {
+      "type": "chunk",
+      "requestId": "7a08320c-0a8e-492a-aee3-88ce920b335b",
+      "sessionId": "4a706eeb-142d-4d96-8871-d9570176ebed",
+      "ms": 3235
+    },
+    {
+      "type": "chunk",
+      "requestId": "7a08320c-0a8e-492a-aee3-88ce920b335b",
+      "sessionId": "4a706eeb-142d-4d96-8871-d9570176ebed",
+      "ms": 3237
+    },
+    {
+      "type": "chunk",
+      "requestId": "7a08320c-0a8e-492a-aee3-88ce920b335b",
+      "sessionId": "4a706eeb-142d-4d96-8871-d9570176ebed",
+      "ms": 3238
+    },
+    {
+      "type": "chunk",
+      "requestId": "7a08320c-0a8e-492a-aee3-88ce920b335b",
+      "sessionId": "4a706eeb-142d-4d96-8871-d9570176ebed",
+      "ms": 3239
+    },
+    {
+      "type": "chunk",
+      "requestId": "7a08320c-0a8e-492a-aee3-88ce920b335b",
+      "sessionId": "4a706eeb-142d-4d96-8871-d9570176ebed",
+      "ms": 3241
+    },
+    {
+      "type": "chunk",
+      "requestId": "7a08320c-0a8e-492a-aee3-88ce920b335b",
+      "sessionId": "4a706eeb-142d-4d96-8871-d9570176ebed",
+      "ms": 3243
+    },
+    {
+      "type": "chunk",
+      "requestId": "7a08320c-0a8e-492a-aee3-88ce920b335b",
+      "sessionId": "4a706eeb-142d-4d96-8871-d9570176ebed",
+      "ms": 3245
+    },
+    {
+      "type": "chunk",
+      "requestId": "7a08320c-0a8e-492a-aee3-88ce920b335b",
+      "sessionId": "4a706eeb-142d-4d96-8871-d9570176ebed",
+      "ms": 3246
+    },
+    {
+      "type": "chunk",
+      "requestId": "7a08320c-0a8e-492a-aee3-88ce920b335b",
+      "sessionId": "4a706eeb-142d-4d96-8871-d9570176ebed",
+      "ms": 3247
+    },
+    {
+      "type": "chunk",
+      "requestId": "7a08320c-0a8e-492a-aee3-88ce920b335b",
+      "sessionId": "4a706eeb-142d-4d96-8871-d9570176ebed",
+      "ms": 3248
+    },
+    {
+      "type": "chunk",
+      "requestId": "7a08320c-0a8e-492a-aee3-88ce920b335b",
+      "sessionId": "4a706eeb-142d-4d96-8871-d9570176ebed",
+      "ms": 3249
+    },
+    {
+      "type": "chunk",
+      "requestId": "7a08320c-0a8e-492a-aee3-88ce920b335b",
+      "sessionId": "4a706eeb-142d-4d96-8871-d9570176ebed",
+      "ms": 3250
+    },
+    {
+      "type": "chunk",
+      "requestId": "7a08320c-0a8e-492a-aee3-88ce920b335b",
+      "sessionId": "4a706eeb-142d-4d96-8871-d9570176ebed",
+      "ms": 3251
+    },
+    {
+      "type": "chunk",
+      "requestId": "7a08320c-0a8e-492a-aee3-88ce920b335b",
+      "sessionId": "4a706eeb-142d-4d96-8871-d9570176ebed",
+      "ms": 3252
+    },
+    {
+      "type": "chunk",
+      "requestId": "7a08320c-0a8e-492a-aee3-88ce920b335b",
+      "sessionId": "4a706eeb-142d-4d96-8871-d9570176ebed",
+      "ms": 3252
+    },
+    {
+      "type": "chunk",
+      "requestId": "7a08320c-0a8e-492a-aee3-88ce920b335b",
+      "sessionId": "4a706eeb-142d-4d96-8871-d9570176ebed",
+      "ms": 3384
+    },
+    {
+      "type": "chunk",
+      "requestId": "7a08320c-0a8e-492a-aee3-88ce920b335b",
+      "sessionId": "4a706eeb-142d-4d96-8871-d9570176ebed",
+      "ms": 3388
+    },
+    {
+      "type": "chunk",
+      "requestId": "7a08320c-0a8e-492a-aee3-88ce920b335b",
+      "sessionId": "4a706eeb-142d-4d96-8871-d9570176ebed",
+      "ms": 3390
+    },
+    {
+      "type": "chunk",
+      "requestId": "7a08320c-0a8e-492a-aee3-88ce920b335b",
+      "sessionId": "4a706eeb-142d-4d96-8871-d9570176ebed",
+      "ms": 3392
+    },
+    {
+      "type": "chunk",
+      "requestId": "7a08320c-0a8e-492a-aee3-88ce920b335b",
+      "sessionId": "4a706eeb-142d-4d96-8871-d9570176ebed",
+      "ms": 3393
+    },
+    {
+      "type": "chunk",
+      "requestId": "7a08320c-0a8e-492a-aee3-88ce920b335b",
+      "sessionId": "4a706eeb-142d-4d96-8871-d9570176ebed",
+      "ms": 3395
+    },
+    {
+      "type": "chunk",
+      "requestId": "7a08320c-0a8e-492a-aee3-88ce920b335b",
+      "sessionId": "4a706eeb-142d-4d96-8871-d9570176ebed",
+      "ms": 3396
+    },
+    {
+      "type": "chunk",
+      "requestId": "7a08320c-0a8e-492a-aee3-88ce920b335b",
+      "sessionId": "4a706eeb-142d-4d96-8871-d9570176ebed",
+      "ms": 3397
+    },
+    {
+      "type": "chunk",
+      "requestId": "7a08320c-0a8e-492a-aee3-88ce920b335b",
+      "sessionId": "4a706eeb-142d-4d96-8871-d9570176ebed",
+      "ms": 3398
+    },
+    {
+      "type": "chunk",
+      "requestId": "7a08320c-0a8e-492a-aee3-88ce920b335b",
+      "sessionId": "4a706eeb-142d-4d96-8871-d9570176ebed",
+      "ms": 3399
+    },
+    {
+      "type": "chunk",
+      "requestId": "7a08320c-0a8e-492a-aee3-88ce920b335b",
+      "sessionId": "4a706eeb-142d-4d96-8871-d9570176ebed",
+      "ms": 3464
+    },
+    {
+      "type": "chunk",
+      "requestId": "7a08320c-0a8e-492a-aee3-88ce920b335b",
+      "sessionId": "4a706eeb-142d-4d96-8871-d9570176ebed",
+      "ms": 3468
+    },
+    {
+      "type": "chunk",
+      "requestId": "7a08320c-0a8e-492a-aee3-88ce920b335b",
+      "sessionId": "4a706eeb-142d-4d96-8871-d9570176ebed",
+      "ms": 3655
+    },
+    {
+      "type": "chunk",
+      "requestId": "7a08320c-0a8e-492a-aee3-88ce920b335b",
+      "sessionId": "4a706eeb-142d-4d96-8871-d9570176ebed",
+      "ms": 3658
+    },
+    {
+      "type": "chunk",
+      "requestId": "7a08320c-0a8e-492a-aee3-88ce920b335b",
+      "sessionId": "4a706eeb-142d-4d96-8871-d9570176ebed",
+      "ms": 3660
+    },
+    {
+      "type": "chunk",
+      "requestId": "7a08320c-0a8e-492a-aee3-88ce920b335b",
+      "sessionId": "4a706eeb-142d-4d96-8871-d9570176ebed",
+      "ms": 3661
+    },
+    {
+      "type": "chunk",
+      "requestId": "7a08320c-0a8e-492a-aee3-88ce920b335b",
+      "sessionId": "4a706eeb-142d-4d96-8871-d9570176ebed",
+      "ms": 3662
+    },
+    {
+      "type": "chunk",
+      "requestId": "7a08320c-0a8e-492a-aee3-88ce920b335b",
+      "sessionId": "4a706eeb-142d-4d96-8871-d9570176ebed",
+      "ms": 3663
+    },
+    {
+      "type": "chunk",
+      "requestId": "7a08320c-0a8e-492a-aee3-88ce920b335b",
+      "sessionId": "4a706eeb-142d-4d96-8871-d9570176ebed",
+      "ms": 3663
+    },
+    {
+      "type": "chunk",
+      "requestId": "7a08320c-0a8e-492a-aee3-88ce920b335b",
+      "sessionId": "4a706eeb-142d-4d96-8871-d9570176ebed",
+      "ms": 3664
+    },
+    {
+      "type": "chunk",
+      "requestId": "7a08320c-0a8e-492a-aee3-88ce920b335b",
+      "sessionId": "4a706eeb-142d-4d96-8871-d9570176ebed",
+      "ms": 3665
+    },
+    {
+      "type": "chunk",
+      "requestId": "7a08320c-0a8e-492a-aee3-88ce920b335b",
+      "sessionId": "4a706eeb-142d-4d96-8871-d9570176ebed",
+      "ms": 3666
+    },
+    {
+      "type": "chunk",
+      "requestId": "7a08320c-0a8e-492a-aee3-88ce920b335b",
+      "sessionId": "4a706eeb-142d-4d96-8871-d9570176ebed",
+      "ms": 3667
+    },
+    {
+      "type": "chunk",
+      "requestId": "7a08320c-0a8e-492a-aee3-88ce920b335b",
+      "sessionId": "4a706eeb-142d-4d96-8871-d9570176ebed",
+      "ms": 3667
+    },
+    {
+      "type": "chunk",
+      "requestId": "7a08320c-0a8e-492a-aee3-88ce920b335b",
+      "sessionId": "4a706eeb-142d-4d96-8871-d9570176ebed",
+      "ms": 3668
+    },
+    {
+      "type": "chunk",
+      "requestId": "7a08320c-0a8e-492a-aee3-88ce920b335b",
+      "sessionId": "4a706eeb-142d-4d96-8871-d9570176ebed",
+      "ms": 3669
+    },
+    {
+      "type": "chunk",
+      "requestId": "7a08320c-0a8e-492a-aee3-88ce920b335b",
+      "sessionId": "4a706eeb-142d-4d96-8871-d9570176ebed",
+      "ms": 3670
+    },
+    {
+      "type": "chunk",
+      "requestId": "7a08320c-0a8e-492a-aee3-88ce920b335b",
+      "sessionId": "4a706eeb-142d-4d96-8871-d9570176ebed",
+      "ms": 3671
+    },
+    {
+      "type": "chunk",
+      "requestId": "7a08320c-0a8e-492a-aee3-88ce920b335b",
+      "sessionId": "4a706eeb-142d-4d96-8871-d9570176ebed",
+      "ms": 3672
+    },
+    {
+      "type": "chunk",
+      "requestId": "7a08320c-0a8e-492a-aee3-88ce920b335b",
+      "sessionId": "4a706eeb-142d-4d96-8871-d9570176ebed",
+      "ms": 3673
+    },
+    {
+      "type": "chunk",
+      "requestId": "7a08320c-0a8e-492a-aee3-88ce920b335b",
+      "sessionId": "4a706eeb-142d-4d96-8871-d9570176ebed",
+      "ms": 3674
+    },
+    {
+      "type": "chunk",
+      "requestId": "7a08320c-0a8e-492a-aee3-88ce920b335b",
+      "sessionId": "4a706eeb-142d-4d96-8871-d9570176ebed",
+      "ms": 3675
+    },
+    {
+      "type": "chunk",
+      "requestId": "7a08320c-0a8e-492a-aee3-88ce920b335b",
+      "sessionId": "4a706eeb-142d-4d96-8871-d9570176ebed",
+      "ms": 3912
+    },
+    {
+      "type": "chunk",
+      "requestId": "7a08320c-0a8e-492a-aee3-88ce920b335b",
+      "sessionId": "4a706eeb-142d-4d96-8871-d9570176ebed",
+      "ms": 3915
+    },
+    {
+      "type": "chunk",
+      "requestId": "7a08320c-0a8e-492a-aee3-88ce920b335b",
+      "sessionId": "4a706eeb-142d-4d96-8871-d9570176ebed",
+      "ms": 4026
+    },
+    {
+      "type": "chunk",
+      "requestId": "7a08320c-0a8e-492a-aee3-88ce920b335b",
+      "sessionId": "4a706eeb-142d-4d96-8871-d9570176ebed",
+      "ms": 4203
+    },
+    {
+      "type": "chunk",
+      "requestId": "7a08320c-0a8e-492a-aee3-88ce920b335b",
+      "sessionId": "4a706eeb-142d-4d96-8871-d9570176ebed",
+      "ms": 4587
+    },
+    {
+      "type": "chunk",
+      "requestId": "7a08320c-0a8e-492a-aee3-88ce920b335b",
+      "sessionId": "4a706eeb-142d-4d96-8871-d9570176ebed",
+      "ms": 4590
+    },
+    {
+      "type": "chunk",
+      "requestId": "7a08320c-0a8e-492a-aee3-88ce920b335b",
+      "sessionId": "4a706eeb-142d-4d96-8871-d9570176ebed",
+      "ms": 4592
+    },
+    {
+      "type": "chunk",
+      "requestId": "7a08320c-0a8e-492a-aee3-88ce920b335b",
+      "sessionId": "4a706eeb-142d-4d96-8871-d9570176ebed",
+      "ms": 4594
+    },
+    {
+      "type": "chunk",
+      "requestId": "7a08320c-0a8e-492a-aee3-88ce920b335b",
+      "sessionId": "4a706eeb-142d-4d96-8871-d9570176ebed",
+      "ms": 4595
+    },
+    {
+      "type": "chunk",
+      "requestId": "7a08320c-0a8e-492a-aee3-88ce920b335b",
+      "sessionId": "4a706eeb-142d-4d96-8871-d9570176ebed",
+      "ms": 4597
+    },
+    {
+      "type": "chunk",
+      "requestId": "7a08320c-0a8e-492a-aee3-88ce920b335b",
+      "sessionId": "4a706eeb-142d-4d96-8871-d9570176ebed",
+      "ms": 4598
+    },
+    {
+      "type": "chunk",
+      "requestId": "7a08320c-0a8e-492a-aee3-88ce920b335b",
+      "sessionId": "4a706eeb-142d-4d96-8871-d9570176ebed",
+      "ms": 4600
+    },
+    {
+      "type": "chunk",
+      "requestId": "7a08320c-0a8e-492a-aee3-88ce920b335b",
+      "sessionId": "4a706eeb-142d-4d96-8871-d9570176ebed",
+      "ms": 4601
+    },
+    {
+      "type": "chunk",
+      "requestId": "7a08320c-0a8e-492a-aee3-88ce920b335b",
+      "sessionId": "4a706eeb-142d-4d96-8871-d9570176ebed",
+      "ms": 4604
+    },
+    {
+      "type": "chunk",
+      "requestId": "7a08320c-0a8e-492a-aee3-88ce920b335b",
+      "sessionId": "4a706eeb-142d-4d96-8871-d9570176ebed",
+      "ms": 4607
+    },
+    {
+      "type": "chunk",
+      "requestId": "7a08320c-0a8e-492a-aee3-88ce920b335b",
+      "sessionId": "4a706eeb-142d-4d96-8871-d9570176ebed",
+      "ms": 4609
+    },
+    {
+      "type": "chunk",
+      "requestId": "7a08320c-0a8e-492a-aee3-88ce920b335b",
+      "sessionId": "4a706eeb-142d-4d96-8871-d9570176ebed",
+      "ms": 4714
+    },
+    {
+      "type": "chunk",
+      "requestId": "7a08320c-0a8e-492a-aee3-88ce920b335b",
+      "sessionId": "4a706eeb-142d-4d96-8871-d9570176ebed",
+      "ms": 4716
+    },
+    {
+      "type": "chunk",
+      "requestId": "7a08320c-0a8e-492a-aee3-88ce920b335b",
+      "sessionId": "4a706eeb-142d-4d96-8871-d9570176ebed",
+      "ms": 4718
+    },
+    {
+      "type": "chunk",
+      "requestId": "7a08320c-0a8e-492a-aee3-88ce920b335b",
+      "sessionId": "4a706eeb-142d-4d96-8871-d9570176ebed",
+      "ms": 4792
+    },
+    {
+      "type": "chunk",
+      "requestId": "7a08320c-0a8e-492a-aee3-88ce920b335b",
+      "sessionId": "4a706eeb-142d-4d96-8871-d9570176ebed",
+      "ms": 4794
+    },
+    {
+      "type": "chunk",
+      "requestId": "7a08320c-0a8e-492a-aee3-88ce920b335b",
+      "sessionId": "4a706eeb-142d-4d96-8871-d9570176ebed",
+      "ms": 4796
+    },
+    {
+      "type": "chunk",
+      "requestId": "7a08320c-0a8e-492a-aee3-88ce920b335b",
+      "sessionId": "4a706eeb-142d-4d96-8871-d9570176ebed",
+      "ms": 4797
+    },
+    {
+      "type": "chunk",
+      "requestId": "7a08320c-0a8e-492a-aee3-88ce920b335b",
+      "sessionId": "4a706eeb-142d-4d96-8871-d9570176ebed",
+      "ms": 4798
+    },
+    {
+      "type": "chunk",
+      "requestId": "7a08320c-0a8e-492a-aee3-88ce920b335b",
+      "sessionId": "4a706eeb-142d-4d96-8871-d9570176ebed",
+      "ms": 4800
+    },
+    {
+      "type": "chunk",
+      "requestId": "7a08320c-0a8e-492a-aee3-88ce920b335b",
+      "sessionId": "4a706eeb-142d-4d96-8871-d9570176ebed",
+      "ms": 4801
+    },
+    {
+      "type": "chunk",
+      "requestId": "7a08320c-0a8e-492a-aee3-88ce920b335b",
+      "sessionId": "4a706eeb-142d-4d96-8871-d9570176ebed",
+      "ms": 4802
+    },
+    {
+      "type": "done",
+      "requestId": "7a08320c-0a8e-492a-aee3-88ce920b335b",
+      "sessionId": "4a706eeb-142d-4d96-8871-d9570176ebed",
+      "ms": 4883
+    }
+  ],
+  "elapsedMs": 5288
+}

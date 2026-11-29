@@ -1,0 +1,89 @@
+{
+  "build": "0.27.0/e2c4562d28a389403497897dfa76b1d3bcc0abeda3daa4de9e52c1aa7dd94ffc",
+  "caseId": "H03",
+  "question": "校内演示确切在哪？之前的通知还能看到吗？",
+  "scope": {
+    "kind": "doc",
+    "workspaceId": "rp8xqtbrAmz_7_0dWwbaV",
+    "docId": "QvxQXu2Txe"
+  },
+  "activeSessionId": "3dbfe12a-839f-4a01-b80b-dbda3bdb864b",
+  "status": "error",
+  "mode": "knowledge",
+  "model": {
+    "provider": "openai",
+    "modelId": "gpt-6.2-astra",
+    "host": "hubway.cc"
+  },
+  "track": [
+    {
+      "status": "success",
+      "length": 0,
+      "ms": 1
+    },
+    {
+      "status": "loading",
+      "length": 0,
+      "ms": 381
+    },
+    {
+      "status": "transmitting",
+      "length": 2,
+      "ms": 4836
+    },
+    {
+      "status": "error",
+      "length": 2,
+      "ms": 60547
+    }
+  ],
+  "messages": [
+    {
+      "role": "user",
+      "id": "388e90de-8ef5-4d16-b291-151f18f9e266",
+      "content": "校内演示确切在哪？之前的通知还能看到吗？"
+    },
+    {
+      "role": "assistant",
+      "id": "f5503927-74dc-4a56-b6a1-47f65fe71c68",
+      "content": "  "
+    }
+  ],
+  "events": [
+    {
+      "type": "research",
+      "requestId": "b327f0b7-66c9-4740-81d5-648e674d0837",
+      "sessionId": "3dbfe12a-839f-4a01-b80b-dbda3bdb864b",
+      "stage": "reading",
+      "ms": 455
+    },
+    {
+      "type": "research",
+      "requestId": "b327f0b7-66c9-4740-81d5-648e674d0837",
+      "sessionId": "3dbfe12a-839f-4a01-b80b-dbda3bdb864b",
+      "stage": "writing",
+      "ms": 470
+    },
+    {
+      "type": "chunk",
+      "requestId": "b327f0b7-66c9-4740-81d5-648e674d0837",
+      "sessionId": "3dbfe12a-839f-4a01-b80b-dbda3bdb864b",
+      "ms": 4493
+    },
+    {
+      "type": "chunk",
+      "requestId": "b327f0b7-66c9-4740-81d5-648e674d0837",
+      "sessionId": "3dbfe12a-839f-4a01-b80b-dbda3bdb864b",
+      "ms": 4833
+    },
+    {
+      "type": "error",
+      "requestId": "b327f0b7-66c9-4740-81d5-648e674d0837",
+      "sessionId": "3dbfe12a-839f-4a01-b80b-dbda3bdb864b",
+      "error": "AI 请求超时。",
+      "ms": 60504
+    }
+  ],
+  "error": "AI 请求超时。",
+  "elapsedMs": 60553
+}
