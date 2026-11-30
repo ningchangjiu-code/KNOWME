@@ -26,7 +26,7 @@ jobs:
       PLAYWRIGHT_SKIP_BROWSER_DOWNLOAD: '1'
       SENTRYCLI_SKIP_DOWNLOAD: '1'
       YARN_NM_MODE: classic
-      NODE_OPTIONS: --max-old-space-size=6144
+      NODE_OPTIONS: --max-old-space-size=10240
     steps:
       - name: Check out KNOWME patch repository
         uses: actions/checkout@v4
