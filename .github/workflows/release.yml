@@ -26,7 +26,6 @@ jobs:
       PLAYWRIGHT_SKIP_BROWSER_DOWNLOAD: '1'
       SENTRYCLI_SKIP_DOWNLOAD: '1'
       YARN_NM_MODE: classic
-      YARN_NM_HOISTING_LIMITS: workspaces
       NODE_OPTIONS: --max-old-space-size=6144
     steps:
       - name: Check out KNOWME patch repository
@@ -85,6 +84,8 @@ jobs:
         run: |
           $PSNativeCommandUseErrorActionPreference = $true
           yarn affine bundle -p @affine/electron-renderer
+          yarn config set nmHoistingLimits workspaces
+          yarn install --immutable
           yarn workspace @affine/electron build
           yarn workspace @affine/electron generate-assets
           $env:SKIP_GENERATE_ASSETS = '1'
