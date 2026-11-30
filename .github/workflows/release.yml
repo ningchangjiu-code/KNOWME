@@ -92,7 +92,7 @@ jobs:
           yarn affine bundle -p @affine/electron-renderer
           yarn config set nmHoistingLimits workspaces
           yarn install --immutable
-          yarn workspace @affine/electron build
+          node tools/cli/bin/runner.js packages/frontend/apps/electron/scripts/build-layers.ts
           yarn workspace @affine/electron generate-assets
           $env:SKIP_GENERATE_ASSETS = '1'
           yarn workspace @affine/electron package --platform=win32 --arch=x64
