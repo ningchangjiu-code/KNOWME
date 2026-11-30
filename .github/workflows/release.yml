@@ -102,7 +102,9 @@ jobs:
           yarn config set nmHoistingLimits workspaces
           node tools/cli/bin/runner.js packages/frontend/apps/electron/scripts/build-layers.ts
           yarn workspace @affine/electron generate-assets
-          yarn workspaces focus --production --mode=skip-builds @affine/electron @affine/monorepo @affine/nbstore @toeverything/infra
+          $env:YARN_ENABLE_SCRIPTS = '0'
+          yarn workspaces focus --production @affine/electron @affine/monorepo @affine/nbstore @toeverything/infra
+          Remove-Item Env:YARN_ENABLE_SCRIPTS
           $env:SKIP_GENERATE_ASSETS = '1'
           yarn workspace @affine/electron package --platform=win32 --arch=x64
 
