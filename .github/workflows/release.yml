@@ -100,7 +100,7 @@ jobs:
         run: |
           $PSNativeCommandUseErrorActionPreference = $true
           yarn config set nmHoistingLimits workspaces
-          yarn install --immutable
+          yarn workspaces focus @affine/electron @affine/monorepo @affine/nbstore @toeverything/infra
           node tools/cli/bin/runner.js packages/frontend/apps/electron/scripts/build-layers.ts
           yarn workspace @affine/electron generate-assets
           $env:SKIP_GENERATE_ASSETS = '1'
