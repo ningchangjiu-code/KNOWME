@@ -103,7 +103,7 @@ jobs:
           node tools/cli/bin/runner.js packages/frontend/apps/electron/scripts/build-layers.ts
           yarn workspace @affine/electron generate-assets
           $env:YARN_ENABLE_SCRIPTS = '0'
-          yarn workspaces focus --production @affine/electron @affine/monorepo @affine/nbstore @toeverything/infra
+          yarn workspaces focus --production @affine/electron
           Remove-Item Env:YARN_ENABLE_SCRIPTS
           $env:SKIP_GENERATE_ASSETS = '1'
           yarn workspace @affine/electron package --platform=win32 --arch=x64
