@@ -47,6 +47,12 @@ jobs:
         with:
           node-version: 22.23.5
 
+      - name: Cache Rust build artifacts
+        uses: Swatinem/rust-cache@v2
+        with:
+          workspaces: affine
+          shared-key: knowme-windows-x64
+
       - name: Apply KNOWME patches and release version
         run: |
           $PSNativeCommandUseErrorActionPreference = $true
@@ -67,7 +73,7 @@ jobs:
           $PSNativeCommandUseErrorActionPreference = $true
           yarn install --immutable
           Remove-Item Env:ELECTRON_SKIP_BINARY_DOWNLOAD
-          node packages/frontend/apps/electron/node_modules/electron/install.js
+          node node_modules/electron/install.js
 
       - name: Build Windows native module
         run: |
