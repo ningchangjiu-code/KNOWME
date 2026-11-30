@@ -1,0 +1,138 @@
+name: Build and publish KNOWME release
+
+on:
+  push:
+    tags:
+      - 'v*'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: knowme-release-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  windows-x64:
+    runs-on: windows-latest
+    defaults:
+      run:
+        shell: pwsh
+        working-directory: affine
+    env:
+      AFFINE_PERSONAL_BUILD: '1'
+      BUILD_TYPE: stable
+      HUSKY: '0'
+      PLAYWRIGHT_SKIP_BROWSER_DOWNLOAD: '1'
+      SENTRYCLI_SKIP_DOWNLOAD: '1'
+      YARN_NM_MODE: classic
+      YARN_NM_HOISTING_LIMITS: workspaces
+      NODE_OPTIONS: --max-old-space-size=6144
+    steps:
+      - name: Check out KNOWME patch repository
+        uses: actions/checkout@v4
+        with:
+          path: knowme
+          persist-credentials: false
+
+      - name: Check out AFFiNE v0.27.4
+        uses: actions/checkout@v4
+        with:
+          repository: toeverything/AFFiNE
+          ref: b4c8548c09da21b2898443559a5b846f0ccf5dd8
+          path: affine
+          persist-credentials: false
+
+      - name: Set up Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22.23.5
+
+      - name: Apply KNOWME patches and release version
+        run: |
+          $PSNativeCommandUseErrorActionPreference = $true
+          git apply --binary ../knowme/patches/affine-v0.27.4-knowme.patch
+          git apply --binary ../knowme/patches/knowme-github-releases.patch
+          corepack enable
+          node ../knowme/scripts/set-release-version.mjs $env:GITHUB_REF_NAME
+
+      - name: Install dependencies and download Electron
+        env:
+          ELECTRON_SKIP_BINARY_DOWNLOAD: '1'
+        run: |
+          $PSNativeCommandUseErrorActionPreference = $true
+          yarn install --immutable
+          Remove-Item Env:ELECTRON_SKIP_BINARY_DOWNLOAD
+          node packages/frontend/apps/electron/node_modules/electron/install.js
+
+      - name: Build Windows native module
+        run: |
+          $PSNativeCommandUseErrorActionPreference = $true
+          rustup toolchain install 1.97.1 --profile minimal
+          rustup default 1.97.1
+          rustup target add x86_64-pc-windows-msvc --toolchain 1.97.1
+          yarn workspace @affine/native build --target x86_64-pc-windows-msvc
+
+      - name: Build renderer and Electron app
+        env:
+          HOIST_NODE_MODULES: '1'
+          SKIP_WEB_BUILD: '1'
+        run: |
+          $PSNativeCommandUseErrorActionPreference = $true
+          yarn affine bundle -p @affine/electron-renderer
+          yarn workspace @affine/electron build
+          yarn workspace @affine/electron generate-assets
+          $env:SKIP_GENERATE_ASSETS = '1'
+          yarn workspace @affine/electron package --platform=win32 --arch=x64
+          yarn workspace @affine/electron make-nsis --platform=win32 --arch=x64
+
+      - name: Prepare installer and update manifest
+        run: |
+          $PSNativeCommandUseErrorActionPreference = $true
+          $version = $env:GITHUB_REF_NAME.Substring(1)
+          $builtInstaller = "packages/frontend/apps/electron/out/stable/make/nsis.windows/x64/KNOWME Setup $version.exe"
+          $releaseDirectory = 'release-assets'
+          $installer = "$releaseDirectory/knowme-$version-stable-windows-x64.nsis.exe"
+          New-Item -ItemType Directory -Force -Path $releaseDirectory | Out-Null
+          Move-Item -LiteralPath $builtInstaller -Destination $installer
+          node ../knowme/scripts/write-update-manifest.mjs $version $installer "$releaseDirectory/latest.yml"
+
+      - name: Save release assets
+        uses: actions/upload-artifact@v4
+        with:
+          name: knowme-windows-x64
+          path: affine/release-assets/
+          if-no-files-found: error
+          compression-level: 0
+
+  publish:
+    needs: windows-x64
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - name: Download release assets
+        uses: actions/download-artifact@v4
+        with:
+          name: knowme-windows-x64
+          path: release-assets
+
+      - name: Publish GitHub Release
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          version="${GITHUB_REF_NAME#v}"
+          installer="release-assets/knowme-$version-stable-windows-x64.nsis.exe"
+          manifest="release-assets/latest.yml"
+          if draft=$(gh release view "$GITHUB_REF_NAME" --repo "$GITHUB_REPOSITORY" --json isDraft --jq .isDraft); then
+            if [ "$draft" != "true" ]; then
+              echo "KNOWME $version is already published."
+              exit 0
+            fi
+            gh release upload "$GITHUB_REF_NAME" "$installer" "$manifest" --repo "$GITHUB_REPOSITORY" --clobber
+            gh release edit "$GITHUB_REF_NAME" --repo "$GITHUB_REPOSITORY" --draft=false
+          else
+            gh release create "$GITHUB_REF_NAME" "$installer" "$manifest" \
+              --repo "$GITHUB_REPOSITORY" --verify-tag --title "KNOWME $version" --generate-notes
+          fi

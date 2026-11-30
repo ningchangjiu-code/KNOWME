@@ -31,6 +31,7 @@ Check out the AFFiNE v0.27.4 source tree, then apply the patch from that tree's 
 
 ```powershell
 git apply --binary patches/affine-v0.27.4-knowme.patch
+git apply --binary patches/knowme-github-releases.patch
 ```
 
 Use Node.js 22 and Yarn 4.18.0 to build the Windows desktop renderer and Electron main process.
@@ -40,9 +41,17 @@ $env:AFFINE_PERSONAL_BUILD = '1'
 $env:BUILD_TYPE = 'stable'
 yarn affine bundle -p @affine/electron-renderer
 yarn affine build -p @affine/electron
+yarn workspace @affine/electron package
+yarn workspace @affine/electron make-nsis
 ```
 
-The Electron Forge package output is named `KNOWME`. Set `--user-data-dir` to a user-owned profile directory when launching the app.
+The Windows installer is generated as `KNOWME Setup <version>.exe`. Set `--user-data-dir` to a user-owned profile directory when launching the app.
+
+## GitHub Releases
+
+The packaged updater checks GitHub Releases for `ningchangjiu-code/KNOWME`. Push a stable version tag such as `v0.27.2` to build and publish a Windows x64 NSIS installer. The release workflow attaches the installer and `latest.yml`, which the app uses to verify and download updates. Release assets use a versioned `knowme-<version>-stable-windows-x64.nsis.exe` filename.
+
+KNOWME 0.27.0 installations have automatic updating disabled. Install the first Releases-enabled version manually. Later stable releases can update through the app.
 
 ## API Setup
 

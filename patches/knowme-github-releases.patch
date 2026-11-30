@@ -1,0 +1,208 @@
+diff --git a/packages/frontend/apps/electron/resources/app-update.yml b/packages/frontend/apps/electron/resources/app-update.yml
+index 4c20b9e..8ff743b 100644
+--- a/packages/frontend/apps/electron/resources/app-update.yml
++++ b/packages/frontend/apps/electron/resources/app-update.yml
+@@ -1,4 +1,4 @@
+-owner: toeverything
+-repo: AFFiNE-Releases
++owner: ningchangjiu-code
++repo: KNOWME
+ provider: custom
+ private: false
+diff --git a/packages/frontend/apps/electron/src/main/updater/affine-update-provider.ts b/packages/frontend/apps/electron/src/main/updater/affine-update-provider.ts
+index ab9ffac..71b7076 100644
+--- a/packages/frontend/apps/electron/src/main/updater/affine-update-provider.ts
++++ b/packages/frontend/apps/electron/src/main/updater/affine-update-provider.ts
+@@ -33,6 +33,7 @@ interface GithubRelease {
+   assets: Array<{
+     name: string;
+     url: string;
++    browser_download_url?: string;
+     size: number;
+   }>;
+ }
+@@ -46,7 +47,7 @@ export class AFFiNEUpdateProvider extends Provider<GithubUpdateInfo> {
+   static configFeed(options: UpdateProviderOptions): CustomPublishOptions {
+     return {
+       provider: 'custom',
+-      feedUrl: 'https://affine.pro/api/worker/releases',
++      feedUrl: 'https://api.github.com/repos/ningchangjiu-code/KNOWME/releases',
+       updateProvider: AFFiNEUpdateProvider,
+       ...options,
+     };
+@@ -62,8 +63,7 @@ export class AFFiNEUpdateProvider extends Provider<GithubUpdateInfo> {
+ 
+   get feedUrl(): URL {
+     const url = new URL(this.options.feedUrl);
+-    url.searchParams.set('channel', this.options.channel);
+-    url.searchParams.set('minimal', 'true');
++    url.searchParams.set('per_page', '100');
+ 
+     return url;
+   }
+@@ -74,7 +74,9 @@ export class AFFiNEUpdateProvider extends Provider<GithubUpdateInfo> {
+     const releasesJsonStr = await this.httpRequest(
+       this.feedUrl,
+       {
+-        accept: 'application/json',
++        accept: 'application/vnd.github+json',
++        'x-github-api-version': '2022-11-28',
++        'user-agent': 'KNOWME-Updater',
+         'cache-control': 'no-cache',
+       },
+       cancellationToken
+@@ -86,15 +88,17 @@ export class AFFiNEUpdateProvider extends Provider<GithubUpdateInfo> {
+       );
+     }
+ 
+-    const releases = JSON.parse(releasesJsonStr);
++    const releases = JSON.parse(releasesJsonStr) as GithubRelease[];
++    const latestRelease = releases.find(release =>
++      releaseMatchesChannel(release, this.options.channel)
++    );
+ 
+-    if (releases.length === 0) {
++    if (!latestRelease) {
+       throw new Error(
+         `No published versions in channel ${this.options.channel}`
+       );
+     }
+ 
+-    const latestRelease = releases[0] as GithubRelease;
+     const tag = latestRelease.tag_name;
+ 
+     const channelFileName = 'latest.yml';
+@@ -113,7 +117,9 @@ export class AFFiNEUpdateProvider extends Provider<GithubUpdateInfo> {
+       );
+     }
+ 
+-    const channelFileUrl = new URL(channelFileAsset.url);
++    const channelFileUrl = new URL(
++      channelFileAsset.browser_download_url ?? channelFileAsset.url
++    );
+     const channelFileContent = await this.httpRequest(channelFileUrl);
+ 
+     const result = parseUpdateInfo(
+@@ -136,7 +142,7 @@ export class AFFiNEUpdateProvider extends Provider<GithubUpdateInfo> {
+           ({ name }) => name === file.url
+         );
+         if (asset) {
+-          file.url = asset.url;
++          file.url = asset.browser_download_url ?? asset.url;
+         }
+       });
+ 
+@@ -173,6 +179,23 @@ export class AFFiNEUpdateProvider extends Provider<GithubUpdateInfo> {
+   }
+ }
+ 
++function releaseMatchesChannel(release: GithubRelease, channel: string) {
++  if (release.draft) return false;
++
++  if (channel === 'stable') {
++    return !release.prerelease && !/-[^/]+\./.test(release.tag_name);
++  }
++
++  if (channel === 'beta' || channel === 'canary') {
++    return (
++      release.prerelease &&
++      release.tag_name.includes(`-${channel}.`)
++    );
++  }
++
++  return false;
++}
++
+ type VersionDistribution = 'canary' | 'beta' | 'stable';
+ type VersionPlatform = 'windows' | 'macos' | 'linux';
+ type VersionArch = 'x64' | 'arm64';
+diff --git a/packages/frontend/apps/electron/src/main/updater/electron-updater.ts b/packages/frontend/apps/electron/src/main/updater/electron-updater.ts
+index 5bb8605..73763b0 100644
+--- a/packages/frontend/apps/electron/src/main/updater/electron-updater.ts
++++ b/packages/frontend/apps/electron/src/main/updater/electron-updater.ts
+@@ -13,13 +13,13 @@ const isDev = mode === 'development';
+ // skip auto update in dev mode & internal
+ const disabled =
+   buildType === 'internal' ||
+-  isDev ||
+-  process.env.AFFINE_PERSONAL_BUILD === '1';
++  isDev;
+ 
+ export const autoUpdater =
+   process.platform === 'win32' ? new WindowsUpdater() : defaultAutoUpdater;
+ 
+ export const quitAndInstall = async () => {
++  if (disabled) return;
+   autoUpdater.quitAndInstall();
+ };
+ 
+diff --git a/packages/frontend/apps/electron/test/main/updater.spec.ts b/packages/frontend/apps/electron/test/main/updater.spec.ts
+index 2a1638a..f8741ad 100644
+--- a/packages/frontend/apps/electron/test/main/updater.spec.ts
++++ b/packages/frontend/apps/electron/test/main/updater.spec.ts
+@@ -39,19 +39,35 @@ describe('testing for client update', () => {
+   ];
+ 
+   const basicRequestHandlers = [
+-    http.get('https://affine.pro/api/worker/releases', async ({ request }) => {
+-      const url = new URL(request.url);
+-      const buffer = await fs.readFile(
+-        path.join(
+-          __dirname,
+-          'fixtures',
+-          'candidates',
+-          `${url.searchParams.get('channel')}.json`
+-        )
+-      );
+-      const content = buffer.toString();
+-      return HttpResponse.text(content);
+-    }),
++    http.get(
++      'https://api.github.com/repos/ningchangjiu-code/KNOWME/releases',
++      async () => {
++        const candidateFiles = await Promise.all(
++          expectReleaseList.map(({ buildType }) =>
++            fs.readJson(
++              path.join(
++                __dirname,
++                'fixtures',
++                'candidates',
++                `${buildType}.json`
++              )
++            )
++          )
++        );
++        const releases = candidateFiles.flatMap((channelReleases, index) =>
++          channelReleases.map(release => ({
++            ...release,
++            draft: false,
++            prerelease: expectReleaseList[index].buildType !== 'stable',
++            assets: release.assets.map(asset => ({
++              ...asset,
++              browser_download_url: asset.url,
++            })),
++          }))
++        );
++        return HttpResponse.json(releases);
++      }
++    ),
+     ...flatten(
+       expectReleaseList.map(({ version }) => {
+         return [
+@@ -142,5 +158,16 @@ describe('testing for client update', () => {
+         }
+       }
+     }
++
++    it('accepts KNOWME NSIS release assets', () => {
++      expect(
++        availableForMyPlatformAndInstaller(
++          'knowme-0.27.1-stable-windows-x64.nsis.exe',
++          'win32',
++          'x64',
++          false
++        )
++      ).toBe(true);
++    });
+   });
+ });
