@@ -53,6 +53,11 @@ jobs:
           $PSNativeCommandUseErrorActionPreference = $true
           git apply --binary ../knowme/patches/affine-v0.27.4-knowme.patch
           git apply --binary ../knowme/patches/knowme-github-releases.patch
+          Copy-Item ../knowme/assets/knowme-app-512x512.png packages/frontend/apps/electron/resources/icons/knowme-app-512x512.png
+          Copy-Item ../knowme/assets/knowme-app-64x64.png packages/frontend/apps/electron/resources/icons/knowme-app-64x64.png
+          Copy-Item ../knowme/assets/knowme-app.icns packages/frontend/apps/electron/resources/icons/knowme-app.icns
+          Copy-Item ../knowme/assets/knowme-app.ico packages/frontend/apps/electron/resources/icons/knowme-app.ico
+          Copy-Item ../knowme/assets/knowme-thinking.png packages/frontend/core/src/blocksuite/ai/components/ai-message-content/knowme-thinking.png
           corepack enable
           node ../knowme/scripts/set-release-version.mjs $env:GITHUB_REF_NAME
 
