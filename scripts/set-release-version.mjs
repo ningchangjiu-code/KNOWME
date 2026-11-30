@@ -11,6 +11,13 @@ if (!match) {
 const version = match[1];
 const packageFiles = [
   'package.json',
+  path.join(
+    'packages',
+    'frontend',
+    'apps',
+    'electron-renderer',
+    'package.json'
+  ),
   path.join('packages', 'frontend', 'apps', 'electron', 'package.json'),
 ];
 
