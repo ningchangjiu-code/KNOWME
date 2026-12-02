@@ -13,25 +13,31 @@ KNOWME is a personal knowledge and memory workspace based on AFFiNE. This reposi
 ## Included
 
 - A persistent AI dock integrated into the AFFiNE application shell.
+- A local desktop workspace with no account sign-in and a local profile for choosing an avatar and display name.
 - Personal AI credentials stored with Electron `safeStorage`.
 - Automatic API protocol detection and model discovery for OpenAI-compatible, Anthropic Messages, and Google Gemini endpoints.
 - Streaming chat using the selected provider protocol.
+- Local AI sessions with history search, saved memories, and links back to source conversations.
+- AFFiNE editor actions backed by the configured model, including document editing and editable mind maps in Edgeless.
+- A return control when opening a canvas card in Page Mode. Returning to the canvas restores its previous position and zoom.
 - A local folder catalog with change watching, text indexing, Office Open XML extraction, duplicate detection, batch AI metadata, keyword relationships, source-aware chat retrieval, and optional OpenAI-compatible Embedding search.
 - A traceable personal memory store with source quotes, confirmed, inferred, unverified, and conflict states, optimistic edits, and history.
 - A separate Android collector prototype with offline inbox storage, content hashing, Android share intents, multi-file selection, text, links, images, documents, and voice capture.
 - KNOWME app and assistant identity assets.
 
-The folder catalog currently extracts Markdown, plain text, HTML, CSV, JSON, YAML, XML, SVG, Office Open XML, and common source-code text files. Other files are listed as unsupported. Search uses local keyword matching over AI-generated metadata and extracted text. Optional vector search becomes available after a separate OpenAI-compatible Embedding model is configured. PDF/OCR and audio transcription remain explicitly marked as pending capabilities.
+The folder catalog extracts Markdown, plain text, HTML, CSV, JSON, YAML, XML, SVG, Office Open XML, and common source-code text files. Search uses local keyword matching over AI-generated metadata and extracted text. Optional vector search is available with a separate OpenAI-compatible embedding model. The desktop AI supports PDF text extraction for attachments, with Windows OCR for scanned pages when the required recognition language is installed.
 
 When folder analysis is enabled, extracted text is sent to the endpoint configured by the user for category, summary, and keyword generation. Retrieved passages are sent to that same endpoint when they are relevant to a chat question. Source files stay in their original folders.
 
 ## Apply the Patch
 
-Check out the AFFiNE v0.27.4 source tree, then apply the patch from that tree's root.
+Check out the AFFiNE v0.27.4 source tree beside this repository, with this repository in a folder named `knowme`. Run the following from the root of the AFFiNE source tree.
 
 ```powershell
-git apply --binary patches/affine-v0.27.4-knowme.patch
-git apply --binary patches/knowme-github-releases.patch
+git apply --binary ../knowme/patches/affine-v0.27.4-knowme.patch
+git apply --binary ../knowme/patches/knowme-github-releases.patch
+Copy-Item ../knowme/assets/knowme-app-* packages/frontend/apps/electron/resources/icons/
+Copy-Item ../knowme/assets/knowme-thinking.png packages/frontend/core/src/blocksuite/ai/components/ai-message-content/
 ```
 
 Use Node.js 22 and Yarn 4.18.0 to build the Windows desktop renderer and Electron main process.
